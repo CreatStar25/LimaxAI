@@ -5,9 +5,12 @@ tags: ["Gemini 4 Argon", "GPT-6 Astra", "Claude Fable", "模型评测", "Benchma
 pubDate: "2026-10-14"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-261014-4.webp"
 lang: "zh-cn"
+updatedDate: "2026-12-04"
 ---
 
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+> 下文保留发布时的费率记录。首发优惠所列截止日期为 2026 年 11 月 30 日。当前厂商 API 费用以 [Google 官方价目](https://ai.google.dev/gemini-api/docs/pricing)为准。LimaxAI 的站内积分和 RokoAPI 报价适用各自规则。
+
+**[在 LimaxAI 试用 Gemini 4 Argon](https://www.limaxai.com/zh-cn/chat/?model=gemini-4-argon)**
 
 ![Gemini 4 Argon 官方模型卡中的 19 项基准评测对比表](https://img.limaxai.com/aiweb/limaxai-261014-4.webp)
 
@@ -120,7 +123,7 @@ Terminal-bench 4.0，真实的终端环境里跑工程任务，Argon 57.4%，Cla
 
 所以如果你的主战场是让模型在终端里自己干活，现在换模型不是好时机。这个判断跟发布新闻里的「全面领先」之间的落差，就是我写这篇的原因。
 
-## 价格放在同行里看，首发价是上车窗口
+## 发布时费用与同行对比
 
 性能聊完聊钱。Argon 的官方定价对比表我放在这里，Gemini 家族内部用 EvoLink 公开的费率数据。
 
@@ -190,3 +193,5 @@ Terminal-bench 4.0，真实的终端环境里跑工程任务，Argon 57.4%，Cla
 想先上手试的话，我在这篇发布速递里整理了所有渠道和首发价的截止时间。首发价 11 月 30 日结束，留给你实测的时间不多，把最有代表性的那批任务翻出来，让它跟现役模型打一轮，答案自然就出来了。
 
 以上。
+
+[查看发布记录和历史价格](/zh-cn/gemini-4-argon-release/)

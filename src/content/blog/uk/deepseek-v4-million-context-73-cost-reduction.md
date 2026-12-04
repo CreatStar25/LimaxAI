@@ -15,7 +15,7 @@ author: "DeepSeek HK"
 Автор: DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/uk/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/uk/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     Почати використовувати DeepSeek
   </a>
 </div>
@@ -88,7 +88,7 @@ DeepSeek-V4-Pro перевершив поточні публічно оціню�
 DeepSeek-V4 може стати ключовим кроком, зробленим китайськими силами відкритого коду на ринку високопродуктивного ШІ, а також забезпечує чіткі орієнтири для інновацій та впровадження вітчизняного екосистеми ШІ.
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/uk/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/uk/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     Почати використовувати DeepSeek
   </a>
 </div>

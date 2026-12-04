@@ -15,7 +15,7 @@ author: "DeepSeek HK"
 作者：DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/zh-cn/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/zh-cn/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     开始使用deepseek
   </a>
 </div>
@@ -88,7 +88,7 @@ DeepSeek-V4的发布不仅展现了团队在技术和架构上的积淀，也标
 DeepSeek-V4或许是中国开源力量在高性能AI赛道上迈出的关键一步，也为国内AI生态的创新和落地提供了明确指引。
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/zh-cn/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/zh-cn/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     开始使用deepseek
   </a>
 </div>

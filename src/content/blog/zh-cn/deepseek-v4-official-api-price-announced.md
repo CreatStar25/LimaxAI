@@ -1,12 +1,15 @@
 ---
 title: "DeepSeek V4震撼亮相, 官方api价格公布"
-description: "DeepSeek V4系列模型正式发布，官方API价格全面公布，包含Pro和Flash两个版本，支持100万token超长上下文，为开发者提供高性能、高性价比的大模型服务。"
+description: "记录 DeepSeek V4 Flash 与 Pro 在 2026 年 4 月发布时的官方 API 定价，附现行厂商价、LimaxAI 积分和 RokoAPI 入口。"
 tags: ["deepseek v4", "deepseek 官网", "deepseek教程", "deepseek v4价格"]
 pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "zh-cn"
 author: "DeepSeek HK"
+updatedDate: "2026-12-04"
 ---
+
+> 本文价格为 2026 年 4 月发布时的历史记录。调用厂商 API 前请查阅现行价格。LimaxAI 工作台按站内积分计费，RokoAPI 使用独立报价。 [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/zh-cn/price/) · [RokoAPI](https://rokoapi.com/).
 
 关键词：deepseek v4、deepseek 官网、deepseek教程、deepseek v4价格
 
@@ -15,7 +18,7 @@ author: "DeepSeek HK"
 作者：DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/zh-cn/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/zh-cn/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     开始使用deepseek
   </a>
 </div>
@@ -71,7 +74,7 @@ deepseek-v4-pro版本针对复杂推理、专业领域任务进行了优化，�
 4. 开始构建您的AI应用
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/zh-cn/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/zh-cn/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     开始使用deepseek
   </a>
 </div>

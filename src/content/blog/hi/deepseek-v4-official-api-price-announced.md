@@ -6,7 +6,10 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "hi"
 author: "DeepSeek HK"
+updatedDate: "2026-12-04"
 ---
+
+> यह तालिका अप्रैल 2026 में लॉन्च के समय की कीमतें दिखाती है। API इस्तेमाल करने से पहले प्रदाता की मौजूदा दरें देखें। LimaxAI के क्रेडिट और RokoAPI की दरें अलग हैं। [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/hi/price/) · [RokoAPI](https://rokoapi.com/).
 
 कीवर्ड: deepseek v4, deepseek official website, deepseek tutorial, deepseek v4 price
 
@@ -15,7 +18,7 @@ author: "DeepSeek HK"
 लेखक: DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/hi/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/hi/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     DeepSeek का उपयोग शुरू करें
   </a>
 </div>
@@ -71,7 +74,7 @@ DeepSeek V4 का उपयोग शुरू करना बहुत आस
 4. अपना AI अनुप्रयोग बनाना शुरू करें
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/hi/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/hi/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     DeepSeek का उपयोग शुरू करें
   </a>
 </div>
