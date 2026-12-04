@@ -14,15 +14,15 @@ const practice = ((currentLang === 'ru' || currentLang === 'fa') && slug === 'mi
 const tutorialUrl = (url: string) => localizeMainSiteUrl(url, currentLang);
 ---
 
-<div class="flex flex-col lg:flex-row gap-8 lg:gap-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+<div dir={currentLang === 'fa' || currentLang === 'ar' ? 'rtl' : 'ltr'} class="flex flex-col lg:flex-row gap-8 lg:gap-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
   {/* 左侧：文章列表 */}
   <aside class="lg:w-60 xl:w-64 flex-shrink-0 order-2 lg:order-1 lg:sticky lg:top-24 lg:self-start">
     <h2 class="text-xs font-semibold text-blue-600 uppercase tracking-wider mb-4">{labels.articleList}</h2>
-    <nav class="space-y-0.5 border-l-2 border-gray-100 pl-4" aria-label="Tutorial list">
+    <nav class="space-y-0.5 border-s-2 border-gray-100 ps-4" aria-label={labels.articleList}>
       {list.map((entry) => (
         <a
           href={`/${currentLang}/tutorials/${entry.slug}/`}
-          class={`block py-2.5 text-sm transition-colors rounded-r-lg pr-2 -mr-2 border-l-2 -ml-4 pl-4 ${entry.slug === slug ? 'font-medium text-gray-900 border-blue-600 bg-blue-50/50' : 'border-transparent text-gray-600 hover:text-gray-900 hover:bg-gray-50'}`}
+          class={`block py-2.5 text-sm transition-colors rounded-e-lg pe-2 -me-2 border-s-2 -ms-4 ps-4 ${entry.slug === slug ? 'font-medium text-gray-900 border-blue-600 bg-blue-50/50' : 'border-transparent text-gray-600 hover:text-gray-900 hover:bg-gray-50'}`}
         >
           {entry.title}
         </a>
@@ -150,7 +150,7 @@ const tutorialUrl = (url: string) => localizeMainSiteUrl(url, currentLang);
   {/* 右侧：页面导航（当前文章 TOC） */}
   <aside class="xl:w-56 flex-shrink-0 order-3 hidden xl:block xl:sticky xl:top-24 xl:self-start">
     <h2 class="text-xs font-semibold text-gray-900 uppercase tracking-wider mb-4">{labels.pageNav}</h2>
-    <nav class="space-y-1.5 border-l border-gray-200 pl-4" aria-label="On this page">
+    <nav class="space-y-1.5 border-s border-gray-200 ps-4" aria-label={labels.pageNav}>
       {article.sections.map((section) => (
         <a
           href={`#${section.id}`}
