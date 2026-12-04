@@ -92,5 +92,15 @@ const tutorialSeoDescription = `${tutorialSeoTitle}. ${article.intro}`;
       <a href={`/${currentLang}/blog/`} class="text-sm text-gray-500 hover:text-blue-600 transition-colors">← {backToBlog}</a>
     </div>
   </div>
+  {currentLang === 'ja' && (
+    <nav aria-label="画像づくりの実践ガイド" class="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">
+      <h2 class="mb-2 text-lg font-semibold text-gray-900">画像づくりの実践ガイド</h2>
+      <ul class="flex flex-wrap gap-x-6 text-sm">
+        {list.filter(entry => ['midjourney-composition-20', 'midjourney-geometry-comic'].includes(entry.slug)).map(entry => (
+          <li><a href={`/ja/tutorials/${entry.slug}/`} class="inline-flex min-h-11 items-center text-blue-700 underline">{entry.title}</a></li>
+        ))}
+      </ul>
+    </nav>
+  )}
   <TutorialLayout currentLang={currentLang} slug={slug} article={article} list={list} labels={labels} />
 </BaseLayout>

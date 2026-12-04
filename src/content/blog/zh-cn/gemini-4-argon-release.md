@@ -20,6 +20,11 @@ updatedDate: "2026-12-04"
 
 这篇把发布信息、核心参数、价格和上手方式一次整理完，数字全部对过官方文档和模型卡，你直接往下看就行。
 
+## 第一次试用可以从文档核对开始
+
+上传自己有权使用的文档，先问一个答案可以定位到原页的问题，再要求给出引文、页码和缺失的信息。若准备做批处理，先在少数样本上记录输出长度、失败情况与花费。截至 2026 年 12 月 4 日，本文尚无可核实的 Argon 现行厂商 API 报价。 [打开 Gemini 4 Argon 聊天](https://www.limaxai.com/zh-cn/chat/?model=gemini-4-argon) · [Google 官方价目](https://ai.google.dev/gemini-api/docs/pricing) · [评测与选型](/zh-cn/gemini-4-argon-benchmarks-vs-gpt6-claude/)
+
+
 ## 发布时间线，官宣到全渠道只用两周
 
 先把时间线捋清楚。

@@ -5,6 +5,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getContent } from '../i18n/content';
 
 interface Post {
+  slug: string;
   data: {
     lang: string;
     pubDate: Date;
@@ -49,6 +50,17 @@ const blogSeoTitleByLocale: Record<string, string> = {
   uk: 'Блог LimaxAI - Популярні туторіали та новини AI',
   ro: 'Blog LimaxAI - Tutoriale populare AI și noutăți',
 };
+const topicGroups = [
+  { en: 'Chat and reasoning', 'zh-tw': '對話與推理', pattern: /deepseek|gemini|kimi|claude|gpt-6/i },
+  { en: 'Image creation', 'zh-tw': '圖片創作', pattern: /midjourney|image|photo|banana/i },
+  { en: 'Video generation', 'zh-tw': '影片生成', pattern: /seedance|video|veo|kling/i },
+  { en: 'Music and audio', 'zh-tw': '音樂與音訊', pattern: /suno|music|audio|song/i },
+];
+const browseLang = currentLang === 'en' || currentLang === 'zh-tw' ? currentLang : undefined;
+const topicLinks = browseLang ? topicGroups.map(group => ({
+  label: group[browseLang],
+  posts: posts.filter(post => group.pattern.test(post.slug)).slice(0, 3),
+})).filter(group => group.posts.length > 0) : [];
 const blogSeoTitle = blogSeoTitleByLocale[currentLang] ?? blogSeoTitleByLocale.en;
 ---
 
@@ -67,6 +79,18 @@ const blogSeoTitle = blogSeoTitleByLocale[currentLang] ?? blogSeoTitleByLocale.e
   </div>
 
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    {topicLinks.length > 0 && (
+      <nav aria-label={browseLang === 'en' ? 'Browse articles by topic' : '按主題瀏覽文章'} class="mb-10 grid gap-5 rounded-xl border border-gray-200 bg-white p-5 sm:grid-cols-2 lg:grid-cols-4">
+        {topicLinks.map(group => (
+          <section>
+            <h2 class="font-semibold text-gray-900">{group.label}</h2>
+            <ul class="mt-2 space-y-1.5 text-sm">
+              {group.posts.map(post => <li><a class="inline-flex min-h-11 items-center text-blue-700 hover:underline" href={`/${currentLang}/${post.slug.split('/').pop()}/`}>{String(post.data.title)}</a></li>)}
+            </ul>
+          </section>
+        ))}
+      </nav>
+    )}
     {posts.length > 0 ? (
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {posts.map((post) => (

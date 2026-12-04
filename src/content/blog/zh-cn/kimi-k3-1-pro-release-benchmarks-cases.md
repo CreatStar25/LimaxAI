@@ -1,9 +1,9 @@
 ---
 title: "Kimi K3.1 Pro 发布，3 万亿级参数、跑分对比和三个创作案例"
-description: "Kimi K3.1 Pro 发布，核对 3 万亿级参数、100 万上下文和跑分，拆解三个 3D 案例，对比 GPT 6 Astra 与 Claude，附每次 2 点的聊天入口。"
+description: "Kimi K3.1 Pro 发布，核对 3 万亿级参数、100 万上下文和跑分，拆解三个 3D 案例，对比 GPT 6 Astra 与 Claude，附站内聊天与现行积分入口。"
 tags: ["Kimi K3.1 Pro", "Kimi 模型", "模型评测", "3D 建模", "AI 对话"]
 pubDate: "2026-10-24"
-updatedDate: "2026-10-24"
+updatedDate: "2026-12-04"
 author: "LimaxAI Team"
 heroImage: "https://img.limaxai.com/aiweb/kimi-k31-pro-261024-palace-3fa4a012b2.webp"
 lang: "zh-cn"
@@ -24,6 +24,11 @@ Kimi K3.1 Pro 的发布页里，有一个画面很容易让人停下来。云海
 月之暗面这次把重点放在代码、3D 创作和金融研究上。我们更关心的是，同一个 Kimi K3.1 Pro，究竟在哪些任务里变强了，哪些地方仍然会输，以及普通用户打开聊天框之后，能从哪里开始用。
 
 本文根据 [Kimi 官方发布与快速开始文档](https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart)及其配套图表整理，资料核对日期为 2026 年 10 月 24 日。评测分数由 Kimi 官方公布，案例图片截自官方视频，并非 LimaxAI 自行复现的结果。读到后面的案例时，先把这条来源记住。
+
+## 用自己的任务复核三个演示
+
+挑一个能检查的目标再打开工作台。例如把 3D 场景拆成光源、镜头和交互三项，或者把 FreeCAD 输出导入工程文件检查尺寸与约束。将使用的模型、输入、运行环境和失败项一起保存，便于与官方演示对照。厂商公布的跑分和场景只能说明对应测试的表现。当前站内积分以 LimaxAI 价格页和实际结算为准。 [Kimi 官方发布](https://www.kimi.ai/blog/kimi-k3-1-pro) · [打开 Kimi K3.1 Pro](https://www.limaxai.com/zh-cn/chat/?model=kimi-k3.1-pro) · [LimaxAI 价格](https://www.limaxai.com/zh-cn/price/)
+
 
 ## 3 万亿级参数和 100 万 Token，先把规格看清楚
 
