@@ -15,7 +15,7 @@ author: "DeepSeek HK"
 ผู้เขียน: DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/th/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/th/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     เริ่มใช้ DeepSeek
   </a>
 </div>
@@ -88,7 +88,7 @@ DeepSeek-V4-Pro ได้เกินกว่าโมเดลแหล่ง�
 DeepSeek-V4 อาจเป็นขั้นตอนสำคัญที่กำลังถูกดำเนินการโดยกำลังแหล่งที่มาเปิดของจีนในแทร็ก AI ประสิทธิภาพสูง และยังให้คำแนะนำที่ชัดเจนสำหรับนวัตกรรมและการนำไปใช้จริงของระบบนิเวศ AI ภายในประเทศ
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/th/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/th/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     เริ่มใช้ DeepSeek
   </a>
 </div>

@@ -1,5 +1,8 @@
 /** 浏览器 Accept-Language / navigator.language → 站点 locale */
 export const LOCALE_ALIASES: Record<string, string> = {
+  en: 'en',
+  'zh-hant': 'zh-tw',
+  'zh-hans': 'zh-cn',
   'zh-cn': 'zh-cn',
   zh: 'zh-cn',
   'zh-tw': 'zh-tw',
@@ -31,10 +34,10 @@ export const DEFAULT_LOCALE = 'en';
 
 export function resolveLocaleFromLanguageTag(tag: string): string | null {
   const normalized = tag.trim().toLowerCase();
-  if (LOCALE_ALIASES[normalized]) return LOCALE_ALIASES[normalized];
+  if (Object.hasOwn(LOCALE_ALIASES, normalized)) return LOCALE_ALIASES[normalized];
 
   const prefix = normalized.split('-')[0];
-  if (LOCALE_ALIASES[prefix]) return LOCALE_ALIASES[prefix];
+  if (Object.hasOwn(LOCALE_ALIASES, prefix)) return LOCALE_ALIASES[prefix];
 
   return null;
 }
@@ -54,6 +57,7 @@ export function resolveLocaleFromAcceptLanguage(
         : 1;
       return { lang, q: Number.isFinite(q) ? q : 0 };
     })
+    .filter(({ q }) => q > 0 && q <= 1)
     .sort((a, b) => b.q - a.q);
 
   for (const { lang } of preferences) {
@@ -62,4 +66,19 @@ export function resolveLocaleFromAcceptLanguage(
   }
 
   return DEFAULT_LOCALE;
+}
+
+export function blogLanguageRedirect(request: Request): Response {
+  const locale = resolveLocaleFromAcceptLanguage(request.headers.get('Accept-Language'))
+  const destination = new URL(request.url)
+  destination.pathname = `/${locale}/blog/`
+  return new Response(null, {
+    status: 302,
+    headers: {
+      Location: destination.toString(),
+      Vary: 'Accept-Language',
+      'Cache-Control': 'private, no-store',
+      'CDN-Cache-Control': 'no-store',
+    },
+  })
 }

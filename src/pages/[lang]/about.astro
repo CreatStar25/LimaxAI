@@ -1,39 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getAboutContent, getAllLocales } from '../../lib/pages';
+import { getAllLocales } from '../../lib/pages';
+import about from '../../lib/blog-about.json';
 
 export async function getStaticPaths() {
-  return getAllLocales().map((lang) => {
-    const content = getAboutContent(lang);
-    return {
-      params: { lang },
-      props: { currentLang: lang, content },
-    };
-  });
+  return getAllLocales().map((lang) => ({
+    params: { lang },
+    props: { currentLang: lang, content: about[lang as keyof typeof about] },
+  }));
 }
 
 const { currentLang, content } = Astro.props;
+const sentences = new Intl.Segmenter(currentLang, { granularity: 'sentence' });
+const description = [...sentences.segment(content.description)][0]?.segment ?? content.description;
 ---
 
-<BaseLayout title={`${content.title} | LimaxAI`} currentLang={currentLang}>
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-    <h1 class="text-3xl font-bold text-gray-900 mb-10">{content.title}</h1>
-    <div class="prose prose-gray text-gray-600 leading-relaxed space-y-8">
-      {content.sections.map((section) => (
-        <section>
-          {section.heading ? (
-            <h2 class="text-xl font-semibold text-gray-900 mt-10 mb-4 first:mt-0">{section.heading}</h2>
-          ) : null}
-          <div class="space-y-4">
-            {section.paragraphs.map((para) => (
-              <p class="leading-relaxed">{para}</p>
-            ))}
-          </div>
-        </section>
-      ))}
+<BaseLayout title={content.title} description={description.trim()} currentLang={currentLang}>
+  <article class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+    <h1 class="mb-8 text-3xl font-bold text-gray-900">{content.title}</h1>
+    <p class="leading-relaxed text-gray-700">{content.description}</p>
+    <div class="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-gray-100 pt-6 text-blue-700">
+      <a href={`/${currentLang}/blog/`} class="underline">LimaxAI Blog</a>
+      <a href={`https://www.limaxai.com/${currentLang}/about/`} class="underline">{content.platform}</a>
+      <a href="mailto:creatstarwk@outlook.com" class="break-all underline">creatstarwk@outlook.com</a>
     </div>
-    <p class="mt-10 pt-6 border-t border-gray-100">
-      <a href={`/${currentLang}/blog/`} class="text-blue-600 hover:underline">← Blog</a>
-    </p>
-  </div>
+  </article>
 </BaseLayout>

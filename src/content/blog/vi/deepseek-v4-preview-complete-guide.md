@@ -16,7 +16,7 @@ Ngày xuất bản: 25 tháng 4 năm 2026
 Tác giả: DeepSeek HK
 
 <div style="text-align: center; margin: 32px 0;">
-  <a href="https://www.limaxai.com/vi/chat?model=deepseek-v4-flash" style="display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 16px 48px; border-radius: 8px; font-size: 20px; font-weight: bold; text-decoration: none; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(102, 126, 234, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(102, 126, 234, 0.4)';">
+  <a href="https://www.limaxai.com/vi/chat/?model=deepseek-flash" style="display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 16px 48px; border-radius: 8px; font-size: 20px; font-weight: bold; text-decoration: none; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(102, 126, 234, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(102, 126, 234, 0.4)';">
     Bắt Đầu Sử Dụng DeepSeek
   </a>
 </div>
@@ -138,7 +138,7 @@ DeepSeek V4 Preview là một mô hình lớn với những đổi mới công n
 Dù là các tình huống chuyên nghiệp đòi hỏi khả năng suy luận mạnh mẽ hay các ứng dụng quy mô lớn theo đuổi hiệu quả chi phí, dòng V4 đều cung cấp các lựa chọn phù hợp. Nếu bạn muốn trải nghiệm khả năng mạnh mẽ của DeepSeek V4, hãy sử dụng trực tiếp thông qua nền tảng của chúng tôi.
 
 <div style="text-align: center; margin: 40px 0;">
-  <a href="https://www.limaxai.com/vi/chat?model=deepseek-v4-flash" style="display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 18px 56px; border-radius: 8px; font-size: 22px; font-weight: bold; text-decoration: none; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(102, 126, 234, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(102, 126, 234, 0.4)';">
+  <a href="https://www.limaxai.com/vi/chat/?model=deepseek-flash" style="display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 18px 56px; border-radius: 8px; font-size: 22px; font-weight: bold; text-decoration: none; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(102, 126, 234, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(102, 126, 234, 0.4)';">
     Bắt Đầu Sử Dụng DeepSeek
   </a>
 </div>
