@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "vi"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > Bảng ghi lại mức giá khi ra mắt vào tháng 4 năm 2026. Hãy xem mức giá hiện hành của nhà cung cấp trước khi dùng API. Tín dụng LimaxAI và giá RokoAPI được tính riêng. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/vi/price/) · [RokoAPI](https://rokoapi.com/).

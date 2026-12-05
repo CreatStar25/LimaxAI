@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "nl"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > De tabel toont de introductieprijzen van april 2026. Controleer vóór gebruik van de API de actuele tarieven van de aanbieder. LimaxAI-credits en RokoAPI-tarieven staan los van elkaar. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/nl/price/) · [RokoAPI](https://rokoapi.com/).

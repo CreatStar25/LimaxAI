@@ -2,6 +2,7 @@
 // src/pages/[lang]/[slug].astro
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DeepSeekApiRates from '../../components/DeepSeekApiRates.astro';
 import SchemaData from '../../components/SchemaData.astro';
 import { getUi } from '../../i18n/ui';
 
@@ -178,6 +179,7 @@ const structuredAuthor = isLimaxAuthor
 
     {/* 文章正文 */}
     <div class="prose prose-lg prose-blue mx-auto text-gray-700 leading-relaxed [&_table]:block [&_table]:w-full [&_table]:overflow-x-auto [&_table]:whitespace-nowrap sm:[&_table]:whitespace-normal">
+      {postSlug === 'deepseek-v4-official-api-price-announced' && <DeepSeekApiRates lang={entry.data.lang} />}
       <Content />
     </div>
 

@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "tr"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > Tablo, Nisan 2026’daki lansman fiyatlarını gösterir. API’yi kullanmadan önce sağlayıcının güncel fiyatlarına bakın. LimaxAI kredileri ve RokoAPI ücretleri ayrı hesaplanır. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/tr/price/) · [RokoAPI](https://rokoapi.com/).

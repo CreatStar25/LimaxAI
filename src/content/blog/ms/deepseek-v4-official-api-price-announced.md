@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "ms"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > Jadual ini merekodkan harga pelancaran April 2026. Semak kadar semasa penyedia sebelum menggunakan API. Kredit LimaxAI dan kadar RokoAPI dikira secara berasingan. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/ms/price/) · [RokoAPI](https://rokoapi.com/).

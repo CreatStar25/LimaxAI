@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "uk"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > У таблиці наведено ціни на момент запуску у квітні 2026 року. Перед використанням API перевірте чинні тарифи постачальника. Кредити LimaxAI і тарифи RokoAPI розраховують окремо. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/uk/price/) · [RokoAPI](https://rokoapi.com/).
