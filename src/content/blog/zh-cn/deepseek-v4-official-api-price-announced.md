@@ -1,6 +1,6 @@
 ---
-title: "DeepSeek V4震撼亮相, 官方api价格公布"
-description: "记录 DeepSeek V4 Flash 与 Pro 在 2026 年 4 月发布时的官方 API 定价，附现行厂商价、LimaxAI 积分和 RokoAPI 入口。"
+title: "DeepSeek V4 API 价格，Flash 与 Pro 现行费用和首发对比"
+description: "核对 DeepSeek Flash 与 Pro 的现行官方 API 费率与示例，附 2026 年 4 月首发价格、LimaxAI 积分和 RokoAPI。"
 tags: ["deepseek v4", "deepseek 官网", "deepseek教程", "deepseek v4价格"]
 pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
@@ -9,7 +9,7 @@ author: "DeepSeek HK"
 updatedDate: "2026-12-04"
 ---
 
-> 本文价格为 2026 年 4 月发布时的历史记录。调用厂商 API 前请查阅现行价格。LimaxAI 工作台按站内积分计费，RokoAPI 使用独立报价。 [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/zh-cn/price/) · [RokoAPI](https://rokoapi.com/).
+> 本文同时保留 2026 年 4 月的首发价格。最新核对日期与费率见下方现行价格表。LimaxAI 工作台按站内积分计费，RokoAPI 使用独立报价。 [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/zh-cn/price/) · [RokoAPI](https://rokoapi.com/).
 
 关键词：deepseek v4、deepseek 官网、deepseek教程、deepseek v4价格
 
@@ -25,9 +25,24 @@ updatedDate: "2026-12-04"
 
 ![DeepSeek V4震撼亮相, 官方api价格公布](https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png)
 
-今日，DeepSeek官方正式公布了全新V4系列模型的API定价方案，标志着这款备受期待的新一代大模型正式面向全球开发者开放商用服务。DeepSeek V4系列包含Flash和Pro两个版本，均支持100万token超长上下文，在性能大幅提升的同时，实现了成本的显著优化，为AI应用开发提供了更具竞争力的选择。
+2026 年 4 月发布时，DeepSeek 官方公布了全新V4系列模型的API定价方案，标志着这款备受期待的新一代大模型正式面向全球开发者开放商用服务。DeepSeek V4系列包含Flash和Pro两个版本，均支持100万token超长上下文，在性能大幅提升的同时，实现了成本的显著优化，为AI应用开发提供了更具竞争力的选择。
 
-## 模型与定价说明
+## 2026 年 12 月 4 日核对的 DeepSeek API 价格
+
+DeepSeek Flash 的官方 API 模型名为 `deepseek-flash`，当前版本为 `DeepSeek-V4.1-Flash-1017`。Pro 的模型名为 `deepseek-v4-pro`，当前版本为 `DeepSeek-V4-Pro-0813`。两版均列有 100 万 token 上下文和最高 38.4 万 token 输出。按美元每百万 token 计，下表每格依次为非高峰价、高峰价。
+
+| 计费项 | Flash | Pro |
+| --- | ---: | ---: |
+| 输入缓存命中 | $0.003 / $0.006 | $0.022 / $0.044 |
+| 输入缓存未命中 | $0.15 / $0.30 | $0.66 / $1.32 |
+| 输出 | $0.60 / $1.20 | $1.98 / $3.96 |
+
+高峰为周一至周五 UTC 01:00–04:00 和 06:00–10:00，中国法定节假日除外。以高峰时段 10 万未缓存输入、2 万输出为例，Flash 为 $0.054，Pro 为 $0.2112，单独调用的其他工具费用另计。站内积分和网关调用请分别查看各自价格。 [DeepSeek 官方价目](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI 积分](https://www.limaxai.com/zh-cn/price/) · [RokoAPI](https://rokoapi.com/)
+
+如果主要做日常问答、提纲或短代码迭代，先试 Flash。复杂排错或多步规划可以用同一份输入再试 Pro，对照可验证的结果。 [DeepSeek V4 在线体验](https://www.limaxai.com/zh-cn/models/deepseek-v4/)
+
+
+## 2026 年 4 月发布时的模型与定价
 DeepSeek API定价以每百万token为单位计算，token是模型识别的最小文本单位，可以是一个单词、数字甚至标点符号。费用将根据模型实际处理的输入和输出token总数进行计算。
 
 ### 模型详细参数对比
