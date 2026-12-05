@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "sv"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > Tabellen visar lanseringspriserna från april 2026. Kontrollera leverantörens aktuella priser innan du använder API:t. LimaxAI-krediter och RokoAPI-priser beräknas separat. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/sv/price/) · [RokoAPI](https://rokoapi.com/).

@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "fa"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > جدول قیمت‌های زمان عرضه در آوریل ۲۰۲۶ را نشان می‌دهد. پیش از استفاده از API، نرخ فعلی ارائه‌دهنده را بررسی کنید. اعتبار LimaxAI و نرخ RokoAPI جداست. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/fa/price/) · [RokoAPI](https://rokoapi.com/).

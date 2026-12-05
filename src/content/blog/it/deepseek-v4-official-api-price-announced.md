@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "it"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > La tabella riporta i prezzi di lancio di aprile 2026. Consulta le tariffe attuali del fornitore prima di usare l’API. I crediti LimaxAI e le tariffe RokoAPI sono separati. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/it/price/) · [RokoAPI](https://rokoapi.com/).

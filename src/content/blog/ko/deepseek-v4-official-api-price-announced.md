@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "ko"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > 표는 2026년 4월 출시 당시의 요금을 기록한 것입니다. API 사용 전에 제공사의 현재 요금을 확인하세요. LimaxAI 크레딧과 RokoAPI 요금은 별도입니다. [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/ko/price/) · [RokoAPI](https://rokoapi.com/).

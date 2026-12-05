@@ -6,7 +6,7 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "zh-tw"
 author: "DeepSeek HK"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 ---
 
 > 本文所列為 2026 年 4 月發表時的歷史價格。使用原廠 API 前，請查閱現行價格。LimaxAI 工作台點數與 RokoAPI 報價各自計算。 [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/zh-tw/price/) · [RokoAPI](https://rokoapi.com/).

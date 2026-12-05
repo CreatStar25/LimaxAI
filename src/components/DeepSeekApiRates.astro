@@ -1,0 +1,43 @@
+---
+const { lang } = Astro.props;
+const labels: Record<string, string[]> = {
+  en: ['Current API rates as checked on 5 December 2026', 'Billing item', 'Cached input', 'Uncached input', 'Output', 'Off-peak / peak, USD per million tokens'],
+  'zh-tw': ['2026 年 12 月 5 日查核的現行 API 費率', '計費項目', '快取命中輸入', '快取未命中輸入', '輸出', '離峰／尖峰，每百萬 token 的美元費率'],
+  ar: ['أسعار API الحالية بعد مراجعتها في 5 ديسمبر 2026', 'بند الفوترة', 'إدخال من ذاكرة التخزين المؤقت', 'إدخال دون تخزين مؤقت', 'المخرجات', 'خارج الذروة / الذروة، بالدولار لكل مليون رمز'],
+  de: ['Aktuelle API-Preise, geprüft am 5. Dezember 2026', 'Abrechnungsposten', 'Eingabe aus dem Cache', 'Eingabe ohne Cache', 'Ausgabe', 'Nebenzeit / Hauptzeit, USD je Million Tokens'],
+  es: ['Tarifas vigentes de la API, revisadas el 5 de diciembre de 2026', 'Concepto', 'Entrada en caché', 'Entrada fuera de caché', 'Salida', 'Fuera de hora punta / hora punta, USD por millón de tokens'],
+  fa: ['تعرفه‌های جاری API، بررسی‌شده در ۵ دسامبر ۲۰۲۶', 'مورد محاسبه', 'ورودی از حافظهٔ نهان', 'ورودی بدون حافظهٔ نهان', 'خروجی', 'کم‌باری / اوج مصرف، دلار به‌ازای هر میلیون توکن'],
+  fr: ['Tarifs API en vigueur, vérifiés le 5 décembre 2026', 'Poste facturé', 'Entrée mise en cache', 'Entrée hors cache', 'Sortie', 'Heures creuses / heures de pointe, en USD par million de tokens'],
+  hi: ['5 दिसंबर 2026 को जाँची गई मौजूदा API दरें', 'बिलिंग मद', 'कैश वाला इनपुट', 'बिना कैश का इनपुट', 'आउटपुट', 'ऑफ-पीक / पीक, प्रति दस लाख टोकन अमेरिकी डॉलर'],
+  id: ['Tarif API terkini, diperiksa pada 5 Desember 2026', 'Komponen biaya', 'Input dari cache', 'Input tanpa cache', 'Output', 'Di luar jam sibuk / jam sibuk, USD per juta token'],
+  it: ['Tariffe API attuali, verificate il 5 dicembre 2026', 'Voce di costo', 'Input in cache', 'Input senza cache', 'Output', 'Fascia non di punta / di punta, USD per milione di token'],
+  ja: ['2026年12月5日時点で確認したAPI料金', '課金項目', 'キャッシュヒット入力', 'キャッシュミス入力', '出力', 'オフピーク／ピーク、100万トークンあたりの米ドル'],
+  ko: ['2026년 12월 5일에 확인한 현재 API 요금', '과금 항목', '캐시 적중 입력', '캐시 미적중 입력', '출력', '비혼잡 / 혼잡 시간대, 토큰 100만 개당 미국 달러'],
+  ms: ['Kadar API semasa, disemak pada 5 Disember 2026', 'Butiran bil', 'Input daripada cache', 'Input tanpa cache', 'Output', 'Luar waktu puncak / waktu puncak, USD bagi setiap juta token'],
+  nl: ['Actuele API-tarieven, gecontroleerd op 5 december 2026', 'Kostenpost', 'Invoer uit de cache', 'Invoer zonder cache', 'Uitvoer', 'Daluren / piekuren, USD per miljoen tokens'],
+  pl: ['Aktualne stawki API, sprawdzone 5 grudnia 2026 r.', 'Pozycja rozliczenia', 'Dane wejściowe z pamięci podręcznej', 'Dane wejściowe poza pamięcią podręczną', 'Dane wyjściowe', 'Poza szczytem / w szczycie, USD za milion tokenów'],
+  pt: ['Preços atuais da API, verificados em 5 de dezembro de 2026', 'Item de cobrança', 'Entrada em cache', 'Entrada fora do cache', 'Saída', 'Fora do pico / no pico, USD por milhão de tokens'],
+  ro: ['Tarife API actuale, verificate la 5 decembrie 2026', 'Element facturat', 'Intrare din cache', 'Intrare fără cache', 'Ieșire', 'În afara orelor de vârf / la vârf, USD per milion de tokenuri'],
+  ru: ['Действующие тарифы API, проверено 5 декабря 2026 года', 'Позиция тарификации', 'Входные токены из кэша', 'Входные токены вне кэша', 'Выходные токены', 'Вне пиковых часов / в пиковые часы, долл. США за миллион токенов'],
+  sv: ['Aktuella API-priser, kontrollerade den 5 december 2026', 'Debitering', 'Cachad indata', 'Indata utan cacheträff', 'Utdata', 'Utanför högtrafik / under högtrafik, USD per miljon token'],
+  th: ['อัตราค่าบริการ API ปัจจุบัน ตรวจสอบเมื่อ 5 ธันวาคม 2026', 'รายการคิดค่าบริการ', 'อินพุตที่พบในแคช', 'อินพุตที่ไม่พบในแคช', 'เอาต์พุต', 'นอกช่วงพีก / ช่วงพีก คิดเป็นดอลลาร์สหรัฐต่อล้านโทเค็น'],
+  tr: ['5 Aralık 2026 tarihinde doğrulanan güncel API ücretleri', 'Faturalandırma kalemi', 'Önbellekten gelen girdi', 'Önbellek dışı girdi', 'Çıktı', 'Yoğun saatler dışı / yoğun saatler, milyon token başına ABD doları'],
+  uk: ['Чинні тарифи API, перевірено 5 грудня 2026 року', 'Позиція розрахунку', 'Вхідні токени з кешу', 'Вхідні токени поза кешем', 'Вихідні токени', 'Поза піковими годинами / у пікові години, дол. США за мільйон токенів'],
+  vi: ['Giá API hiện hành, đối chiếu ngày 5 tháng 12 năm 2026', 'Mục tính phí', 'Đầu vào có trong bộ nhớ đệm', 'Đầu vào không có trong bộ nhớ đệm', 'Đầu ra', 'Ngoài giờ cao điểm / giờ cao điểm, USD trên một triệu token'],
+};
+const copy = labels[lang];
+const rates = [['$0.003 / $0.006', '$0.022 / $0.044'], ['$0.15 / $0.30', '$0.66 / $1.32'], ['$0.60 / $1.20', '$1.98 / $3.96']];
+---
+{copy && (
+  <section dir={lang === 'ar' || lang === 'fa' ? 'rtl' : 'ltr'} class="mb-8 rounded-xl border border-gray-200 p-4" data-current-deepseek-rates>
+    <h2>{copy[0]}</h2>
+    <p>{copy[5]}</p>
+    <table>
+      <thead><tr><th scope="col">{copy[1]}</th><th scope="col"><bdi>DeepSeek-V4.1-Flash-1017</bdi></th><th scope="col"><bdi>DeepSeek-V4-Pro-0813</bdi></th></tr></thead>
+      <tbody>
+        {rates.map((row, index) => <tr><th scope="row">{copy[index + 2]}</th>{row.map(rate => <td><bdi dir="ltr">{rate}</bdi></td>)}</tr>)}
+      </tbody>
+    </table>
+    <p><a href="https://api-docs.deepseek.com/quick_start/pricing/">DeepSeek API</a> · <a href={`https://www.limaxai.com/${lang}/models/deepseek-v4/`}>DeepSeek V4 · LimaxAI</a></p>
+  </section>
+)}
