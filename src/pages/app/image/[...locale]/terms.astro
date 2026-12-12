@@ -1,0 +1,118 @@
+---
+import * as english from '../../../../legal/image/terms.en.md';
+import * as chinese from '../../../../legal/image/terms.zh-cn.md';
+
+export function getStaticPaths() {
+  return [undefined, 'zh-cn'].map(locale => ({ params: { locale } }));
+}
+
+const zh = Astro.params.locale === 'zh-cn';
+const { Content, getHeadings } = zh ? chinese : english;
+const title = zh ? '服务条款' : 'Terms of Service';
+const app = '图片工具箱：压缩与格式转换';
+const origin = 'https://doc.limaxai.com';
+const enPath = '/app/image/terms/';
+const zhPath = '/app/image/zh-cn/terms/';
+const email = 'app@limaxai.com';
+const contents = zh ? '条款目录' : 'Contents';
+const trader = {
+  developer: 'CreatStar',
+  name: 'CREATSTAR SOFTWARE LIMITED',
+  address: zh
+    ? '香港大角咀通州街 111 號 THE CLOUD 6 樓 12 室'
+    : 'Rm 12, 6/F, THE CLOUD, 111 Tung Chau St, Tai Kok Tsui, Hong Kong',
+  effectiveDate: zh ? '2026年10月1日' : 'October 1, 2026',
+};
+---
+<!doctype html>
+<html lang={zh ? 'zh-CN' : 'en'}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title} | {app}</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href={origin + (zh ? zhPath : enPath)} />
+  <link rel="alternate" hreflang="en" href={origin + enPath} />
+  <link rel="alternate" hreflang="zh-CN" href={origin + zhPath} />
+  <link rel="alternate" hreflang="x-default" href={origin + enPath} />
+</head>
+<body id="top">
+  <header>
+    <div class="bar">
+      <strong><img src="/logo.png" width="30" height="30" alt="" />LimaxAI</strong>
+      <nav aria-label={zh ? '语言' : 'Language'}>
+        <a href={enPath} lang="en" aria-current={!zh ? 'page' : undefined}>English</a>
+        <a href={zhPath} lang="zh-CN" aria-current={zh ? 'page' : undefined}>简体中文</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <strong lang="zh-CN">{app}</strong> · Android
+      <h1>{title}</h1>
+      <p>{zh ? '开发者' : 'Developer'} · {trader.developer}</p>
+      <p>{zh ? '生效日期' : 'Effective date'} · <time datetime="2026-10-01">{trader.effectiveDate}</time></p>
+      <p>{zh ? '服务提供方' : 'Service provider'} · {trader.name}</p>
+      <code>com.limaxai.image</code>
+    </div>
+    <div class="reader">
+      <aside>
+        <details open data-contents>
+          <summary>{contents}</summary>
+          <nav aria-label={contents}>
+            {getHeadings().map(({ slug, text }) => <a href={'#' + slug}>{text}</a>)}
+          </nav>
+        </details>
+      </aside>
+      <article>
+        <Content />
+        <dl>
+          <dt>{zh ? '服务提供方' : 'Service provider'}</dt><dd>{trader.name}</dd>
+          <dt>{zh ? '注册地址' : 'Business address'}</dt><dd>{trader.address}</dd>
+          <dt>{zh ? '联系邮箱' : 'Email'}</dt><dd><a href={'mailto:' + email}>{email}</a></dd>
+          <dt>{zh ? '官方网站' : 'Website'}</dt><dd><a href="https://limaxai.com/">limaxai.com</a></dd>
+        </dl>
+        <p>{zh ? '我们承诺提供符合法律法规要求的产品及服务，并遵守适用的消费者保护及数据保护规定。' : 'We are committed to providing lawful products and services and complying with applicable consumer protection and data protection requirements.'}</p>
+        <a href="#top">{zh ? '返回顶部' : 'Back to top'} ↑</a>
+      </article>
+    </div>
+  </main>
+  <script>
+    const toc = document.querySelector<HTMLDetailsElement>('[data-contents]');
+    if (toc && matchMedia('(max-width: 800px)').matches) toc.open = false;
+  </script>
+</body>
+</html>
+<style>
+  body { color:#334155; font: 1rem/1.8 system-ui,sans-serif; overflow-wrap:anywhere }
+  header,.intro { border-bottom:1px solid #dde3ed }
+  .bar,main { width:min(1080px,90%); margin:auto }
+  .bar,.bar strong,.bar nav { display:flex; align-items:center; gap:8px }
+  .bar { justify-content:space-between; min-height:72px }
+  .bar strong { font-size:1.18rem; color:#121a30 }
+  .bar a { padding:10px 8px; font-size:14px }
+  [aria-current],.intro strong { color:#4338ca; font-weight:700 }
+  .intro { padding:clamp(2rem,5vw,4rem) 0; color:#52617a }
+  h1,article :global(h2) { font-weight:700; color:#101a30; line-height:1.25 }
+  h1 { font-size:clamp(2.2rem,6vw,3.6rem); letter-spacing:-.035em; margin:.3em 0 }
+  code { font-size:.86rem }
+  .reader { display:grid; grid-template-columns:270px minmax(0,1fr); gap:6%; padding:40px 0 80px }
+  details { position:sticky; top:20px; max-height:calc(100vh - 40px); overflow:auto }
+  summary { font-weight:700; cursor:pointer; padding:7px 0 }
+  aside a { display:block; font-size:14px; line-height:1.45; padding:7px 4px; color:#475569 }
+  article :global(h2) { font-size:1.45rem; margin:2em 0 .7em; scroll-margin-top:24px }
+  article :global(h2:first-child) { margin-top:0 }
+  article :global(p),dl { margin-bottom:1em }
+  article :global(ul) { list-style:disc; padding-left:1.5em; margin-bottom:1em }
+  article :global(a),a:hover { color:#4338ca; text-decoration:underline; text-underline-offset:3px }
+  dl { background:#f5f7fb; padding:20px; display:grid; grid-template-columns:35% 1fr; gap:8px; border-radius:12px }
+  dt { font-weight:600 }
+  @media(max-width:800px) {
+    .reader { display:block; padding-top:20px }
+    details { max-height:none; position:static; margin-bottom:32px }
+    aside a { padding:12px 4px }
+    dl { display:block }
+    dd + dt { margin-top:12px }
+  }
+  @media print { header,aside,article > a { display:none } .reader { display:block } }
+</style>
