@@ -1,33 +1,23 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import TutorialLayout from '../../../components/TutorialLayout.astro';
+import { localizeMainSiteUrl } from '../../../utils/main-site-links.js';
 import { LOCALES } from '../../../i18n/ui';
-import {
-  getTutorialList,
-  getTutorialArticle,
-  getTutorialLabels,
-  getFirstTutorialSlug,
-} from '../../../lib/tutorials';
+import { getTutorialList, getTutorialArticle } from '../../../lib/tutorials';
 
 export async function getStaticPaths() {
   return LOCALES.map((lang) => {
-    const slug = getFirstTutorialSlug(lang);
-    const article = getTutorialArticle(slug, lang)!;
-    const list = getTutorialList(lang);
-    return {
-      params: { lang },
-      props: {
-        currentLang: lang,
-        slug,
-        article,
-        list: list.map((e) => ({ slug: e.slug, title: e.title })),
-        labels: getTutorialLabels(lang),
-      },
-    };
+    const list = getTutorialList(lang).map(({ slug }) => {
+      const article = getTutorialArticle(slug, lang);
+      if (!article) throw new Error(`Missing tutorial: ${lang}/${slug}`);
+      return { slug, title: article.title, intro: article.intro };
+    });
+    return { params: { lang }, props: { currentLang: lang, list } };
   });
 }
 
-const { currentLang, slug, article, list, labels } = Astro.props;
+const { currentLang, list } = Astro.props;
+const featured = getTutorialArticle(list[0].slug, currentLang)!;
+const cta = featured.sections.flatMap(section => section.blocks).find(block => block.type === 'cta');
 const siteBase = (Astro.site?.href ?? 'https://blog.limaxai.com').replace(/\/$/, '');
 const backToBlogByLocale: Record<string, string> = {
   en: 'Blog',
@@ -83,13 +73,17 @@ const tutorialSeoTitleByLocale: Record<string, string> = {
   ro: 'Tutoriale LimaxAI | Ghiduri de utilizare și instrucțiuni practice pentru instrumente AI',
 };
 const tutorialSeoTitle = tutorialSeoTitleByLocale[currentLang] ?? tutorialSeoTitleByLocale.en;
-const tutorialSeoDescription = `${tutorialSeoTitle}. ${article.intro}`;
+const [heading, subtitle] = tutorialSeoTitle.split(' | ');
+const tutorialSeoDescription = `${subtitle}. ${list[0].title} · ${list[1].title}`;
 ---
 
 <BaseLayout title={tutorialSeoTitle} description={tutorialSeoDescription} canonical={`${siteBase}/${currentLang}/tutorials/`} currentLang={currentLang}>
+  <div dir={currentLang === "ar" || currentLang === "fa" ? "rtl" : "ltr"}>
   <div class="bg-white border-b border-gray-100 py-6">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <a href={`/${currentLang}/blog/`} class="text-sm text-gray-500 hover:text-blue-600 transition-colors">← {backToBlog}</a>
+      <h1 class="mt-4 text-3xl font-bold tracking-tight text-gray-900">{heading}</h1>
+      <p class="mt-2 text-gray-600">{subtitle}</p>
     </div>
   </div>
   {currentLang === 'ja' && (
@@ -102,5 +96,18 @@ const tutorialSeoDescription = `${tutorialSeoTitle}. ${article.intro}`;
       </ul>
     </nav>
   )}
-  <TutorialLayout currentLang={currentLang} slug={slug} article={article} list={list} labels={labels} />
+  <ul class="mx-auto grid max-w-7xl gap-x-10 gap-y-7 px-4 py-8 sm:px-6 lg:grid-cols-2 lg:px-8">
+    {list.map((entry, index) => (
+      <li class="min-w-0 break-words border-t border-gray-200 pt-4">
+        <h2 class="text-lg font-semibold leading-snug">
+          <a class="block py-2 text-blue-800 underline-offset-4 hover:underline focus-visible:underline" href={`/${currentLang}/tutorials/${entry.slug}/`}>{entry.title}</a>
+        </h2>
+        <p class="text-sm leading-relaxed text-gray-600">{entry.intro}</p>
+        {index === 0 && cta && (
+          <a class="mt-2 inline-flex min-h-11 items-center font-medium text-blue-700 underline" href={localizeMainSiteUrl(cta.url, currentLang)}>{cta.text}</a>
+        )}
+      </li>
+    ))}
+  </ul>
+  </div>
 </BaseLayout>

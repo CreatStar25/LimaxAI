@@ -6,11 +6,7 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
-const locales = [
-  'en', 'zh-cn', 'zh-tw', 'es', 'ar', 'pt', 'id', 'ms', 'fr', 'ru',
-  'hi', 'ja', 'de', 'ko', 'tr', 'vi', 'th', 'it', 'fa', 'nl', 'pl',
-  'sv', 'uk', 'ro',
-];
+import { supportedLocales as locales } from '../src/utils/main-site-links.js';
 const read = (...parts) => readFileSync(join(dist, ...parts), 'utf8');
 const htmlCache = new Map();
 const readUrl = (urlString) => {
@@ -67,10 +63,23 @@ for (const urlString of urls) {
   const robotsTags = tags(html, 'meta').filter(tag => attr(tag, 'name')?.toLowerCase() === 'robots');
   assert.equal(robotsTags.length, 1, `${url.pathname}: robots meta count`);
   const robotsDirectives = (attr(robotsTags[0], 'content') || '').split(',').map(value => value.trim());
+  assert.ok(!robotsDirectives.some(value => /^(noindex|none)$/i.test(value)), `${url.pathname}: noindex in sitemap`);
   assert.ok(robotsDirectives.includes('max-image-preview:large'), `${url.pathname}: large image previews not enabled`);
   assert.ok(robotsDirectives.includes('max-snippet:-1'), `${url.pathname}: unrestricted text preview not enabled`);
   assert.ok(robotsDirectives.includes('max-video-preview:-1'), `${url.pathname}: unrestricted video preview not enabled`);
   const locale = url.pathname.split('/').filter(Boolean)[0] || 'root';
+  assert.ok(locales.includes(locale), `${url.pathname}: unsupported locale`);
+  assert.equal(attr(tags(html, 'html')[0], 'lang')?.toLowerCase(), locale, `${url.pathname}: HTML language`);
+  if (url.pathname === `/${locale}/tutorials/`) {
+    const directoryHeading = textContent(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '');
+    assert.equal(directoryHeading, pageTitle.split(' | ')[0], `${url.pathname}: tutorial directory heading`);
+    const links = new Set(tags(html, 'a').map(tag => attr(tag, 'href')));
+    const articles = urls.filter(item => item.startsWith(urlString) && item !== urlString);
+    assert.ok(articles.length > 0, `${url.pathname}: empty tutorial directory`);
+    for (const article of articles) {
+      assert.ok(links.has(new URL(article).pathname), `${url.pathname}: missing link to ${article}`);
+    }
+  }
   const titleKey = `${locale}\u0000${pageTitle}`;
   const descriptionKey = `${locale}\u0000${pageDescription}`;
   titlesByLocale.set(titleKey, [...(titlesByLocale.get(titleKey) || []), urlString]);
@@ -140,6 +149,7 @@ for (const urlString of urls) {
   for (const alternate of alternates) {
     assert.ok(urls.includes(alternate.href), `${url.pathname}: missing hreflang target ${alternate.href}`);
     if (alternate.lang !== 'x-default') {
+      assert.equal(alternate.lang?.toLowerCase(), new URL(alternate.href).pathname.split('/')[1], `${url.pathname}: hreflang language mismatch`);
       const targetAlternates = tags(readUrl(alternate.href), 'link')
         .filter(tag => attr(tag, 'rel') === 'alternate');
       assert.ok(targetAlternates.some(tag => attr(tag, 'href') === urlString), `${url.pathname}: non-reciprocal hreflang ${alternate.href}`);
