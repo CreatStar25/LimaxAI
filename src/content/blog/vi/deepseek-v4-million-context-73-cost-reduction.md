@@ -15,7 +15,7 @@ Ngày phát hành: 24 tháng 4 năm 2026
 Tác giả: DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/vi/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/vi/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     Bắt đầu sử dụng DeepSeek
   </a>
 </div>
@@ -88,7 +88,7 @@ Phiên bản này thực hiện định vị khác biệt của Pro và Flash, g
 DeepSeek-V4 có thể là một bước quan trọng mà lực lượng mã nguồn mở Trung Quốc đã thực hiện trên lĩnh vực AI hiệu suất cao, và cũng cung cấp hướng dẫn rõ ràng cho sự đổi mới và triển khai của hệ sinh thái AI nội địa.
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/vi/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/vi/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     Bắt đầu sử dụng DeepSeek
   </a>
 </div>

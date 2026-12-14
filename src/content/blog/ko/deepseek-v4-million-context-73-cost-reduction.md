@@ -15,7 +15,7 @@ author: "DeepSeek HK"
 저자: DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/ko/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/ko/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     DeepSeek 사용 시작하기
   </a>
 </div>
@@ -88,7 +88,7 @@ DeepSeek-V4의 출시는 기술과 아키텍처에 대한 팀의 축적을 보�
 DeepSeek-V4는 고성능 AI 분야에서 중국 오픈 소스 세력이 내디딘 중요한 발걸음일 수 있으며, 국내 AI 생태계의 혁신과 적용에 대한 명확한 가이드라인도 제공합니다.
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/ko/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/ko/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     DeepSeek 사용 시작하기
   </a>
 </div>

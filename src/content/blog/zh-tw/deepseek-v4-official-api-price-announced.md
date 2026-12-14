@@ -6,7 +6,10 @@ pubDate: "2026-04-25"
 heroImage: "https://img.limaxai.com/aiweb/deepseek-blog-limax-260424-4.png"
 lang: "zh-tw"
 author: "DeepSeek HK"
+updatedDate: "2026-12-04"
 ---
+
+> 本文所列為 2026 年 4 月發表時的歷史價格。使用原廠 API 前，請查閱現行價格。LimaxAI 工作台點數與 RokoAPI 報價各自計算。 [DeepSeek API](https://api-docs.deepseek.com/quick_start/pricing/) · [LimaxAI](https://www.limaxai.com/zh-tw/price/) · [RokoAPI](https://rokoapi.com/).
 
 關鍵字：deepseek v4、deepseek 官網、deepseek 教學、deepseek v4 價格
 
@@ -15,7 +18,7 @@ author: "DeepSeek HK"
 作者：DeepSeek HK
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://www.limaxai.com/zh-tw/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/zh-tw/chat/?model=deepseek-flash" style="display: inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 1.2rem; box-shadow: 0 4px 14px 0 rgba(102, 126, 234, 0.4); transition: all 0.3s ease;">
     開始使用 deepseek
   </a>
 </div>
@@ -71,7 +74,7 @@ deepseek-v4-pro 版本針對複雜推理、專業領域任務進行了優化，�
 4. 開始構建您的 AI 應用
 
 <div style="text-align: center; margin: 3rem 0;">
-  <a href="https://www.limaxai.com/zh-tw/chat?model=deepseek-v4-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
+  <a href="https://www.limaxai.com/zh-tw/chat/?model=deepseek-flash" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 1.3rem; box-shadow: 0 6px 20px 0 rgba(102, 126, 234, 0.5); transition: all 0.3s ease;">
     開始使用 deepseek
   </a>
 </div>

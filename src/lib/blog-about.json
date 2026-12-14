@@ -1,0 +1,122 @@
+{
+  "en": {
+    "title": "About the LimaxAI Blog",
+    "description": "The LimaxAI Blog publishes model news, comparisons and practical tutorials. We link to primary sources where available and distinguish provider demonstrations from our own tests. If you spot an outdated price or an error, contact LimaxAI and include the article URL.",
+    "platform": "About LimaxAI"
+  },
+  "zh-cn": {
+    "title": "关于 LimaxAI Blog",
+    "description": "LimaxAI Blog 发布模型动态、比较评测和实用教程。文章在有原始资料时附上出处，并区分厂商演示与本站实测。如发现价格过期或内容错误，请联系 LimaxAI 并附文章链接。",
+    "platform": "关于 LimaxAI"
+  },
+  "zh-tw": {
+    "title": "關於 LimaxAI Blog",
+    "description": "LimaxAI Blog 刊載模型消息、比較評測及實用教學。文章會註明可查的原始資料，並區分供應商示範和本站實測。如發現價格過期或內容有誤，請聯絡 LimaxAI 並附上文章網址。",
+    "platform": "關於 LimaxAI"
+  },
+  "ja": {
+    "title": "LimaxAIブログについて",
+    "description": "LimaxAIブログでは、モデルの最新情報、比較、使い方を紹介します。確認できる一次情報を示し、提供元のデモと独自の検証を区別します。料金や記事の誤りに気づいたら、記事のURLを添えてLimaxAIにご連絡ください。",
+    "platform": "LimaxAIについて"
+  },
+  "de": {
+    "title": "Über den LimaxAI-Blog",
+    "description": "Der LimaxAI-Blog veröffentlicht aktuelle Modellmeldungen, Vergleiche und Anleitungen. Wir verlinken verfügbare Primärquellen und kennzeichnen Anbieterdemos und eigene Tests. Melde veraltete Preise oder Fehler bitte mit der Artikeladresse an LimaxAI.",
+    "platform": "Über LimaxAI"
+  },
+  "es": {
+    "title": "Acerca del blog de LimaxAI",
+    "description": "El blog de LimaxAI publica novedades, comparativas y tutoriales. Enlazamos fuentes primarias disponibles y distinguimos las demostraciones de los proveedores de nuestras pruebas. Si encuentras un error o un precio desactualizado, escribe a LimaxAI con el enlace del artículo.",
+    "platform": "Acerca de LimaxAI"
+  },
+  "ar": {
+    "title": "عن مدونة LimaxAI",
+    "description": "تنشر مدونة LimaxAI أخبار النماذج والمقارنات والشروحات العملية. نربط بالمصادر الأصلية المتاحة ونميّز عروض المزودين عن اختباراتنا. إذا وجدت سعرًا قديمًا أو خطأً، راسل LimaxAI وأرفق رابط المقال.",
+    "platform": "عن LimaxAI"
+  },
+  "fa": {
+    "title": "دربارهٔ وبلاگ LimaxAI",
+    "description": "وبلاگ LimaxAI اخبار مدل‌ها، مقایسه‌ها و آموزش‌های کاربردی را منتشر می‌کند. به منابع اصلی در دسترس پیوند می‌دهیم و نمایش‌های عرضه‌کنندگان را از آزمون‌های خودمان جدا می‌کنیم. اگر قیمت قدیمی یا اشتباهی دیدید، نشانی مطلب را برای LimaxAI بفرستید.",
+    "platform": "دربارهٔ LimaxAI"
+  },
+  "pt": {
+    "title": "Sobre o blog da LimaxAI",
+    "description": "O blog da LimaxAI publica notícias de modelos, comparações e tutoriais. Indicamos fontes primárias disponíveis e distinguimos demonstrações dos fornecedores de testes próprios. Se encontrar um erro ou preço desatualizado, envie o link do artigo à LimaxAI.",
+    "platform": "Sobre a LimaxAI"
+  },
+  "id": {
+    "title": "Tentang blog LimaxAI",
+    "description": "Blog LimaxAI memuat berita model, perbandingan, serta tutorial. Kami mencantumkan sumber primer yang tersedia dan membedakan demo penyedia dari pengujian kami. Jika ada kesalahan atau harga lama, hubungi LimaxAI dengan menyertakan tautan artikel.",
+    "platform": "Tentang LimaxAI"
+  },
+  "ms": {
+    "title": "Tentang blog LimaxAI",
+    "description": "Blog LimaxAI menerbitkan berita model, perbandingan dan panduan praktikal. Kami memautkan sumber asal yang tersedia dan membezakan demo pembekal daripada ujian kami. Jika menemui kesilapan atau harga lama, hubungi LimaxAI dengan pautan artikel.",
+    "platform": "Tentang LimaxAI"
+  },
+  "fr": {
+    "title": "À propos du blog LimaxAI",
+    "description": "Le blog LimaxAI publie des actualités sur les modèles, des comparatifs et des tutoriels. Nous indiquons les sources primaires disponibles et distinguons les démonstrations des fournisseurs de nos essais. Signalez une erreur ou un tarif obsolète en joignant le lien de l’article.",
+    "platform": "À propos de LimaxAI"
+  },
+  "ru": {
+    "title": "О блоге LimaxAI",
+    "description": "В блоге LimaxAI выходят новости о моделях, сравнения и инструкции. Мы ссылаемся на доступные первоисточники и отделяем демонстрации поставщиков от собственных тестов. Если вы заметили ошибку или устаревшую цену, пришлите LimaxAI ссылку на статью.",
+    "platform": "О LimaxAI"
+  },
+  "hi": {
+    "title": "LimaxAI ब्लॉग के बारे में",
+    "description": "LimaxAI ब्लॉग मॉडल से जुड़ी ख़बरें, तुलनाएँ और उपयोगी निर्देश प्रकाशित करता है। जहाँ संभव हो, हम मूल स्रोत देते हैं और प्रदाताओं के डेमो को अपनी जाँच से अलग दिखाते हैं। पुरानी कीमत या गलती दिखे तो लेख की लिंक के साथ LimaxAI को बताएँ।",
+    "platform": "LimaxAI के बारे में"
+  },
+  "ko": {
+    "title": "LimaxAI 블로그 소개",
+    "description": "LimaxAI 블로그는 모델 소식, 비교 분석과 사용법을 다룹니다. 확인할 수 있는 원자료를 연결하고, 제공사의 데모와 자체 테스트를 구분합니다. 틀린 내용이나 오래된 가격을 발견했다면 글 주소와 함께 LimaxAI에 알려 주세요.",
+    "platform": "LimaxAI 소개"
+  },
+  "tr": {
+    "title": "LimaxAI blogu hakkında",
+    "description": "LimaxAI blogu model haberleri, karşılaştırmalar ve uygulamalı kılavuzlar yayımlar. Erişilebilir birincil kaynakları paylaşır, sağlayıcı demolarını kendi testlerimizden ayırırız. Hata ya da eski fiyat görürseniz yazının bağlantısını LimaxAI’ye gönderin.",
+    "platform": "LimaxAI hakkında"
+  },
+  "vi": {
+    "title": "Giới thiệu blog LimaxAI",
+    "description": "Blog LimaxAI đăng tin về mô hình, bài so sánh và hướng dẫn thực hành. Chúng tôi dẫn nguồn gốc khi có thể và phân biệt bản trình diễn của nhà cung cấp với thử nghiệm của mình. Nếu thấy lỗi hoặc giá cũ, hãy gửi LimaxAI liên kết bài viết.",
+    "platform": "Giới thiệu LimaxAI"
+  },
+  "th": {
+    "title": "เกี่ยวกับบล็อก LimaxAI",
+    "description": "บล็อก LimaxAI นำเสนอข่าวโมเดล การเปรียบเทียบ และคู่มือใช้งาน เราให้ลิงก์แหล่งข้อมูลต้นทางที่เข้าถึงได้และแยกตัวอย่างจากผู้ให้บริการออกจากการทดสอบของเรา หากพบข้อผิดพลาดหรือราคาเก่า โปรดส่งลิงก์บทความให้ LimaxAI",
+    "platform": "เกี่ยวกับ LimaxAI"
+  },
+  "it": {
+    "title": "Informazioni sul blog LimaxAI",
+    "description": "Il blog LimaxAI pubblica novità sui modelli, confronti e guide pratiche. Indichiamo le fonti primarie disponibili e distinguiamo le demo dei fornitori dai nostri test. Puoi segnalare un errore o un prezzo obsoleto inviando a LimaxAI il link dell’articolo.",
+    "platform": "Informazioni su LimaxAI"
+  },
+  "nl": {
+    "title": "Over de LimaxAI-blog",
+    "description": "Op de LimaxAI-blog publiceren we modelnieuws, vergelijkingen en praktische handleidingen. We linken naar beschikbare primaire bronnen en maken onderscheid tussen demo’s van aanbieders en eigen tests. Meld een fout of verouderde prijs aan LimaxAI met de link naar het artikel.",
+    "platform": "Over LimaxAI"
+  },
+  "pl": {
+    "title": "O blogu LimaxAI",
+    "description": "Blog LimaxAI publikuje wiadomości o modelach, porównania i poradniki. Podajemy dostępne źródła pierwotne i odróżniamy pokazy dostawców od własnych testów. Jeśli zauważysz błąd lub nieaktualną cenę, prześlij LimaxAI link do artykułu.",
+    "platform": "O LimaxAI"
+  },
+  "sv": {
+    "title": "Om LimaxAI-bloggen",
+    "description": "LimaxAI-bloggen publicerar modellnyheter, jämförelser och praktiska guider. Vi länkar till tillgängliga förstahandskällor och skiljer leverantörernas demonstrationer från egna tester. Kontakta LimaxAI med artikellänken om du hittar ett fel eller ett inaktuellt pris.",
+    "platform": "Om LimaxAI"
+  },
+  "uk": {
+    "title": "Про блог LimaxAI",
+    "description": "У блозі LimaxAI публікуються новини про моделі, порівняння та практичні посібники. Ми посилаємося на доступні першоджерела й розмежовуємо демонстрації постачальників і власні тести. Якщо помітите помилку чи застарілу ціну, надішліть LimaxAI посилання на статтю.",
+    "platform": "Про LimaxAI"
+  },
+  "ro": {
+    "title": "Despre blogul LimaxAI",
+    "description": "Blogul LimaxAI publică noutăți despre modele, comparații și ghiduri practice. Indicăm sursele primare disponibile și diferențiem demonstrațiile furnizorilor de testele noastre. Dacă observi o eroare sau un preț vechi, trimite către LimaxAI linkul articolului.",
+    "platform": "Despre LimaxAI"
+  }
+}

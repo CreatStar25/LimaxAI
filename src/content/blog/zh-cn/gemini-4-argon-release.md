@@ -1,13 +1,16 @@
 ---
 title: "Gemini 4 Argon 正式发布，Google 旗舰推理模型带来 100 万 Token 长输出"
-description: "Gemini 4 Argon 正式发布，1M 统一上下文加 100 万 Token 长输出，首发价每百万输入 2 美元，本文整理参数、价格、亮点与上手方式。"
+description: "回顾 Gemini 4 Argon 的发布、上下文与长输出能力，了解首发价格的适用时间，并从 LimaxAI 进入对应模型。"
 tags: ["Gemini 4 Argon", "Google", "大模型发布", "AI API", "长上下文"]
 pubDate: "2026-10-14"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-261014-2.webp"
 lang: "zh-cn"
+updatedDate: "2026-12-04"
 ---
 
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+> 下文保留发布时的费率记录。首发优惠所列截止日期为 2026 年 11 月 30 日。当前厂商 API 费用以 [Google 官方价目](https://ai.google.dev/gemini-api/docs/pricing)为准。LimaxAI 的站内积分和 RokoAPI 报价适用各自规则。
+
+**[在 LimaxAI 试用 Gemini 4 Argon](https://www.limaxai.com/zh-cn/chat/?model=gemini-4-argon)**
 
 ![DeepMind 官方模型卡页面显示 Gemini 4 Argon 于 2026 年 10 月 13 日发布](https://img.limaxai.com/aiweb/limaxai-261014-2.webp)
 
@@ -74,7 +77,7 @@ lang: "zh-cn"
 
 有一个成本细节要提醒。思考 Token 和回答 Token 都从那个统一池子里扣，计费时思考部分按输出价算。把思考档位开到 high 跑长任务，账单上输出那一栏会比你想的长，预算紧张的任务记得先把档位降到 medium 对比一下质量差，很多时候 low 和 high 的差距没有价格差距大。
 
-## 首发价 2 美元输入 10 美元输出，12 月 1 日涨价
+## 发布时价格记录
 
 价格这块信息量比较大，我拆成两张表说。
 
@@ -85,9 +88,9 @@ lang: "zh-cn"
 | 首发价（至 2026-11-30） | $2.00 | $10.00 | $0.10 |
 | 标准价（2026-12-01 起） | $4.00 | $20.00 | $0.20 |
 
-首发价打了对折，截止日期是 2026 年 11 月 30 日，12 月 1 日起恢复标准价。也就是说接下来一个半月是上手试成本的最好窗口，跑通了再决定要不要长期用。
+首发价打了对折，截止日期是 2026 年 11 月 30 日，12 月 1 日起恢复标准价。这段优惠仅适用于当时的首发期。
 
-对比一下上一代，首发价的 Argon 比标准价的 Gemini 3.1 Pro 还便宜，输出端便宜大约一成，输入端基本持平。用官方牌价逼着用户从 3.1 Pro 往新模型迁，这个意图已经写在价格表上了。手里还有老模型生产流量的，这一个半月正好做迁移验证。
+对比一下上一代，首发价的 Argon 比标准价的 Gemini 3.1 Pro 还便宜，输出端便宜大约一成，输入端基本持平。用官方牌价逼着用户从 3.1 Pro 往新模型迁，这个意图已经写在价格表上了。迁移前应按当前费率重新估算。
 
 第二张是周边计费项，这些不影响上手但影响账单。
 
@@ -173,7 +176,7 @@ Live API 不支持。做实时语音对话的，现阶段还得留在 Gemini Omn
 
 **跟 Gemini 3.1 Pro 比值得换吗？**
 
-纯参数和分数都是代差级的提升，首发价还比 3.1 Pro 标准价低。手里有跑在 3.1 Pro 上的生产流量，这一个半月的折扣窗口正好用来做迁移验证。
+纯参数和分数都是代差级的提升，首发价还比 3.1 Pro 标准价低。评估迁移时应使用当前适用的费率。
 
 ## 现在去哪用上它
 
@@ -183,6 +186,8 @@ Live API 不支持。做实时语音对话的，现阶段还得留在 Gemini Omn
 
 如果你想看它跟 GPT-6 Astra、Claude Fable 5.1 在 19 项基准上的逐项对比，以及到底什么任务该选它什么任务该避开，可以看我整理的评测对比文。对长上下文成本敏感的话，DeepSeek V4 降价那篇也有可以对照的数据。
 
-首发价 11 月 30 日截止，想试的话，这两周就是最好的时候。
+首发优惠已按原公告时间结束。可在 LimaxAI 的模型入口查看当前可用性。
 
 以上。
+
+[查看 Gemini 4 Argon 与 GPT-6 Astra、Claude Fable 5.1 的对比评测](/zh-cn/gemini-4-argon-benchmarks-vs-gpt6-claude/)
