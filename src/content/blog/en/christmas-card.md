@@ -1,6 +1,6 @@
 ---
 title: "Design a personal Christmas card and export a PNG"
-description: "Write for one recipient. A single shared memory often makes a stronger card than a long seasonal message. The browser editor keeps the picture on your devi"
+description: "Turn one photo into a printable Christmas card with a custom greeting, signature and year. Edit the words and export a PNG in your browser."
 pubDate: "2026-12-17"
 heroImage: "https://blog.limaxai.com/christmas/ai-christmas-card-maker.webp"
 lang: "en"

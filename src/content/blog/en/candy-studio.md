@@ -1,6 +1,6 @@
 ---
 title: "How to light a candy cane Christmas portrait"
-description: "A peppermint swirl works best just outside the cheek. A red stripe across a lip or an eye ruins the illusion."
+description: "Light a selfie for a peppermint studio portrait. Learn where to leave room for the candy cane and how to check the final crop."
 pubDate: "2026-12-17"
 heroImage: "https://blog.limaxai.com/christmas/ai-christmas-photoshoot.webp"
 lang: "en"

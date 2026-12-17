@@ -1,6 +1,6 @@
 ---
 title: "Put Santa in your living room without moving the furniture"
-description: "Use an empty area near the tree. A visible floor and a door frame give the model clues about scale. Share the finished picture as a fictional AI scene."
+description: "Add Santa to your living room photo. Use floor space, light direction and furniture scale to make a playful fictional scene."
 pubDate: "2026-12-17"
 heroImage: "https://blog.limaxai.com/christmas/catch-santa-in-my-house.webp"
 lang: "en"

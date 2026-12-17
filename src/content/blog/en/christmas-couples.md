@@ -1,6 +1,6 @@
 ---
 title: "15 Christmas couple poses across four photo styles"
-description: "Use these as shooting prompts before opening the editor. A photo of both people in the actual pose gives the model less to invent."
+description: "Try 15 poses for two people across Christmas markets, cozy pajamas, snowy nights and photo booth strips. Each idea links to a matching preset."
 pubDate: "2026-12-17"
 heroImage: "https://blog.limaxai.com/christmas/ai-christmas-couple-photo.webp"
 lang: "en"

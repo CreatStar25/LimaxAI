@@ -1,6 +1,6 @@
 ---
 title: "Make a Christmas family portrait from one group photo"
-description: "Start by counting everyone in the frame, including the dog. This workflow uses one group picture, so take the group shot before opening the editor."
+description: "Make a family Christmas portrait from one group photo. Check face spacing, pet markings and head counts across five holiday styles."
 pubDate: "2026-12-17"
 heroImage: "https://blog.limaxai.com/christmas/ai-family-christmas-photo.webp"
 lang: "en"

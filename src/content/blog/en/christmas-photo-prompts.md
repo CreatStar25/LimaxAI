@@ -1,6 +1,6 @@
 ---
 title: "20 Christmas photo prompts for real rooms, portraits and pets"
-description: "Choose the constraint first. A room needs fixed walls and perspective. A portrait needs stable eyes and skin tone. A pet needs recognizable fur markings."
+description: "Copy 20 Christmas photo prompts for portraits, family groups, pets and living rooms. Each prompt links to its matching style."
 pubDate: "2026-12-17"
 heroImage: "https://blog.limaxai.com/christmas/ai-christmas-photoshoot.webp"
 lang: "en"
