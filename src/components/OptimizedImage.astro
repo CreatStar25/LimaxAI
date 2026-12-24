@@ -26,13 +26,9 @@ const {
   fallback = 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjBmMGYwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIwLjM1ZW0iIGZpbGw9IiM2NjYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij5JbWFnZSBub3QgYXZhaWxhYmxlPC90ZXh0Pjwvc3ZnPg'
 } = Astro.props;
 
-// 检查是否为外部 URL
-const isExternal = src.startsWith('http');
-const finalSrc = src;
-
 // 生成图片属性
 const imgAttrs = {
-  src: finalSrc,
+  src,
   alt,
   width,
   height,
@@ -40,7 +36,6 @@ const imgAttrs = {
   loading,
   decoding: loading === 'lazy' ? 'async' : 'sync' as 'async' | 'sync',
   fetchpriority: priority ? 'high' as const : undefined,
-  'data-src': isExternal ? finalSrc : undefined,
   onerror: `this.onerror=null; this.src='${fallback}';`,
   onload: `this.classList.add('loaded');`,
 };
@@ -63,28 +58,3 @@ const imgAttrs = {
   class={`optimized-image ${className}`}
   style={placeholder && `background-image: url('${placeholder}'); background-size: cover;`}
 />
-
-<script is:inline>
-  // 图片观察器，用于懒加载
-  if ('IntersectionObserver' in window && document.querySelectorAll('img[loading="lazy"]').length > 0) {
-    const imageObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const img = entry.target as HTMLImageElement;
-          const dataSrc = img.getAttribute('data-src');
-          if (dataSrc && img.src !== dataSrc) {
-            img.src = dataSrc;
-          }
-          imageObserver.unobserve(img);
-        }
-      });
-    }, {
-      rootMargin: '50px 0px',
-      threshold: 0.1
-    });
-
-    document.querySelectorAll('img[loading="lazy"][data-src]').forEach((img) => {
-      imageObserver.observe(img);
-    });
-  }
-</script>

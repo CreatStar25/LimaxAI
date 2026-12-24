@@ -120,7 +120,7 @@ const absoluteImage = image
 const openGraphImageDimensions = remoteImageDimensions[absoluteImage] || { width: 1200, height: 630 };
 ---
 
-<html lang={currentLang}>
+<html lang={currentLang} dir={['ar', 'fa'].includes(currentLang) ? 'rtl' : 'ltr'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
@@ -237,7 +237,7 @@ const openGraphImageDimensions = remoteImageDimensions[absoluteImage] || { width
     ></script>
     <script define:vars={{ GA_MEASUREMENT_ID }}>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      const gtag = window.gtag ||= function () { window.dataLayer.push(arguments); };
       gtag('js', new Date());
 
       gtag('config', GA_MEASUREMENT_ID);
@@ -259,15 +259,7 @@ const openGraphImageDimensions = remoteImageDimensions[absoluteImage] || { width
     <Footer currentLang={currentLang} />
 
     {/* 性能监控 */}
-    <PerformanceMonitor 
-      gaMeasurementId={GA_MEASUREMENT_ID}
-      trackCWV={true}
-      trackCLS={true}
-      trackFID={true}
-      trackLCP={true}
-      trackINP={true}
-      debug={false}
-    />
+    <PerformanceMonitor />
 
     {/* SEO 检查清单 (开发环境) */}
     <SeoChecklist 

@@ -1,33 +1,27 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import TutorialLayout from '../../../components/TutorialLayout.astro';
 import { LOCALES } from '../../../i18n/ui';
 import {
   getTutorialList,
   getTutorialArticle,
   getTutorialLabels,
-  getFirstTutorialSlug,
 } from '../../../lib/tutorials';
 
 export async function getStaticPaths() {
   return LOCALES.map((lang) => {
-    const slug = getFirstTutorialSlug(lang);
-    const article = getTutorialArticle(slug, lang)!;
     const list = getTutorialList(lang);
     return {
       params: { lang },
       props: {
         currentLang: lang,
-        slug,
-        article,
-        list: list.map((e) => ({ slug: e.slug, title: e.title })),
+        list: list.map(({ slug, title }) => ({ slug, title, intro: getTutorialArticle(slug, lang)?.intro })),
         labels: getTutorialLabels(lang),
       },
     };
   });
 }
 
-const { currentLang, slug, article, list, labels } = Astro.props;
+const { currentLang, list, labels } = Astro.props;
 const siteBase = (Astro.site?.href ?? 'https://blog.limaxai.com').replace(/\/$/, '');
 const backToBlogByLocale: Record<string, string> = {
   en: 'Blog',
@@ -83,14 +77,29 @@ const tutorialSeoTitleByLocale: Record<string, string> = {
   ro: 'Tutoriale LimaxAI | Ghiduri de utilizare și instrucțiuni practice pentru instrumente AI',
 };
 const tutorialSeoTitle = tutorialSeoTitleByLocale[currentLang] ?? tutorialSeoTitleByLocale.en;
-const tutorialSeoDescription = `${tutorialSeoTitle}. ${article.intro}`;
+const [heading, subtitle] = tutorialSeoTitle.split(' | ');
+const tutorialSeoDescription = [subtitle, ...list.slice(0, 2).map(item => item.title)].join(' · ');
 ---
 
 <BaseLayout title={tutorialSeoTitle} description={tutorialSeoDescription} canonical={`${siteBase}/${currentLang}/tutorials/`} currentLang={currentLang}>
-  <div class="bg-white border-b border-gray-100 py-6">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <a href={`/${currentLang}/blog/`} class="text-sm text-gray-500 hover:text-blue-600 transition-colors">← {backToBlog}</a>
-    </div>
+  <div class="mx-auto max-w-7xl px-5 py-10 sm:px-8">
+    <a href={`/${currentLang}/blog/`} class="text-sm font-medium text-blue-700 hover:underline">
+      <span aria-hidden="true">{['fa', 'ar'].includes(currentLang) ? '→' : '←'}</span> {backToBlog}
+    </a>
+    <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-5xl">{heading}</h1>
+    <p class="mt-3 text-lg text-gray-600">{subtitle}</p>
+    <nav aria-label={labels.articleList} class="mt-9">
+      <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {list.map(({ slug, title, intro }) => (
+          <li class="min-w-0">
+            <a class="group block h-full rounded-xl border border-gray-200 bg-white p-5 hover:border-blue-500 focus-visible:outline-blue-600"
+              href={`/${currentLang}/tutorials/${slug}/`}>
+              <h2 class="font-semibold text-lg text-gray-900 group-hover:text-blue-700">{title}</h2>
+              {intro && intro !== title && <p class="mt-3 line-clamp-3 text-sm leading-6 text-gray-600">{intro}</p>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </div>
-  <TutorialLayout currentLang={currentLang} slug={slug} article={article} list={list} labels={labels} />
 </BaseLayout>

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { Script } from 'node:vm';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -56,6 +57,20 @@ for (const urlString of urls) {
   assert.ok(url.pathname !== '/tutorials/', 'Client redirect page in sitemap');
   assert.ok(url.pathname !== '/app/image/privacy/', 'Cross-domain canonical in sitemap');
   const html = readUrl(urlString);
+  const direction = ['ar', 'fa'].includes(segments[0]) ? 'rtl' : 'ltr';
+  assert.equal(attr(tags(html, 'html')[0], 'dir'), direction, urlString);
+  for (const [, attrs, script] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+    if (!script.trim() || /\bsrc=|type="(?:module|application\/[^"]+)"/.test(attrs)) continue;
+    new Script(script, { filename: urlString });
+  }
+  if (segments.length === 2 && segments[1] === 'tutorials') {
+    const prefix = url.pathname;
+    const details = urls.filter(u => u.startsWith(urlString) && u !== urlString);
+    const links = new Set(tags(html, 'a').map(tag => attr(tag, 'href')));
+    assert.ok(details.length > 0 && !html.includes('<article'), prefix);
+    for (const detail of details) assert.ok(links.has(new URL(detail).pathname), detail);
+  }
+
   const titles = [...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)];
   assert.equal(titles.length, 1, `${url.pathname}: title count`);
   const pageTitle = textContent(titles[0][1]);
