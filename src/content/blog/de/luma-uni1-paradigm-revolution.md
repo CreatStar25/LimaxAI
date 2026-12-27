@@ -1,50 +1,27 @@
 ---
-title: "Uni-1 Auswahl Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Uni-1 Auswahl Luma AI Launches Uni-1: A Paradigm Shift in Image Generation – Praxisleitfaden zu Uni-1-Funktionen, Prompt-Workflow und Produktionsszenarien."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Was ist Luma Uni-1? So formulieren Sie Ihren ersten Bildauftrag"
+description: "Erfahren Sie, wie Sie in einem wiederverwendbaren Briefing für Produktfotografie Quellbild, gewünschte Änderung und die Details trennen, die eine Uni-1-Bearbeitung überstehen muss."
+tags: ["Bildbearbeitung", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "de"
+updatedDate: "2026-12-27"
 ---
 
-Dieser Beitrag zu Uni-1 Modell und Uni-1 Tutorial erklaert Funktionen, Prompt-Techniken und Einsatzszenarien in SEO-geeigneter Struktur.
+Stellen Sie sich einen Kunden vor, der ein Produktfoto mag, aber die Küchenarbeitsplatte gegen einen Cafétisch austauschen möchte. Die eigentliche Herausforderung besteht darin, das Originalprodukt unversehrt zu halten. Eine schön beleuchtete Tasse mit einem anderen Henkel ist eine misslungene Bearbeitung.
 
-Schlüsselwörter: Uni-1 model, Uni-1 tutorial.
+[Luma beschreibt Uni-1](https://lumalabs.ai/uni-1) als multimodales Modell, das visuelle Informationen interpretieren und Bilder erzeugen kann. Eine einfache Möglichkeit, diese Kombination zu erkunden, besteht darin, ihm eine Referenz und eine überprüfbare Änderung mitzuteilen.
 
-Veroffentlicht: 2026-03-24
+## Das Briefing in drei Teilen verfassen
 
-**[👉 Jetzt mit der Erstellung starten](https://www.limaxai.com/)**
+Verwenden Sie ein Foto, das Sie bearbeiten dürfen. Wählen Sie eine Tasse mit einem asymmetrischen Detail, etwa einer kleinen Kerbe am Rand. Ein unverkennbares Merkmal erleichtert die Erkennung von Änderungen.
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> Quelle: die Tasse auf meinem Foto. Behalte den ausgebrochenen Rand, den Henkel rechts, den Kamerawinkel und den Originalausschnitt bei. Ersetze die Arbeitsplatte durch dunklen Nussbaum. Passe den Schatten unter dem Fuß an die neue Oberfläche an.
 
-## 1. Kernfunktionen von Uni-1
+Der erste Satz benennt das Motiv. Der zweite nennt die Einschränkungen. Die letzten zwei beschreiben, was sich ändern darf. Auf aufwendige Beleuchtungsanweisungen verzichten Sie, bis der Oberflächentausch funktioniert.
 
-- Hohe Detailtreue und stabile Subjektkonsistenz.
-- Mehrstufige Prompt-Iteration vom Entwurf bis zum finalen Bild.
-- Geeignet fur E-Commerce, Blog und Social Visuals.
+## Prüfen, bevor Sie eine weitere Anfrage stellen
 
-## 2. Praktische Prompt-Techniken
+Vergleichen Sie Silhouette, Rand und Kontaktschatten bei derselben Vergrößerung. Wenn sich die Tasse verändert, starten Sie vom Original mit einer präziseren Anweisung erneut. Wenn die Tasse korrekt ist, aber zu schweben scheint, konzentrieren Sie die nächste Anfrage auf Kontakt und Schatten. Speichern Sie sowohl das Original als auch die akzeptierte Bearbeitung.
 
-- Formel: Subjekt + Szene + Stil + Licht + Kamera + Qualitat.
-- Zuerst schnelle Entwurfe, dann Komposition/Farbe fixieren.
-- Stil-Keywords fur Batch-Produktion konstant halten.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Einsatzszenarien
-
-| Dimension | Uni-1 Leistung | Empfehlung |
-|---|---|---|
-| Detail | Klare Textur und saubere Kanten | Material zuerst, dann Licht/Kamera |
-| Konsistenz | Stabile Ergebnisse im Batch | Stilterme sperren und Variablen reduzieren |
-| Business-Fit | Gut fur Cover und Conversion | Ratio/Komposition je Szenario vorgeben |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Fazit
-
-In den Tests zeigt Uni-1 starke Steuerbarkeit und stabile Qualitat fur kommerzielle Visuals.
-
-**[👉 Jetzt mit der Erstellung starten](https://www.limaxai.com/)**
+Bei mehr als einer Referenz verwenden Sie [getrennte Anweisungen für jedes Bild](/de/uni1-transformer-reshapes-image-generation/).

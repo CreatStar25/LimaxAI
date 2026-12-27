@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 ile kaba bir eskizi afiş düzenine dönüştürün"
+description: "İllüstrasyon stilini seçmeden önce bir afişi kabaca planlayın. Üç basit şekille başlık alanını ayırın ve konuyu kırpma sınırının dışında tutun."
+tags: ["Afiş tasarımı", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu makale Uni-1 modeli ve Uni-1 eğitim akışına odaklanır; model özellikleri, pratik istem teknikleri ve SEO dostu yapıda üretim senaryolarını kapsar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Başlık için bir dikdörtgen, konu için bir elips ve ufuk çizgisi için bir çizgi çizin. Bu kadar basit bir eskiz, yüzey detaylarına zaman harcamadan önce kompozisyonu değerlendirmenizi sağlar.
 
-Yayın tarihi: 2026-03-24
+## Bir düzen referansı oluşturun
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Dikey bir pazar afişi için üst çeyreği başlık alanını işaretlemek üzere hafifçe gölgelendirin. Elipsi sağ alta yerleştirin ve ufuk çizgisini onun arkasından geçirin. Okları veya yazılı notları içermeyen temiz bir kopya kaydedin; bu işaretler görüntüde belirebilir.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Eskizi yalnızca yerleşim için kullanın. Elipsi ahşap bir tezgâhın üzerindeki bir armut sepetine dönüştürün. Üst çeyreği sakin, krem rengi bir duvar olarak bırakın. Kesme kağıdı formları ve iki mürekkep rengi kullanın. Herhangi bir metni tamamen dışarıda bırakın.
 
-## 1. Uni-1’in temel özellikleri
+## Düzeni sırayla onarın
 
-- Güçlü detay işleme ve kararlı özne tutarlılığı.
-- Taslaktan nihai görüntüye çok turlu istem iyileştirmesi.
-- E-ticaret kahraman görselleri, sosyal içerikler ve eğitim görselleri için uygundur.
+1. Eskizi düşük opaklıkla üzerine bindirin. Sepet başlık alanını geçiyorsa, renklere geçmeden önce üst kenarını sınırın altına indirin.
+2. Ufuk çizgisi meyvelerin içinden geçiyorsa, tezgâh kenarının sepetin arkasında kaybolmasını isteyin.
+3. Düzen oturduğunda, başlığı tasarım aracınızda düzenlenebilir metin olarak ekleyin. Yazdırmayı düşündüğünüz en uzun konum adıyla kontrol edin.
 
-## 2. Pratik istem teknikleri
-
-- İstem formülü: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, sonra kompozisyon ve renk stratejisini kilitleyin.
-- Toplu üretimde stil anahtar kelimelerini sabit tutun.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kullanım senaryoları ve seçim önerileri
-
-| Boyut | Uni-1 performansı | Pratik öneri |
-|---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve temiz kenarlar | Önce malzemeyi tanımlayın, sonra ışık ve kamera dilini ekleyin |
-| Stil tutarlılığı | Partiler arası tutarlı ton | Stil terimlerini kilitleyin, yalnızca değişken öğeleri yineleyin |
-| Ticari uygunluk | Kapak ve dönüşüm görselleri için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Sonuç
-
-Pratik testlerde Uni-1, ticari görseller için güçlü kontrol ve kararlı kalite sunar. Tek bir çalışma alanında hızlı model değişimi ve üretim istiyorsanız LimaxAI doğrudan bir seçenektir.
-
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Onaylanmış eskizi diğer kırpma ölçüleri için saklayın. Kare bir afiş kendi başlık bloğuna ihtiyaç duyar. [Çıktı boyutlarını nasıl test edeceğinize](/tr/new-model-that-can-rival-nanobanana/) bakın.

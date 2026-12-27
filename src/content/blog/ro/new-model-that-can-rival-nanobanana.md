@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Comparați Uni-1 și Nano Banana pe trei formate publicitare"
+description: "Testați o placă pătrată, un banner lat și o poveste verticală pornind de la același brief. Urmăriți decupajul, spațiul pentru titlu și numărul de layout-uri pregătite pentru livrare."
+tags: ["Formate publicitare", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest ghid Uni-1 rescris explică arhitectura, prompting-ul practic, punctele forte și scenariile de producție într-un format clar, orientat SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+Un designer de campanii are uneori nevoie de trei layout-uri utile pornind de la un singur concept. O imagine pătrată puternică poate deveni costisitoare dacă celelalte două formate trebuie reconstruite.
 
-Publicat: 2026-03-24
+## Pregătiți o scenă-mamă
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Folosiți o fotografie aprobată cu o bicicletă roșie pe fondul unui perete palid. Marcați elementele care trebuie să reziste la fiecare decupaj: ambele roți, mânerele ghidonului și culoarea cadrului. Furnizați originalul fiecărui editor pentru fiecare format.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Capacități esențiale și puncte forte tehnice Uni-1
-
-- Uni-1 oferă control puternic al detaliilor și consistență fiabilă a subiectului pentru vizuale exigente.
-- Modelarea semantică bazată pe Transformer îmbunătățește coerența structurală în compoziții complexe.
-- Potrivit pentru coperte, imagini hero e-commerce, conținut social și vizuale tutorial.
-
-## 2. Flux de prompturi și sfaturi practice
-
-- Prompt structurat: subiect + scenă + stil + lumină + cameră + calitate.
-- Începe cu schițe cu cost redus, apoi blochează compoziția și paleta pentru ieșire în lot.
-- Păstrează cuvintele cheie de stil și reduce modificatorii inutili.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de business și alegerea modelului
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
+| Poziționare | Indicație de adăugat în brief | Motiv frecvent de respingere |
 |---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini stabile | Definește materialele întâi, apoi lumina și camera |
-| Consistență stil | Consistență mai mare între loturi | Blochează termenii de stil și ajustează doar câteva variabile |
-| Potrivire comercială | Puternic pentru vizuale de conversie | Preset raport și compoziție pe scenariu |
+| Placă pătrată | Centrează bicicleta și include ambele roți | O roată atinge marginea cadrului |
+| Banner lat | Plasează bicicleta în dreapta și extinde peretele spre stânga | Obiecte noi umplu zona titlului |
+| Poveste verticală | Păstrează bicicleta sub centrul imaginii și extinde peretele deasupra | Cadrul este întins pentru a acoperi înălțimea |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Evaluați fișierele livrate
 
-## 4. Concluzie: cum obții rezultate stabile cu Uni-1
+Exportați fiecare rezultat, apoi plasați-l în șablonul real de reclamă. Adăugați cel mai lung titlu și verificați controalele platformei peste poveste. Dacă un raport de aspect cerut nu este disponibil, înregistrați decupajul manual ca pas suplimentar.
 
-În teste practice, Uni-1 oferă calitate de generare controlabilă, stabilă și scalabilă. Pentru schimbare rapidă între modele într-un singur spațiu de lucru și optimizare continuă, folosește direct LimaxAI.
+Numărați formatele care trec fără remediere. În caz de egalitate, comparați minutele petrecute reparând layout-urile rămase. Un singur banner lustruit poate rămâne totuși o alegere proastă pentru o echipă care publică zilnic toate cele trei formate.
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Pentru o referință reutilizabilă de compoziție, începeți cu [o schiță cu trei forme](/ro/uni1-ai-image-generation-creative-freedom/).

@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — praktisk guide till Uni-1-funktioner, promptflöde och produktionsscenarier."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Jämför Uni-1 och Nano Banana över tre annonsformat"
+description: "Testa en kvadratisk tile, en bred banner och en vertikal story utifrån ett enda brief. Följ beskärningen, utrymmet för rubriker och antalet layouter som är klara för leverans."
+tags: ["Annonsformat", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "sv"
+updatedDate: "2026-12-27"
 ---
-Denna omskrivna Uni-1-guide förklarar arkitektur, praktisk prompting, styrkor och produktionsscenarier i ett tydligt SEO-anpassat upplägg.
 
-Nyckelord: Uni-1-modell, Uni-1-tutorial.
+En kampanjdesigner kan behöva tre användbara layouter från ett enda koncept. En stark kvadratisk bild blir dyr om de två andra formaten måste byggas om.
 
-Publicerad: 2026-03-24
+## Förbered en masterscen
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Använd en godkänd foto av en röd cykel mot en ljus vägg. Markera de drag som måste överleva varje beskärning: båda hjulen, handtagen och ramfärgen. Leverera originalbilden till varje redigerare för varje storlek.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Kärnförmågor och tekniska styrkor hos Uni-1
-
-- Uni-1 ger stark detaljkontroll och pålitlig subjektkonsistens i krävande bilder.
-- Semantisk modellering med Transformer förbättrar strukturell sammanhang i komplexa kompositioner.
-- Passar för omslag, e-handelshero, sociala tillgångar och tutorialvisuals.
-
-## 2. Promptflöde och praktiska tips
-
-- Strukturerad prompt: motiv + scen + stil + ljus + kamera + kvalitet.
-- Börja med billiga utkast, lås sedan komposition och palett för batch-utdata.
-- Håll stilnyckelord och minska störande modifierare.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Affärsscenarier och modellval
-
-| Dimension | Uni-1-prestanda | Praktiskt råd |
+| Placering | Riktlinje att lägga till i brief | Vanlig anledning till avvisning |
 |---|---|---|
-| Detaljkvalitet | Tydlig texturhierarki och stabila kanter | Definiera material först, sedan ljus och kamera |
-| Stilkonsistens | Högre konsistens mellan batchar | Lås stilord och justera få variabler |
-| Kommersiell lämplighet | Stark för konverteringsvisuals | Förinställ proportion och komposition per scenario |
+| Kvadratisk tile | Centrera cykeln och inkludera båda hjulen | Ett hjul rör bildkanten |
+| Bred banner | Placera cykeln till höger och förläng väggen åt vänster | Nytt objekt fyller rubrikområdet |
+| Vertikal story | Håll cykeln under mitten och förläng väggen ovanför | Ramen sträcks ut för att fylla höjden |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Bedöm de levererade filerna
 
-## 4. Slutsats: så får du stabila Uni-1-resultat
+Exportera varje resultat och placera det i den faktiska annonsmallen. Lägg till den längsta rubriken och kontrollera plattformens gränssnitt över storyn. Om en begärd formatratio inte finns att tillgå, dokumentera den manuella beskärningen som ett extra steg.
 
-I praktiska tester levererar Uni-1 kontrollerbar, stabil och skalbar genereringskvalitet. Vill du byta modell snabbt i en arbetsyta och optimera kontinuerligt – använd LimaxAI direkt.
+Räkna antalet storlekar som går igenom utan reparation. Vid oavgjort, jämför antalet minuter som lagts på att laga de återstående layouterna. En enda polerad banner kan ändå vara ett dåligt val för ett team som publicerar alla tre storlekarna varje dag.
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Som återanvändbar referens för kompositioner, börja med [en skiss med tre former](/sv/uni1-ai-image-generation-creative-freedom/).

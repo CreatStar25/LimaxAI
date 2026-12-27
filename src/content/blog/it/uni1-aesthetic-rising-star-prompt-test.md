@@ -1,49 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — guida pratica a funzionalità Uni-1, workflow dei prompt e scenari di produzione."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Prompt di illuminazione Uni-1: prova lo stesso ritratto in tre modi"
+description: "Usa un brief ritrattistico fisso per confrontare luce naturale morbida, luce laterale dura e colore riflesso. Impara cosa controllare negli occhi, nelle ombre e negli incarnati."
+tags: ["Luce per ritratti", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "it"
+updatedDate: "2026-12-27"
 ---
-Questo articolo si concentra sul modello Uni-1 e sul flusso del tutorial Uni-1, con funzionalità del modello, tecniche pratiche di prompt e scenari di produzione in una struttura SEO-friendly.
 
-Parole chiave: modello Uni-1, tutorial Uni-1.
+L'illuminazione cambia il modo in cui un ritratto viene percepito anche quando l'espressione resta la stessa. Per capire quale direzione fa al caso di una copertina, mantieni invarianti inquadratura e soggetto e modifica una sola istruzione relativa alla luce.
 
-Pubblicato: 2026-03-24
+## Parti da un brief neutro
 
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+> Ritratto a mezzo busto di un adulto che lavora la ceramica, con grembiule grigio, rivolto verso la fotocamera in un laboratorio di ceramica. Inquadratura all'altezza degli occhi, texture della pelle naturale, sfondo non affollato. Lascia spazio sopra la testa.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+Usa la stessa immagine di riferimento autorizzata per tutto il test, se devi confrontare la stessa persona. Senza un riferimento, le variazioni nei lineamenti del viso possono falsare il confronto.
 
-## 1. Caratteristiche principali di Uni-1
+## Aggiungi una sola riga sull'illuminazione
 
-- Ottimo dettaglio e coerenza stabile del soggetto.
-- Supporta affinamento multi-round del prompt dalla bozza all’immagine finale.
-- Adatto a hero e-commerce, creatività social e visual tutorial.
+- **Luce dalla finestra.** «Grande finestra esposta a nord, tenda di garza, ombra morbida sotto il mento.» Cerca una transizione graduale sulle guance e dettaglio in entrambi gli occhi.
+- **Luce laterale dura.** «Sole basso da sinistra rispetto alla fotocamera, ombra netta sulla parete.» Verifica se l'ombra del naso arriva all'occhio più lontano e ne nasconde l'espressione.
+- **Colore riflesso.** «Luce neutra dall'alto, debole rimbalzo azzurro da un vaso smaltato fuori inquadratura in basso.» Controlla il bianco degli occhi. Una dominante blu eccessiva è un motivo per ridurre il rimbalzo.
 
-## 2. Tecniche pratiche di prompt
+## Scegli la copertina
 
-- Formula: soggetto + scena + stile + illuminazione + camera + qualità.
-- Prima bozze a basso costo, poi blocca composizione e strategia colore.
-- Mantieni stabili le parole chiave di stile per la generazione in batch.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Casi d’uso e consigli di scelta
-
-| Dimensione | Prestazioni Uni-1 | Consiglio pratico |
-|---|---|---|
-| Qualità del dettaglio | Gerarchia delle texture chiara e bordi puliti | Definisci prima i materiali, poi aggiungi luce e linguaggio di ripresa |
-| Coerenza di stile | Tono uniforme tra i batch | Blocca i termini di stile e itera solo gli elementi variabili |
-| Idoneità commerciale | Ottima per copertine e visual di conversione | Imposta in anticipo proporzioni e composizione per scenario |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Verdetto finale
-
-Nei test pratici, Uni-1 offre forte controllabilità e qualità stabile per visual commerciali. Se vuoi un unico workspace per cambiare modello rapidamente e produrre, LimaxAI è un’opzione diretta.
-
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Disponi i tre ritagli alla loro dimensione finale e sovrapponi lo stesso titolo. Scegli l'inquadratura in cui viso e titolo restano leggibili insieme. Annota la riga esatta sull'illuminazione, così potrai riutilizzarla per [una serie coordinata](/it/uni1-real-challenger-to-nano-banana-dominance/).

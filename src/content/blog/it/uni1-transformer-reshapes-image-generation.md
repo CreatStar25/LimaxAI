@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — guida pratica a funzionalità Uni-1, workflow dei prompt e scenari di produzione."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Come assegnare ruoli diversi a due immagini di riferimento in Uni-1"
+description: "Accoppia la foto di una sedia con un campione di tessuto e scrivi istruzioni che separano la forma dalla texture. Diagnostica i cambiamenti nella silhouette e nella scala del materiale."
+tags: ["Immagini di riferimento", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "it"
+updatedDate: "2026-12-27"
 ---
-Questa guida Uni-1 riscritta spiega architettura, prompting pratico, punti di forza e scenari di produzione in un formato chiaro e orientato alla SEO.
 
-Parole chiave: modello Uni-1, tutorial Uni-1.
+Usa una sedia di legno semplice come riferimento A e un primo piano di tessuto intrecciato come riferimento B. L'obiettivo è rivestire il sedile mantenendo la sedia riconoscibile.
 
-Pubblicato: 2026-03-24
+[La panoramica tecnica di Luma](https://lumalabs.ai/uni-1/tech-specs) descrive un transformer che elabora insieme le informazioni di immagine e testo. Per un brief pratico, rendi esplicita la funzione di ciascun input. Verifica che l'interfaccia scelta accetti più riferimenti prima di iniziare.
 
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+## Indica all'editor cosa controlla ogni riferimento
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> L'immagine A controlla la forma della sedia, l'angolo della fotocamera, le gambe e la finitura del legno. L'immagine B fornisce l'intreccio e il colore solo per il cuscino del sedile. Lascia lo schienale in legno nudo. Fai in modo che il motivo del tessuto si ripeta circa sei volte in larghezza sul sedile.
 
-## 1. Capacità chiave e punti di forza tecnici di Uni-1
+## Diagnostica il risultato
 
-- Uni-1 offre forte controllo dei dettagli e coerenza affidabile del soggetto su visual impegnativi.
-- Il modeling semantico basato su Transformer migliora la coerenza strutturale nelle composizioni complesse.
-- Adatto a copertine, hero e-commerce, asset social e visual tutorial.
+- **Il tessuto si estende alle gambe.** Ritaglia B in un campione piatto senza bordi di mobili e ripeti la vincolazione al solo sedile.
+- **Lo schienale cambia forma.** Esegui prima A da solo con un cuscino neutro. Se la forma già devia, correggi l'inquadratura della sorgente prima di aggiungere B.
+- **Il motivo sembra enorme.** Usa un campione che mostri più ripetizioni e indica il numero desiderato di ripetizioni sul cuscino.
 
-## 2. Flusso di prompt e suggerimenti pratici
-
-- Prompt strutturato: soggetto + scena + stile + luce + camera + qualità.
-- Prima bozze a basso costo, poi blocca composizione e palette per output in batch.
-- Mantieni fisse le parole chiave di stile e riduci i modificatori rumorosi.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenari business e scelta del modello
-
-| Dimensione | Prestazioni Uni-1 | Consiglio pratico |
-|---|---|---|
-| Qualità del dettaglio | Gerarchia texture chiara e bordi stabili | Definisci prima i materiali, poi luce e camera |
-| Coerenza di stile | Maggiore coerenza tra batch | Blocca le keyword di stile e modifica poche variabili |
-| Idoneità commerciale | Ottima per visual di conversione | Imposta proporzioni e composizione per scenario |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Conclusione: come ottenere risultati stabili con Uni-1
-
-Nei test pratici Uni-1 offre qualità di generazione controllabile, stabile e scalabile. Per passare rapidamente tra modelli in un unico workspace e ottimizzare in continuo, usa LimaxAI direttamente.
-
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Salva l'ordine dei riferimenti insieme al brief. Scambiare i file senza cambiarne le etichette rende difficile interpretare l'esecuzione successiva. Per un punto di partenza più semplice, prova [un riferimento e una modifica superficiale](/it/luma-uni1-paradigm-revolution/).

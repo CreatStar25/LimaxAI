@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Tukarkan lakaran kasar kepada susun atur poster dengan Uni-1"
+description: "Bentuk rangka poster sebelum memilih gaya ilustrasinya. Gunakan tiga bentuk ringkas untuk memperuntukkan ruang tajuk dan memastikan subjek kekal jauh daripada sempadan pemotongan."
+tags: ["Reka bentuk poster", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Artikel ini menumpukan pada model Uni-1 dan aliran kerja tutorial Uni-1, merangkumi ciri model, teknik prompt praktikal, dan senario pengeluaran dengan struktur mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Lukis sebuah segi empat tepat untuk tajuk, sebuah bujur untuk subjek dan satu garis untuk ufuk. Lakaran semudah ini memberi anda cara untuk menilai komposisi sebelum meluangkan masa pada butiran permukaan.
 
-Diterbitkan: 2026-03-24
+## Sediakan rujukan susun atur
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Untuk poster menegak pasaran, riskan suku bahagian atas secara ringan untuk menandakan kawasan tajuk. Letakkan bujur di kanan bawah dan rentangkan garis ufuk di belakangnya. Simpan satu salinan bersih tanpa anak panah atau nota bertulis, kerana tanda sedemikian boleh muncul dalam imej.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Gunakan lakaran ini hanya untuk penempatan. Tukarkan bujur itu kepada bakul berisi pir di atas gerai kayu. Biarkan suku bahagian atas sebagai dinding krim yang tenang. Gunakan bentuk kertas potong dan dua warna dakwat. Keluarkan semua teks.
 
-## 1. Ciri teras Uni-1
+## Baiki susun atur mengikut turutan
 
-- Rendering perincian kuat dan kekonsistenan subjek yang stabil.
-- Menyokong penambahbaikan prompt berbilang pusingan dari draf ke imej akhir.
-- Sesuai untuk imej hero e-dagang, kreatif sosial, dan visual tutorial.
+1. Tindihkan lakaran dengan opasiti yang direndahkan. Jika bakul itu menindih kawasan tajuk, turunkan tepi atasnya ke bawah sempadan terlebih dahulu sebelum menukar warna.
+2. Jika garis ufuk memotong melalui buah-buahan itu, minta tepi gerai hilang di belakang bakul.
+3. Apabila susun atur sudah menjadi, tambahkan tajuk sebagai teks boleh sunting dalam alat reka bentuk anda. Uji dengan nama lokasi terpanjang yang anda jangkakan untuk dicetak.
 
-## 2. Teknik prompt praktikal
-
-- Formula prompt: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Jalankan draf kos rendah dahulu, kemudian kunci komposisi dan strategi warna.
-- Kekalkan kata kunci gaya untuk penjanaan kelompok.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario penggunaan dan nasihat pemilihan
-
-| Dimensi | Prestasi Uni-1 | Nasihat praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi bersih | Tentukan bahan dahulu, kemudian tambah pencahayaan dan bahasa kamera |
-| Konsistensi gaya | Nada konsisten merentas kelompok | Kunci istilah gaya dan ulang hanya elemen berubah |
-| Kesesuaian komersial | Sesuai untuk visual penutup dan penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Rumusan akhir
-
-Dalam ujian praktikal, Uni-1 menunjukkan kawalan kukuh dan kualiti stabil untuk visual komersial. Jika anda mahukan satu ruang kerja untuk pertukaran model pantas dan pengeluaran, LimaxAI ialah pilihan terus.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Simpan lakaran yang telah diluluskan untuk tuangan lain. Poster segi empat sama memerlukan blok tajuknya sendiri. Lihat [cara menguji beberapa saiz output](/ms/new-model-that-can-rival-nanobanana/).

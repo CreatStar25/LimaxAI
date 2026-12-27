@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana: panduan praktis fitur Uni-1, alur prompt, dan skenario produksi."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Bandingkan Uni-1 dan Nano Banana dalam tiga ukuran iklan"
+description: "Uji satu ubin persegi, satu banner lebar, dan satu story vertikal dari satu brief. Pantau pemangkasan, ruang judul, dan jumlah layout yang siap dikirim."
+tags: ["Ukuran iklan", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "id"
+updatedDate: "2026-12-27"
 ---
-Panduan Uni-1 yang ditulis ulang ini menjelaskan arsitektur, prompting praktis, kekuatan model, dan skenario produksi dalam format yang jelas dan ramah SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Seorang desainer kampanye mungkin memerlukan tiga layout yang berguna dari satu konsep. Gambar persegi yang kuat bisa menjadi mahal jika dua format lainnya perlu dibangun ulang.
 
-Diterbitkan: 2026-03-24
+## Siapkan satu scene utama
 
-**[👉 Mulai membuat sekarang](https://www.limaxai.com/)**
+Gunakan foto yang telah disetujui berupa sepeda merah di depan dinding pucat. Tandai fitur yang harus tetap ada dalam setiap pemangkasan: kedua roda, pegangan stang, dan warna frame. Sediakan foto asli ke setiap editor untuk setiap ukuran.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Kapabilitas inti dan kekuatan teknis Uni-1
-
-- Uni-1 memberi kontrol detail kuat dan konsistensi subjek yang andal untuk visual menantang.
-- Pemodelan semantik berbasis Transformer meningkatkan koherensi struktural pada komposisi kompleks.
-- Cocok untuk desain sampul, hero e-commerce, aset sosial, dan visual tutorial.
-
-## 2. Alur prompt dan tips praktis
-
-- Prompt terstruktur: subjek + adegan + gaya + pencahayaan + kamera + kualitas.
-- Mulai dari draf murah, lalu kunci komposisi dan palet untuk keluaran batch.
-- Pertahankan kata kunci gaya dan kurangi modifier yang mengganggu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Skenario bisnis dan pemilihan model
-
-| Dimensi | Performa Uni-1 | Saran praktis |
+| Penempatan | Arahan yang ditambahkan ke brief | Alasan umum penolakan |
 |---|---|---|
-| Kualitas detail | Hierarki tekstur jelas dan tepi stabil | Tentukan material dulu, lalu pencahayaan dan kamera |
-| Konsistensi gaya | Konsistensi lebih tinggi antar batch | Kunci kata gaya dan sesuaikan sedikit variabel |
-| Kesesuaian komersial | Kuat untuk visual konversi | Preset rasio dan komposisi per skenario |
+| Ubin persegi | Pusatkan sepeda dan sertakan kedua ban | Satu roda menyentuh tepi frame |
+| Banner lebar | Tempatkan sepeda di sisi kanan dan perluas dinding ke kiri | Objek baru memenuhi area judul |
+| Story vertikal | Pertahankan sepeda di bawah tengah dan perluas dinding ke atas | Frame teregang untuk mengisi tinggi |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Nilai file yang dikirim
 
-## 4. Kesimpulan: cara mendapatkan hasil Uni-1 yang stabil
+Ekspor setiap hasil, lalu tempatkannya ke dalam template iklan yang sebenarnya. Tambahkan judul terpanjang dan periksa kontrol platform di atas story. Jika rasio yang diminta tidak tersedia, catat pemangkasan manual sebagai langkah tambahan.
 
-Dalam pengujian praktis, Uni-1 menghasilkan kualitas generasi yang terkendali, stabil, dan skalabel. Jika ingin beralih model cepat dalam satu workspace dan terus mengoptimalkan, gunakan LimaxAI langsung.
+Hitung jumlah ukuran yang lolos tanpa perlu diperbaiki. Jika hasilnya seri, bandingkan menit yang dihabiskan untuk memperbaiki layout yang tersisa. Satu banner yang rapi mungkin tetap menjadi pilihan yang buruk bagi tim yang menerbitkan ketiga ukuran setiap hari.
 
-**[👉 Mulai membuat sekarang](https://www.limaxai.com/)**
+Untuk referensi komposisi yang dapat digunakan ulang, mulai dengan [sketsa tiga bentuk](/id/uni1-ai-image-generation-creative-freedom/).

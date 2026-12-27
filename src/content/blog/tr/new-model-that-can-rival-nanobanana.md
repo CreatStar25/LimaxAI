@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Üç reklam boyutu için Uni-1 ve Nano Banana'yı karşılaştırın"
+description: "Kare bir görsel kutucuk, geniş bir banner ve dikey bir hikâye formatını tek bir brieften test edin. Kırpma davranışını, başlık alanını ve teslimata hazır düzen sayısını izleyin."
+tags: ["Reklam boyutları", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu yeniden yazılmış Uni-1 rehberi mimari, pratik istem, güçlü yönler ve üretim senaryolarını net ve SEO odaklı bir yapıda açıklar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Bir kampanya tasarımcısının tek bir kavramdan üç işe yarar düzen elde etmesi gerekebilir. Güçlü bir kare görsel, diğer iki format yeniden oluşturulması gerektiğinde pahalıya mal olabilir.
 
-Yayın tarihi: 2026-03-24
+## Tek bir ana sahne hazırlayın
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Soluk bir duvara karşı park etmiş kırmızı bir bisikletin onaylanmış bir fotoğrafını kullanın. Her kırpmanın sonunda korunması gereken ögeleri işaretleyin: iki tekerlek, gidon kapakları ve kadran rengi. Orijinali her boyut için her editöre verin.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Uni-1’in temel yetenekleri ve teknik güçlü yönleri
-
-- Uni-1 zorlu görsellerde güçlü detay kontrolü ve güvenilir özne tutarlılığı sunar.
-- Transformer tabanlı anlamsal modelleme karmaşık kompozisyonlarda yapısal bütünlüğü artırır.
-- Kapak tasarımı, e-ticaret kahraman görselleri, sosyal varlıklar ve eğitim görselleri için uygundur.
-
-## 2. İstem akışı ve pratik ipuçları
-
-- Yapılandırılmış istem: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, ardından toplu çıktı için kompozisyon ve paleti kilitleyin.
-- Stil anahtar kelimelerini sabit tutun ve gürültülü niteleyicileri azaltın.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. İş senaryoları ve model seçimi
-
-| Boyut | Uni-1 performansı | Pratik öneri |
+| Yerleşim | Brief'e eklenecek yönerge | Sık ret gerekçesi |
 |---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve stabil kenarlar | Önce malzemeleri tanımlayın, sonra ışık ve kamera |
-| Stil tutarlılığı | Toplu çıktılar arasında daha yüksek tutarlılık | Stil terimlerini kilitleyin ve az sayıda değişkeni ayarlayın |
-| Ticari uygunluk | Dönüşüm odaklı görseller için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
+| Kare görsel kutucuğu | Bisikleti ortala ve her iki tekerleği de dahil et | Bir tekerlek kadraja değiyor |
+| Geniş banner | Bisikleti sağa yerleştir ve duvarı sola doğru uzat | Yeni nesneler başlık alanını dolduruyor |
+| Dikey hikâye | Bisikleti merkezin altında tut ve duvarı yukarı doğru uzat | Kadran yüksekliği doldurmak için geriliyor |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Teslim edilen dosyaları değerlendirin
 
-## 4. Sonuç: Kararlı Uni-1 sonuçları nasıl alınır
+Her sonucu dışa aktarın ve ardından gerçek reklam şablonuna yerleştirin. En uzun başlığı ekleyin ve hikâye formatındaki platform kontrollerini denetleyin. İstenen oran kullanılamıyorsa, manual kırpma işlemini ekstra bir adım olarak kaydedin.
 
-Pratik testlerde Uni-1 kontrol edilebilir, kararlı ve ölçeklenebilir üretim kalitesi sunar. Tek çalışma alanında hızlı model değişimi ve sürekli optimizasyon için doğrudan LimaxAI kullanın.
+Onarıma gerek kalmadan geçen boyutları sayın. Beraberlik durumunda, kalan düzenlerin onarımına harcanan dakikaları karşılaştırın. Tek bir cilalı banner, her gün üç boyutun tamamını yayımlayan bir ekip için yine de kötü bir tercih olabilir.
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Yeniden kullanılabilir bir kompozisyon referansı için [üç şekilli bir eskiz](/tr/uni1-ai-image-generation-creative-freedom/) ile başlayın.

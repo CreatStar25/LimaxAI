@@ -1,50 +1,30 @@
 ---
-title: "Luma发布uni-1模型，Nano Banana迎来新的挑战者？附真实案例测评"
-description: "Luma发布uni-1模型，Nano Banana迎来新的挑战者？附真实案例测评——围绕 Uni-1 功能、提示词流程与实战场景的完整指南。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 和 Nano Banana 怎么比？用同一张商品瓶照片做测试"
+description: "换了背景，瓶身标签还读得清吗？用同一张原图和同一条指令，对照瓶盖、轮廓、文字与投影，再看缩略图是否适合商品列表。"
+tags: ["商品摄影", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "zh-cn"
+updatedDate: "2026-12-27"
 ---
 
-本文围绕 Uni-1模型 与 Uni-1教程，结合实测案例拆解模型能力、使用技巧、功能特性与适用场景，去除无关营销内容，保留教程结构，便于SEO收录与实操落地。
+产品图有两个任务：在缩略图尺寸下要好看，在买家放大查看时要能准确展示商品。用这份测试表，在同一项任务上对比 Uni-1 和 Nano Banana。下面给出的是测试方法，实际结果需要你自己记录。
 
-关键词：Uni-1模型、Uni-1教程。
+## 搭建对比环境
 
-发布日期：2026-03-24
+拍摄一个瓶子，要求瓶盖接缝清晰可见，标签简短且文字易读。在两款编辑器中使用同一张原图、同一画幅比例和同一条提示词。记下确切的模型版本、测试日期和导出尺寸。尽可能关闭自动提示词增强功能；如果无法关闭，就把这一情况记录下来。
 
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+> 将这个瓶子放在浅色石灰岩台面上，柔和的窗光从左侧照入。保持瓶盖、瓶身形状、标签和所有文字不变。完整呈现瓶底，并在右侧投下一段短阴影。
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+## 为每张导出图打分
 
-## 一、Uni-1 模型核心功能特性
+| 检查项 | 通过标准 |
+|---|---|
+| 标签 | 在全尺寸下，每个字符和换行都与原图一致 |
+| 轮廓 | 将结果与原图对齐后，瓶盖宽度和肩部曲线一致 |
+| 落地感 | 阴影与瓶底相接，并朝背离窗户的方向延伸 |
+| 缩略图 | 在店铺实际使用的尺寸下，瓶身边缘依然清晰可辨 |
 
-- 画面细节表现稳定，主体轮廓和材质层次更清晰。
-- 支持多轮提示词迭代，便于从草图到成片逐步优化。
-- 适合电商主图、博客封面、社媒视觉等高频业务场景。
+只要标签出错，即使其他检查项全部通过也应淘汰该结果。如果两款编辑器都无法保留字体，就保留原始抠图，把生成图当作背景使用。在最终决策时，把遮罩处理和阴影修正所花的时间也纳入比较。
 
-## 二、实战使用技巧（含提示词结构）
-
-- 提示词结构建议：主体 + 场景 + 风格 + 光线 + 镜头 + 质量参数。
-- 先做低成本小样测试，再锁定构图与色调批量生成。
-- 固定核心风格词，减少无关修饰词，提升稳定性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、适用场景与选型建议
-
-| 维度 | Uni-1表现 | 实操建议 |
-|---|---|---|
-| 画面细节 | 纹理层次清晰，边缘控制稳定 | 先明确材质，再补充光线与镜头语言 |
-| 风格一致性 | 同批次结果风格统一度较高 | 锁定风格词，少量变量迭代 |
-| 商业适配 | 适合封面、落地页与转化素材 | 按场景预设比例和构图模板 |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 四、测评结论与优化建议
-
-综合测试结果，Uni-1在商业视觉生成中表现出较强稳定性与可控性。若你希望在同一平台快速切换模型并持续优化工作流，建议直接在 LimaxAI 实战。
-
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+想进一步了解电商图制作，可参阅 [Nano Banana 2 指南](/zh-cn/nanobanana2-ecommerce-viral-selling-points/)。

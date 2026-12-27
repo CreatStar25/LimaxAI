@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — praktyczny przewodnik po funkcjach Uni-1, workflow promptów i scenariuszach produkcyjnych."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Porównaj Uni-1 i Nano Banana na trzech rozmiarach reklam"
+description: "Przetestuj kwadratowy kafelk, szeroki baner i pionową relację z jednego briefu. Śledź przycinanie, miejsce na nagłówek i liczbę układów gotowych do dostarczenia."
+tags: ["Formaty reklam", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "pl"
+updatedDate: "2026-12-27"
 ---
-Ten przewodnik Uni-1 w nowej wersji wyjaśnia architekturę, praktyczne prompty, mocne strony i scenariusze produkcyjne w przejrzystej strukturze pod SEO.
 
-Słowa kluczowe: model Uni-1, tutorial Uni-1.
+Projektant kampanii może potrzebować trzech użytecznych układów z jednej koncepcji. Mocny kwadratowy obraz może stać się kosztowny, jeśli dwa pozostałe formaty wymagają odbudowy.
 
-Opublikowano: 2026-03-24
+## Przygotuj jedną scenę macierzystą
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+Użyj zatwierdzonego zdjęcia czerwonego roweru na jasnej ścianie. Oznacz cechy, które muszą przetrwać każdy kadr: obie koła, uchwyty kierownicy i kolor ramy. Przekaż oryginał każdemu edytorowi dla każdego rozmiaru.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Kluczowe możliwości i mocne strony techniczne Uni-1
-
-- Uni-1 zapewnia silną kontrolę detali i niezawodną spójność obiektu przy wymagających wizualizacjach.
-- Semantyczne modelowanie z użyciem Transformer poprawia spójność strukturalną w złożonych kompozycjach.
-- Nadaje się do okładek, zdjęć hero e-commerce, treści social i materiałów tutorialowych.
-
-## 2. Przepływ promptów i praktyczne wskazówki
-
-- Ustrukturyzowany prompt: obiekt + scena + styl + światło + kamera + jakość.
-- Najpierw tańsze szkice, potem zablokuj kompozycję i paletę dla wyjścia wsadowego.
-- Utrzymuj słowa kluczowe stylu i ograniczaj szumne modyfikatory.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenariusze biznesowe i wybór modelu
-
-| Kryterium | Wynik Uni-1 | Wskazówka |
+| Umiejscowienie | Kierunek do dopisania do briefu | Częsty powór odrzucenia |
 |---|---|---|
-| Jakość detali | Czytelna hierarchia faktur i stabilne krawędzie | Najpierw materiały, potem światło i kamera |
-| Spójność stylu | Wyższa spójność między seriami | Zablokuj słowa stylu i zmieniaj niewiele zmiennych |
-| Dopasowanie komercyjne | Mocne w wizualizacjach konwersyjnych | Ustal proporcje i kompozycję wg scenariusza |
+| Kwadratowy kafelk | Umidziej rower i uwzględnij obie opony | Koło dotyka krawędzi kadru |
+| Szeroki baner | Umieść rower po prawej stronie i przedłuż ścianę w lewo | Nowe obiekty wypełniają obszar nagłówka |
+| Pionowa relacja | Zatrzymaj rower poniżej środka i przedłuż ścianę powyżej | Rama rozciąga się, aby wypełnić wysokość |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Oceń dostarczone pliki
 
-## 4. Podsumowanie: jak uzyskać stabilne wyniki Uni-1
+Eksportuj każdy wynik, a następnie umieść go w rzeczywistym szablonie reklamy. Dodaj najdłuższy nagłówek i sprawdź kontrolki platformy nad relacją. Jeśli żądany proporcji jest niedostępny, zapisz ręczne przycięcie jako dodatkowy krok.
 
-W testach Uni-1 daje kontrolowalną, stabilną i skalowalną jakość generacji. Jeśli chcesz szybko przełączać modele w jednym miejscu pracy i stale optymalizować, użyj bezpośrednio LimaxAI.
+Zlicz rozmiary, które przechodzą bez naprawy. W przypadku remisu porównaj minuty spent na naprawę pozostałych układów. Jeden dopracowany baner nadal może być złym wyborem dla zespołu publikującego wszystkie trzy rozmiary codziennie.
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+Jeśli potrzebujesz wielokrotnego odniesienia do kompozycji, zacznij od [szkicu trzech kształtów](/pl/uni1-ai-image-generation-creative-freedom/).

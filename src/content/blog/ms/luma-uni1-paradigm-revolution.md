@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Apa itu Luma Uni-1? Ringkasan ringkas untuk suntingan imej"
+description: "Pelajari cara memisahkan imej sumber, perubahan yang anda mahukan dan butiran yang mesti kekal dalam suntingan Uni-1 dengan ringkasan fotografi produk yang boleh digunakan semula."
+tags: ["Suntingan imej", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Artikel ini menumpukan pada model Uni-1 dan aliran kerja tutorial Uni-1, merangkumi ciri model, teknik prompt praktikal, dan senario pengeluaran dengan struktur mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Bayangkan seorang klien yang suka sekeping foto produk tetapi mahu menukar kaunter dapur kepada meja kafe. Bahagian yang paling mencabar ialah memastikan produk asal kekal utuh. Cawan yang diterangi dengan cantik tetapi pemegangnya berbeza ialah suntingan yang gagal.
 
-Diterbitkan: 2026-03-24
+[Luma menerangkan Uni-1](https://lumalabs.ai/uni-1) sebagai model multimodal yang boleh mentafsir maklumat visual dan menjana imej. Cara mudah untuk meneroka gabungan itu adalah dengan memberinya satu rujukan dan satu perubahan yang boleh anda sahkan.
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+## Tulis ringkasan dalam tiga bahagian
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Gunakan foto yang anda mempunyai kebenaran untuk sunting. Pilih cawan dengan butiran tidak simetri, seperti kepingan kecil di hampir dengan bibirnya. Tanda yang unik memudahkan pengesanan perubahan.
 
-## 1. Ciri teras Uni-1
+> Sumber: cawan dalam foto saya. Kekalkan bibir yang retak, pemegang di sebelah kanan, sudut kamera dan pemangkasan asal. Gantikan kaunter dengan walnut gelap. Padankan bayang di bawah tapak dengan permukaan baharu.
 
-- Rendering perincian kuat dan kekonsistenan subjek yang stabil.
-- Menyokong penambahbaikan prompt berbilang pusingan dari draf ke imej akhir.
-- Sesuai untuk imej hero e-dagang, kreatif sosial, dan visual tutorial.
+Ayat pertama mengenal pasti subjek. Ayat kedua menyenaraikan kekangan. Dua ayat terakhir menerangkan apa yang boleh berubah. Abaikan arahan pencahayaan yang rumit sehingga pertukaran permukaan berfungsi.
 
-## 2. Teknik prompt praktikal
+## Periksa sebelum menambah permintaan lain
 
-- Formula prompt: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Jalankan draf kos rendah dahulu, kemudian kunci komposisi dan strategi warna.
-- Kekalkan kata kunci gaya untuk penjanaan kelompok.
+Bandingkan siluet, bibir dan bayang sentuhan pada zoom yang sama. Jika cawan berubah, cuba semula dari asal dengan arahan yang lebih ketat. Jika cawan betul tetapi kelihatan terapung, fokuskan permintaan seterusnya pada sentuhan dan bayang. Simpan kedua-dua yang asal dan suntingan yang diterima.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario penggunaan dan nasihat pemilihan
-
-| Dimensi | Prestasi Uni-1 | Nasihat praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi bersih | Tentukan bahan dahulu, kemudian tambah pencahayaan dan bahasa kamera |
-| Konsistensi gaya | Nada konsisten merentas kelompok | Kunci istilah gaya dan ulang hanya elemen berubah |
-| Kesesuaian komersial | Sesuai untuk visual penutup dan penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Rumusan akhir
-
-Dalam ujian praktikal, Uni-1 menunjukkan kawalan kukuh dan kualiti stabil untuk visual komersial. Jika anda mahukan satu ruang kerja untuk pertukaran model pantas dan pengeluaran, LimaxAI ialah pilihan terus.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Untuk lebih daripada satu rujukan, gunakan [arahkan berasingan untuk setiap imej](/ms/uni1-transformer-reshapes-image-generation/).

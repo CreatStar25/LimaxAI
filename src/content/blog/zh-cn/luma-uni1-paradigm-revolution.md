@@ -1,50 +1,27 @@
 ---
-title: "Luma AI发布Uni-1：图像生成领域的范式革命，打破谷歌OpenAI双雄垄断"
-description: "Luma AI发布Uni-1：图像生成领域的范式革命，打破谷歌OpenAI双雄垄断——围绕 Uni-1 功能、提示词流程与实战场景的完整指南。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Luma Uni-1 怎么改图？用一张杯子照片练习替换背景"
+description: "把厨房台面换成深色木桌时，怎样保住杯沿缺口和杯柄方向？试试把参考图、保留项和修改项分开写，再检查杯底的阴影。"
+tags: ["图片编辑", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "zh-cn"
+updatedDate: "2026-12-27"
 ---
 
-本文围绕 Uni-1模型 与 Uni-1教程，结合实测案例拆解模型能力、使用技巧、功能特性与适用场景，去除无关营销内容，保留教程结构，便于SEO收录与实操落地。
+设想一位客户喜欢某张产品照片，但想把厨房台面换成咖啡馆桌子。难点在于保持原有产品完好无损。一只打光精美却换了把手的杯子，就是一次失败的编辑。
 
-关键词：Uni-1模型、Uni-1教程。
+根据 [Luma 的介绍](https://lumalabs.ai/uni-1)，Uni-1 是一个能够解读视觉信息并生成图像的多模态模型。体验这种组合能力有个简单的办法——给它一张参考图，再加一处你可以核实的改动。
 
-发布日期：2026-03-24
+## 把修改要求分成三部分
 
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+使用一张你有权编辑的照片。挑一个带有不对称细节的马克杯，比如杯沿附近的一个小缺口。独特的标记能让改动更容易被察觉。
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> 素材：我照片里的马克杯。保留杯沿的缺口、右侧的把手、拍摄角度和原始裁切。把台面换成深色胡桃木。让底部的阴影与新表面对应。
 
-## 一、Uni-1 模型核心功能特性
+第一句点明主体。第二句列出约束条件。最后两句描述哪些内容可以改变。在表面替换成功之前，先不要写复杂的布光指令。
 
-- 画面细节表现稳定，主体轮廓和材质层次更清晰。
-- 支持多轮提示词迭代，便于从草图到成片逐步优化。
-- 适合电商主图、博客封面、社媒视觉等高频业务场景。
+## 先检查，再提下一个要求
 
-## 二、实战使用技巧（含提示词结构）
+在同一缩放比例下对比轮廓、杯沿和接触阴影。如果马克杯变了，就从原图重新开始，并给出更明确的指令。如果马克杯没问题但看起来像悬空，就把下一次的要求集中在接触面和阴影上。同时保存原图和通过审核的编辑结果。
 
-- 提示词结构建议：主体 + 场景 + 风格 + 光线 + 镜头 + 质量参数。
-- 先做低成本小样测试，再锁定构图与色调批量生成。
-- 固定核心风格词，减少无关修饰词，提升稳定性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、适用场景与选型建议
-
-| 维度 | Uni-1表现 | 实操建议 |
-|---|---|---|
-| 画面细节 | 纹理层次清晰，边缘控制稳定 | 先明确材质，再补充光线与镜头语言 |
-| 风格一致性 | 同批次结果风格统一度较高 | 锁定风格词，少量变量迭代 |
-| 商业适配 | 适合封面、落地页与转化素材 | 按场景预设比例和构图模板 |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 四、测评结论与优化建议
-
-综合测试结果，Uni-1在商业视觉生成中表现出较强稳定性与可控性。若你希望在同一平台快速切换模型并持续优化工作流，建议直接在 LimaxAI 实战。
-
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+如果涉及多张参考图，请[为每张图片分别撰写指令](/zh-cn/uni1-transformer-reshapes-image-generation/)。

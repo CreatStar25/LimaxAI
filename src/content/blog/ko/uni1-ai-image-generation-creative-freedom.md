@@ -1,50 +1,25 @@
 ---
-title: "Uni-1 분석 Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 분석 Uni-1 Is Here: AI Image Generation for Creative Freedom — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1로 거친 스케치를 포스터 레이아웃으로 만들기"
+description: "일러스트 스타일을 고르기 전에 포스터의 뼈대부터 잡으세요. 세 가지 단순한 도형으로 제목 공간을 확보하고 피사체가 잘리지 않도록 유지합니다."
+tags: ["포스터 디자인", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
 
-이 글은 Uni-1 모델과 Uni-1 튜토리얼을 중심으로 기능, 프롬프트 기법, 실사용 시나리오를 SEO 구조로 정리합니다.
+제목은 사각형, 피사체는 타원, 수평선은 한 줄의 선으로 표시합니다. 이렇게 단순한 스케치로 표면 디테일에 시간을 들이기 전에 구도를 판단할 수 있습니다.
 
-키워드: Uni-1 model, Uni-1 tutorial.
+## 레이아웃 참고 자료 만들기
 
-게시일: 2026-03-24
+세로형 시장 포스터라면 상사 분할(1/4) 지점을 옅게 음영 처리해 제목 영역을 표시합니다. 타원은 오른쪽 아래에 배치하고 수평선은 그 뒤로 지나가도록 그립니다. 화살표나 손글씨 메모가 이미지 안에 그대로 나타날 수 있으므로, 그런 표시가 없는 깨끗한 사본을 따로 저장해 두세요.
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+> 스케치는 배치 용도로만 사용하세요. 타원은 나무 노점 위의 배 한 상자로 구체화합니다. 상사 분할(1/4) 지점은 조용한 크림색 벽으로 남겨 두세요. 오리기 스타일의 도형과 잉크 두 가지 색만 사용하세요. 텍스트는 모두 제외합니다.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+## 레이아웃을 순서대로 수정하기
 
-## 1. Uni-1 핵심 기능
+1. 스케치를 불투명도를 낮춰서 겹쳐 봅니다. 바구니가 제목 영역을 넘나든다면 색을 바꾸기 전에 바구니의 위쪽 가장자리를 경계선 아래로 내리세요.
+2. 수평선이 과일 중간을 지나간다면 노점의 가장자리가 바구니 뒤로 사라지도록 요청하세요.
+3. 레이아웃이 괜찮아지면 디자인 도구에서 제목을 편집 가능한 텍스트로 넣습니다. 인쇄할 가장 긴 지명으로도 확인해 보세요.
 
-- 세부 묘사가 안정적이고 피사체 일관성이 높습니다.
-- 초안부터 최종 결과까지 반복 최적화가 쉽습니다.
-- 이커머스, 블로그, 소셜 콘텐츠에 적합합니다.
-
-## 2. 실전 프롬프트 기법
-
-- 구조: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 테스트 후 구도와 색을 고정하세요.
-- 배치 생성 시 스타일 키워드를 고정하세요.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 활용 시나리오
-
-| 항목 | Uni-1 성능 | 권장사항 |
-|---|---|---|
-| 디테일 | 텍스처와 경계가 선명함 | 재질 지정 후 조명/카메라 추가 |
-| 일관성 | 배치 결과의 톤이 안정적 | 스타일 키워드 고정, 변수 최소화 |
-| 상업 적합 | 커버/전환형 이미지에 강함 | 시나리오별 비율/구도 프리셋 |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. 테스트 결론
-
-테스트 결과 Uni-1은 상업 이미지 제작에서 높은 안정성과 제어력을 보였습니다.
-
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+승인된 스케치는 다른 크기로 잘라 낼 때에도 그대로 보관하세요. 정사각형 포스터에는 저마다의 제목 블록이 필요합니다. [여러 출력 크기를 테스트하는 방법](/ko/new-model-that-can-rival-nanobanana/)을 참고하세요.

@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — hướng dẫn thực hành về tính năng Uni-1, quy trình prompt và kịch bản sản xuất."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 so với Nano Banana cho ảnh sản phẩm: kế hoạch kiểm thử đặt cạnh nhau"
+description: "So sánh hai trình chỉnh sửa ảnh bằng một bức ảnh chai duy nhất. Kiểm tra độ trung thực của nhãn, đường viền chai và bóng tiếp xúc trước khi chọn ảnh cho thương mại điện tử."
+tags: ["Ảnh sản phẩm", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "vi"
+updatedDate: "2026-12-27"
 ---
-Bài viết tập trung vào mô hình Uni-1 và quy trình hướng dẫn Uni-1, bao gồm tính năng mô hình, kỹ thuật prompt thực tế và kịch bản sản xuất theo cấu trúc thân thiện SEO.
 
-Từ khóa: mô hình Uni-1, hướng dẫn Uni-1.
+Một ảnh sản phẩm có hai nhiệm vụ. Nó phải trông hấp dẫn ở kích thước ảnh thu nhỏ và hiển thị đúng sản phẩm khi người mua phóng to. Dùng bảng kiểm thử này để so sánh Uni-1 và Nano Banana trên cùng một tác vụ. Bảng này không chứa kết quả thắng/thua đã được đo lường.
 
-Đăng: 2026-03-24
+## Thiết lập phép so sánh
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Chụp ảnh một chiếc chai có đường nối nắp nhìn thấy được và nhãn ngắn, chữ rõ. Dùng cùng một tệp nguồn, tỷ lệ khung hình và câu lệnh cho cả hai trình chỉnh sửa. Ghi lại chính xác các biến thể mô hình, ngày và kích thước xuất ảnh. Tắt tính năng tự động nâng cấp câu lệnh nếu có thể, và ghi lại nếu bạn không làm được.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Đặt chiếc chai này trên đá vôi màu nhạt dưới ánh sáng cửa sổ dịu từ bên trái. Giữ nguyên nắp, hình dáng chai, nhãn và toàn bộ chữ. Cho thấy toàn bộ đáy chai và một bóng ngắn đổ về bên phải.
 
-## 1. Tính năng cốt lõi của Uni-1
+## Chấm điểm từng ảnh xuất
 
-- Dựng chi tiết mạnh và nhất quán chủ thể ổn định.
-- Hỗ trợ tinh chỉnh prompt nhiều vòng từ bản nháp đến ảnh cuối.
-- Phù hợp ảnh hero thương mại điện tử, sáng tạo mạng xã hội và hình minh họa hướng dẫn.
+| Hạng mục | Điều kiện đạt |
+|---|---|
+| Nhãn | Mọi ký tự và ngắt dòng khớp với bản gốc ở kích thước đầy đủ |
+| Đường viền | Độ rộng nắp và đường cong vai chai khớp khi chồng lên ảnh nguồn |
+| Độ bám nền | Bóng chạm đáy chai và lan xa về phía cửa sổ |
+| Ảnh thu nhỏ | Các cạnh chai vẫn rõ nét ở kích thước dùng trong cửa hàng |
 
-## 2. Kỹ thuật prompt thực tế
+Loại bỏ bất kỳ ảnh nào có nhãn sai, dù các hạng mục khác đạt. Nếu không trình chỉnh sửa nào giữ được phần chữ, hãy giữ ảnh cắt gốc và dùng cảnh do AI tạo ra làm nền. Đưa thời gian che mask và chỉnh sửa bóng đổ vào cân nhắc trong quyết định cuối cùng của bạn.
 
-- Công thức: chủ thể + cảnh + phong cách + ánh sáng + máy ảnh + chất lượng.
-- Chạy bản nháp chi phí thấp trước, sau đó khóa bố cục và chiến lược màu.
-- Giữ ổn định từ khóa phong cách khi tạo hàng loạt.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Tình huống sử dụng và gợi ý lựa chọn
-
-| Tiêu chí | Hiệu năng Uni-1 | Gợi ý thực tế |
-|---|---|---|
-| Chất lượng chi tiết | Phân cấp chất liệu rõ và viền sạch | Xác định vật liệu trước, sau đó thêm ánh sáng và ngôn ngữ máy ảnh |
-| Nhất quán phong cách | Tông ổn định giữa các lô | Khóa thuật ngữ phong cách và chỉ thay đổi phần biến thiên |
-| Phù hợp thương mại | Tốt cho ảnh bìa và chuyển đổi | Đặt trước tỷ lệ và bố cục theo kịch bản |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Kết luận
-
-Trong thử nghiệm thực tế, Uni-1 cho khả năng kiểm soát tốt và chất lượng ổn định cho hình ảnh thương mại. Nếu bạn cần một không gian làm việc để chuyển mô hình nhanh và sản xuất, LimaxAI là lựa chọn trực tiếp.
-
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Ở nửa sau của bài kiểm thử, hãy mở [hướng dẫn Nano Banana 2](/vi/nanobanana2-ecommerce-viral-selling-points/).

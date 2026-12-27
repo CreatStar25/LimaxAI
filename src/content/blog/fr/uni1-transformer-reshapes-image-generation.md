@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation : guide pratique des fonctionnalités Uni-1, du workflow de prompts et des scénarios de production."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Comment attribuer des rôles différents à deux images de référence dans Uni-1"
+description: "Associez la photo d'une chaise à un échantillon de tissu et rédigez des instructions qui séparent la forme de la texture. Diagnostiquez les modifications de silhouette et d'échelle du matériau."
+tags: ["Images de référence", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "fr"
+updatedDate: "2026-12-27"
 ---
-Ce guide Uni-1 réécrit explique l’architecture, le prompting pratique, les atouts et les scénarios de production dans un format clair et orienté SEO.
 
-Mots-clés : modèle Uni-1, tutoriel Uni-1.
+Utilisez une chaise en bois brut comme référence A et un gros plan d'un tissu tissé comme référence B. L'objectif est de ré-upholster l'assise tout en gardant la chaise reconnaissable.
 
-Publié le : 2026-03-24
+[La présentation technique de Luma](https://lumalabs.ai/uni-1/tech-specs) décrit un transformer qui traite les informations d'image et de texte ensemble. Pour un brief pratique, rendez explicite la fonction de chaque entrée. Vérifiez que l'interface choisie accepte plusieurs références avant de commencer.
 
-**[👉 Commencez à créer maintenant](https://www.limaxai.com/)**
+## Indiquez à l'éditeur ce que contrôle chaque référence
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> L'image A contrôle la forme de la chaise, l'angle de caméra, les pieds et la finition du bois. L'image B fournit le tissage et la couleur uniquement pour le coussin d'assise. Laissez le dossier en bois nu. Ajustez environ six répétitions du motif du tissu sur l'assise.
 
-## 1. Capacités clés et atouts techniques d’Uni-1
+## Diagnostiquez le résultat
 
-- Uni-1 offre un contrôle fin des détails et une cohérence de sujet fiable sur des visuels exigeants.
-- La modélisation sémantique par Transformer améliore la cohérence structurelle dans les compositions complexes.
-- Idéal pour les couvertures, visuels e-commerce, contenus sociaux et visuels tutoriels.
+- **Le tissu déborde sur les pieds.** Recadrez B en un échantillon plat sans bords de mobilier et répétez la contrainte limitée à l'assise.
+- **Le dossier change de forme.** Lancez d'abord A seul avec un coussin neutre. Si la forme dérive déjà, corrigez le cadrage de la source avant d'ajouter B.
+- **Le motif semble énorme.** Utilisez un échantillon montrant plusieurs répétitions et indiquez le nombre souhaité sur le coussin.
 
-## 2. Flux de prompts et conseils pratiques
-
-- Prompt structuré : sujet + scène + style + lumière + caméra + qualité.
-- Commencez par des brouillons peu coûteux, puis verrouillez composition et palette pour le lot.
-- Fixez les mots-clés de style et réduisez les modificateurs parasites.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Cas d’usage business et choix du modèle
-
-| Dimension | Performance Uni-1 | Conseil |
-|---|---|---|
-| Qualité de détail | Hiérarchie de textures nette et bords stables | Définissez d’abord les matériaux, puis lumière et caméra |
-| Cohérence de style | Meilleure cohérence entre lots | Verrouillez les termes de style et ne variez que quelques paramètres |
-| Pertinence commerciale | Très adapté aux visuels de conversion | Prédéfinissez ratio et composition par scénario |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Conclusion : obtenir des résultats stables avec Uni-1
-
-Dans les tests, Uni-1 offre une qualité de génération maîtrisable, stable et scalable. Pour changer rapidement de modèle dans un même espace et optimiser en continu, utilisez LimaxAI directement.
-
-**[👉 Commencez à créer maintenant](https://www.limaxai.com/)**
+Enregistrez l'ordre des références avec votre brief. Permuter les fichiers sans modifier leurs étiquettes rend l'interprétation du lancement suivant difficile. Pour un point de départ plus simple, essayez [une seule référence et une modification de surface](/fr/luma-uni1-paradigm-revolution/).

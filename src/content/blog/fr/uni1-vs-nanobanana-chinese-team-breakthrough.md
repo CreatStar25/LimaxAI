@@ -1,50 +1,28 @@
 ---
-title: "Selection Uni-1 UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "Selection Uni-1 UNI-1 vs Nano Banana: A New Wave of Visual Model Competition : guide pratique des fonctionnalités Uni-1, du workflow de prompts et des scénarios de production."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 ou Nano Banana : une check-list pour la typographie chinoise"
+description: "Vérifiez les caractères, la ponctuation et les sauts de ligne sur une mockup de devanture avec un brief bilingue court et une relecture manuelle."
+tags: ["Caractères chinois", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "fr"
+updatedDate: "2026-12-27"
 ---
 
-Ce guide Uni-1 modele et Uni-1 tutoriel couvre fonctions, techniques de prompt et cas d’usage dans une structure SEO claire.
+Une devanture séduisante peut cacher un trait manquant. Pour la typographie chinoise, préparez un échantillon de texte exact avant de comparer les éditeurs. Voici une enseigne fictive de salon de thé qui tient sur deux lignes.
 
-Mots-clés: Uni-1 model, Uni-1 tutorial.
+> Créez une vue de face d'une enseigne de boutique mate. Réglez la première ligne sur « 春山茶室 » et la seconde sur « 营业时间 09:30–18:00 ». Centrez les deux lignes. N'incluez aucun autre texte ni aucun logo.
 
-Publie le : 2026-03-24
+## Relisez l'enseigne en taille réelle
 
-**[👉 Commencez a creer maintenant](https://www.limaxai.com/)**
+Commencez par le nom en quatre caractères. Comptez les caractères et comparez-les un par un à la chaîne fournie. Puis lisez l'horaire à voix haute, minutes comprises. Une heure de fermeture plausible peut tout de même être la mauvaise.
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+| Détail | Ce qu'il faut vérifier |
+|---|---|
+| Écriture | 营业 reste en chinois simplifié de bout en bout |
+| Chiffres | Le zéro initial et les deux deux-points sont conservés |
+| Espacement | Le nom et les horaires restent sur des lignes distinctes |
+| Perspective | Les traits verticaux restent parallèles en vue de face |
 
-## 1. Fonctions principales de Uni-1
+Lancez le même brief dans les deux éditeurs avant d'ajouter de la perspective ou des reflets. Faites relire l'export final par un locuteur natif. Si un texte exact est indispensable pour l'impression, générez une enseigne vierge et placez le texte relu sur un calque séparé.
 
-- Bon niveau de detail et sujet stable.
-- Iteration efficace du prompt du brouillon au rendu final.
-- Adapté au e-commerce, blog et social media.
-
-## 2. Techniques de prompt
-
-- Structure: sujet + scene + style + lumiere + camera + qualite.
-- Faire un brouillon rapide puis verrouiller composition et couleur.
-- Conserver les mots de style en production batch.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarios d’utilisation
-
-| Dimension | Performance Uni-1 | Conseil |
-|---|---|---|
-| Detail | Texture nette et contours propres | Definir matiere puis lumiere/camera |
-| Cohérence | Sorties stables en lot | Verrouiller le style et varier peu |
-| Commerce | Efficace pour couverture et conversion | Predefinir ratio et composition |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Conclusion
-
-Uni-1 montre une bonne controle et stabilite pour les visuels commerciaux.
-
-**[👉 Commencez a creer maintenant](https://www.limaxai.com/)**
+Pour une seconde comparaison portant sur du texte existant, essayez le [test d'étiquette de bouteille](/fr/luma-uni1-vs-nano-banana-case-review/).

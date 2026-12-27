@@ -1,50 +1,30 @@
 ---
-title: "Luma发布uni-1模型，Nano Banana迎来新的挑战者？附真实案例测评"
-description: "以真實生成案例比較 Luma Uni-1 與 Nano Banana 的畫面品質、提示詞理解和風格穩定性，協助選擇合適模型。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 與 Nano Banana 商品照比較：用同一張瓶身照做測試"
+description: "換背景時，瓶身的字樣和輪廓能保留多少？用相同的照片與提示詞比對標籤、瓶蓋和陰影，再縮小到購物網站的列表尺寸檢查。"
+tags: ["商品攝影", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "zh-tw"
+updatedDate: "2026-12-27"
 ---
 
-本文圍繞 Uni-1模型 與 Uni-1教程，結合實測案例拆解模型能力、使用技巧、功能特性與適用場景，去除無關行銷內容，保留教學結構，便於SEO收錄與實作落地。
+產品圖有兩項任務：在縮圖尺寸下要夠吸引人，消費者放大檢視時也要能正確呈現商品。請用這份測試表，在同一項任務上比較 Uni-1 與 Nano Banana。本文不預設任何實測勝出者。
 
-关键词：Uni-1模型、Uni-1教程。
+## 建立比較條件
 
-發佈日期：2026-03-24
+拍攝一個瓶蓋接縫清楚可見、標籤簡短且文字易讀的瓶子。兩款編輯器都使用相同的來源檔案、長寬比與提示詞。記錄確切的模型版本、測試日期與匯出尺寸。如果可以，請關閉自動提示詞最佳化；若無法關閉，也要註明。
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+> 將這個瓶子放在淺色石灰岩上，使用來自左側的柔和窗光。保持瓶蓋、瓶身造型、標籤與所有文字不變。呈現完整的瓶底，以及一道朝右投出的短陰影。
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+## 為每張匯出圖評分
 
-## 一、Uni-1 模型核心功能特性
+| 檢查項目 | 通過條件 |
+|---|---|
+| 標籤 | 在完整尺寸下，每個字與每個換行都與原圖一致 |
+| 輪廓 | 將結果與來源圖重疊對齊後，瓶蓋寬度與瓶肩曲線一致 |
+| 接地 | 陰影與瓶底相接，並背離窗戶方向延伸 |
+| 縮圖 | 在商店所使用的尺寸下，瓶身邊緣依然清晰可辨 |
 
-- 畫面細節表現穩定，主體輪廓與材質層次更清晰。
-- 支援多輪提示詞迭代，便於從草圖到成片逐步優化。
-- 適合電商主圖、部落格封面、社媒視覺等高頻場景。
+只要標籤有誤，即使其他檢查都通過也要淘汰該結果。如果兩款編輯器都無法保留字體，就保留原始去背圖，並把生成的場景用作背景。在最終決策時，一併比較遮罩與修正陰影所需的時間。
 
-## 二、實戰使用技巧（含提示詞結構）
-
-- 提示詞建議結構：主體 + 場景 + 風格 + 光線 + 鏡頭 + 品質參數。
-- 先做低成本小樣，再鎖定構圖與色調批量生成。
-- 固定核心風格詞，減少無關修飾，提升穩定性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、適用場景與選型建議
-
-| 維度 | Uni-1表現 | 實作建議 |
-|---|---|---|
-| 畫面細節 | 紋理清晰，邊緣控制穩定 | 先明確材質，再補充光線與鏡頭 |
-| 風格一致性 | 同批次輸出一致度高 | 鎖定風格詞，少量變量迭代 |
-| 商業適配 | 適合封面與轉化素材 | 按場景預設比例與構圖 |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 四、測評結論與優化建議
-
-綜合測試顯示，Uni-1在商業視覺生成上具備良好穩定性與可控性。若你希望在同一平台快速切換模型並持續優化流程，建議直接在 LimaxAI 實戰。
-
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+測試的後半段，請開啟 [Nano Banana 2 指南](/zh-tw/nanobanana2-ecommerce-viral-selling-points/)。

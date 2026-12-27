@@ -1,49 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: senarai semak penaipan aksara Cina"
+description: "Periksa aksara Cina, tanda baca dan baris dalam mockup kedai dengan ringkasan papan tanda dwibahasa yang ringkas serta semakan manual."
+tags: ["Tulisan Cina", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Artikel ini menumpukan pada model Uni-1 dan aliran kerja tutorial Uni-1, merangkumi ciri model, teknik prompt praktikal, dan senario pengeluaran dengan struktur mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Kedai yang menarik boleh menyembunyikan satu strok yang hilang. Untuk penaipan aksara Cina, sediakan sampel teks yang tepat sebelum membandingkan editor. Berikut ialah papan tanda kedai teh rekaan yang sesuai pada dua baris.
 
-Diterbitkan: 2026-03-24
+> Cipta pandangan depan terus papan tanda kedai berkemasan matte. Tetapkan baris pertama kepada “春山茶室” dan baris kedua kepada “营业时间 09:30–18:00”. Pusatkan kedua-dua baris. Jangan sertakan teks atau logo lain.
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+## Semak papan tanda pada saiz penuh
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+Mulakan dengan nama empat aksara itu. Kira bilangan aksara dan bandingkan setiap satu dengan aksara yang dibekalkan. Kemudian baca masa itu kuat-kuat, termasuk minitnya. Waktu tutup yang kedengaran munasabah masih boleh jadi waktu yang salah.
 
-## 1. Ciri teras Uni-1
+| Perincian | Perkara yang perlu diperiksa |
+|---|---|
+| Tulisan | 营业 kekal dalam bahasa Cina ringkas sepanjang papan tanda |
+| Angka | Sifar di hadapan dan kedua-tdua titik bertindih kekal |
+| Jarak | Nama dan waktu kekal pada baris yang berasingan |
+| Perspektif | Stroki menegak kekal selari dalam pandangan depan |
 
-- Rendering perincian kuat dan kekonsistenan subjek yang stabil.
-- Menyokong penambahbaikan prompt berbilang pusingan dari draf ke imej akhir.
-- Sesuai untuk imej hero e-dagang, kreatif sosial, dan visual tutorial.
+Jalankan ringkasan yang sama dalam kedua-dua editor sebelum menambah perspektif atau pantulan. Minta pembaca yang fasih menyemak eksport akhir. Jika jenis tulisan yang tepat penting untuk cetakan, jana papan tanda kosong dan letakkan teks yang telah disemak pada lapisan berasingan.
 
-## 2. Teknik prompt praktikal
-
-- Formula prompt: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Jalankan draf kos rendah dahulu, kemudian kunci komposisi dan strategi warna.
-- Kekalkan kata kunci gaya untuk penjanaan kelompok.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario penggunaan dan nasihat pemilihan
-
-| Dimensi | Prestasi Uni-1 | Nasihat praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi bersih | Tentukan bahan dahulu, kemudian tambah pencahayaan dan bahasa kamera |
-| Konsistensi gaya | Nada konsisten merentas kelompok | Kunci istilah gaya dan ulang hanya elemen berubah |
-| Kesesuaian komersial | Sesuai untuk visual penutup dan penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Rumusan akhir
-
-Dalam ujian praktikal, Uni-1 menunjukkan kawalan kukuh dan kualiti stabil untuk visual komersial. Jika anda mahukan satu ruang kerja untuk pertukaran model pantas dan pengeluaran, LimaxAI ialah pilihan terus.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Untuk perbandingan kedua dengan teks sedia ada, cuba [ujian label botol](/ms/luma-uni1-vs-nano-banana-case-review/).

@@ -1,49 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — praktisk guide till Uni-1-funktioner, promptflöde och produktionsscenarier."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 belysningsprompter: testa samma porträtt på tre sätt"
+description: "Använd en fast porträttbrief för att jämföra mjukt dagsljus, hårt sidoljus och reflekterad färg. Lär dig vad du ska kontrollera i ögonen, skuggorna och hudtonerna."
+tags: ["Porträttljus", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "sv"
+updatedDate: "2026-12-27"
 ---
-Den här artikeln fokuserar på Uni-1-modellen och Uni-1-tutorialarbetsflödet, med modellfunktioner, praktiska prompttekniker och produktionsscenarier i en SEO-vänlig struktur.
 
-Nyckelord: Uni-1-modell, Uni-1-tutorial.
+Belysningen förändrar hur ett porträtt uppfattas även när uttrycket är detsamma. För att ta reda på vilken riktning som passar ett omslag håller du bildkompositionen och motivet konstanta och ändrar bara ett belysningsinstruktion i taget.
 
-Publicerad: 2026-03-24
+## Börja med en neutral brief
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+> Porträtt i huvud- och axelparti av en vuxen keramiker i förkläde i grått, vänd mot kameran i en keramikverkstad. Ögonhöjd, naturlig hudtextur, ostörd bakgrund. Lämna utrymme ovanför huvudet.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+Använd samma auktoriserade porträttreferens genomgående om du behöver jämföra samma person. Utan en referens kan förändringar i ansiktsdrag förvanska jämförelsen.
 
-## 1. Kärnfunktioner i Uni-1
+## Lägg till bara en belysningsrad
 
-- Stark detaljåtergivning och stabil subjektkonsistens.
-- Stöd för fleromgångsförfining av prompt från utkast till slutbild.
-- Lämplig för e-handelshero, sociala kreativa och tutorialvisuals.
+- **Fönsterljus.** "Stort fönster i norrläge, gauzgardin, mjuk skugga under hakan." Leta efter en gradvis övergång på kinderna och detalj i båda ögonen.
+- **Hårt sidoljus.** "Låg sol från kameran till vänster, skarp skugga på väggen." Kontrollera om nässkuggan når det bortre ögat och döljer uttrycket.
+- **Reflekterad färg.** "Neutralt takljus, svag blå reflex från en glaserad vas under bildramen." Inspektera ögonvitorna. En dominerande blå skiftfärg är en anledning att minska reflexen.
 
-## 2. Praktiska prompttekniker
+## Välj omslaget
 
-- Promptformel: motiv + scen + stil + ljus + kamera + kvalitet.
-- Kör först billiga utkast, lås sedan komposition och färgstrategi.
-- Håll stilnyckelord stabila för batchgenerering.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Användningsfall och urvalsråd
-
-| Dimension | Uni-1-prestanda | Praktiskt råd |
-|---|---|---|
-| Detaljkvalitet | Tydlig texturhierarki och rena kanter | Definiera material först, lägg sedan till ljus och kameraspråk |
-| Stilkonsistens | Konsekvent ton över batchar | Lås stiltermer och iterera bara variabla element |
-| Kommersiell passform | Bra för omslag och konverteringsvisuals | Förinställ proportion och komposition per scenario |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Slutsats
-
-I praktiska tester visar Uni-1 stark styrbarhet och stabil kvalitet för kommersiella bilder. Om du vill ha en arbetsyta för snabbt modellbyte och produktion är LimaxAI ett direkt alternativ.
-
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Placera de tre bildbeskäringarna i sin slutliga storlek och lägg över samma rubrik. Välj den bild där ansiktet och titeln är lätta att läsa ihop. Anteckna den exakta belysningsraden så att du kan återanvända den till [en samordnad serie](/sv/uni1-real-challenger-to-nano-banana-dominance/).

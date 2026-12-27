@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Vergelijk Uni-1 en Nano Banana in drie advertentieformaten"
+description: "Test een vierkante tegel, brede banner en verticale story uit één briefing. Volg de bijsnijden, de ruimte voor de kop en het aantal layouts dat leverbaar is."
+tags: ["Advertentieformaten", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Deze herschreven Uni-1-gids legt architectuur, praktische prompting, sterke punten en productiescenario’s uit in een duidelijke SEO-vriendelijke opbouw.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Een campagnedesigner heeft misschien drie bruikbare layouts nodig uit één concept. Een sterke vierkante afbeelding kan duur worden uit te pakken als de andere twee formaten opnieuw gebouwd moeten worden.
 
-Gepubliceerd: 2026-03-24
+## Bereid één masterscène voor
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Gebruik een goedgekeurde foto van een rode fiets tegen een lichte muur. Markeer de kenmerken die elke bijsnijding moeten overleven: beide wielen, de stuurgriffels en de framekleur. Lever de origineel aan elke editor aan voor elk formaat.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Kernmogelijkheden en technische sterktes van Uni-1
-
-- Uni-1 biedt sterke detailsturing en betrouwbare onderwerpconsistentie bij veeleisende visuals.
-- Transformer-gestuurde semantische modellering verbetert structurele samenhang in complexe composities.
-- Geschikt voor covers, e-commerce hero’s, social assets en tutorialvisuals.
-
-## 2. Promptworkflow en praktische tips
-
-- Gestructureerde prompt: onderwerp + scène + stijl + licht + camera + kwaliteit.
-- Eerst goedkope concepten, vergrendel daarna compositie en palet voor batch-output.
-- Houd stijlzoekwoorden vast en verminder ruisende modifiers.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Businessscenario’s en modelkeuze
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
+| Plaatsing | Opdracht om toe te voegen aan de briefing | Veelvoorkomende reden om af te keuren |
 |---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en stabiele randen | Definieer eerst materialen, dan licht en camera |
-| Stijlconsistentie | Hogere consistentie tussen batches | Vergrendel stijlkeywords en pas enkele variabelen aan |
-| Commerciële fit | Sterk voor conversiegerichte visuals | Stel verhouding en compositie per scenario vooraf in |
+| Vierkante tegel | Centreer de fiets en neem beide banden op | Een wiel raakt de rand |
+| Brede banner | Plaats de fiets rechts en verleng de muur naar links | Nieuwe objecten vullen het koptekstgebied |
+| Verticale story | Houd de fiets onder het midden en verleng de muur erboven | Het frame wordt uitgerekt om de hoogte te vullen |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Beoordeel de aangeleverde bestanden
 
-## 4. Conclusie: stabiele Uni-1-resultaten behalen
+Exporteer elk resultaat en plaats het daarna in het echte advertentiemal. Voeg de langste kop toe en controleer de platforminstellingen boven de story. Als een gevraagde verhouding niet beschikbaar is, leg de handmatige bijsnijding vast als extra stap.
 
-In praktijktests levert Uni-1 beheersbare, stabiele en schaalbare generatiekwaliteit. Wilt u snel van model wisselen in één workspace en blijven optimaliseren, gebruik dan rechtstreeks LimaxAI.
+Tel de formaten die zonder herstel doorlopen. Bij een gelijkspel vergelijk dan de minuten die zijn besteed aan het herstellen van de overige layouts. Eén afgewerkte banner kan nog steeds een slechte keuze zijn voor een team dat dagelijks alle drie de formaten publiceert.
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Voor een herbruikbaar compositiereferentie begin met [een schets van drie vormen](/nl/uni1-ai-image-generation-creative-freedom/).

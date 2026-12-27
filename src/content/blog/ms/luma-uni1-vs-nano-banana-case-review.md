@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana untuk foto produk: pelan ujian perbandingan sisi"
+description: "Bandingkan dua penyunting imej menggunakan satu foto botol. Periksa ketepatan label, siluet dan bayang sentuh sebelum memilih imej e-dagang."
+tags: ["Fotografi produk", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Artikel ini menumpukan pada model Uni-1 dan aliran kerja tutorial Uni-1, merangkumi ciri model, teknik prompt praktikal, dan senario pengeluaran dengan struktur mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Sebuah imej produk mempunyai dua tugas. Ia perlu kelihatan menarik pada saiz thumbnail dan menunjukkan produk yang betul apabila pembeli zum pada gambar. Gunakan helaian ujian ini untuk membandingkan Uni-1 dan Nano Banana pada tugas yang sama. Ia tidak mengandungi pemenang yang diukur.
 
-Diterbitkan: 2026-03-24
+## Sediakan perbandingan
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Ambil gambar sebuah botol dengan jahitan penutup yang jelas dan label yang pendek serta mudah dibaca. Gunakan fail sumber, nisbah aspek dan prompt yang sama dalam kedua-dua penyunting. Catatkan varian model, tarikh dan saiz eksport yang tepat. Matikan penambahbaikan prompt automatik jika boleh, dan rekodkannya jika tidak dapat dimatikan.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Letakkan botol ini di atas batu kapur pucat dengan cahaya lembut tingkap dari kiri. Kekalkan penutup, bentuk botol, label dan semua huruf tanpa perubahan. Tunjukkan keseluruhan tapak dan bayang pendek yang terlempar ke kanan.
 
-## 1. Ciri teras Uni-1
+## Markah setiap eksport
 
-- Rendering perincian kuat dan kekonsistenan subjek yang stabil.
-- Menyokong penambahbaikan prompt berbilang pusingan dari draf ke imej akhir.
-- Sesuai untuk imej hero e-dagang, kreatif sosial, dan visual tutorial.
+| Pemeriksaan | Syarat lulus |
+|---|---|
+| Label | Setiap aksara dan jeda baris sepadan dengan asal pada saiz penuh |
+| Siluet | Lebar penutup dan lengkung bahu sepadan apabila diluruskan di atas sumber |
+| Pengesahan pada permukaan | Bayang bertemu tapak botol dan menjauh dari tingkap |
+| Thumbnail | Sisi botol kekal jelas pada saiz yang digunakan dalam kedai |
 
-## 2. Teknik prompt praktikal
+Tolak mana-mana label yang salah walaupun pemeriksaan lain lulus. Jika kedua-dua penyunting tidak mengekalkan tipografi, kekalkan potongan asal dan gunakan imej janaan sebagai latar belakang. Bandingkan masa yang digunakan untuk penopenggan dan pembetulan bayang dalam keputusan akhir anda.
 
-- Formula prompt: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Jalankan draf kos rendah dahulu, kemudian kunci komposisi dan strategi warna.
-- Kekalkan kata kunci gaya untuk penjanaan kelompok.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario penggunaan dan nasihat pemilihan
-
-| Dimensi | Prestasi Uni-1 | Nasihat praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi bersih | Tentukan bahan dahulu, kemudian tambah pencahayaan dan bahasa kamera |
-| Konsistensi gaya | Nada konsisten merentas kelompok | Kunci istilah gaya dan ulang hanya elemen berubah |
-| Kesesuaian komersial | Sesuai untuk visual penutup dan penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Rumusan akhir
-
-Dalam ujian praktikal, Uni-1 menunjukkan kawalan kukuh dan kualiti stabil untuk visual komersial. Jika anda mahukan satu ruang kerja untuk pertukaran model pantas dan pengeluaran, LimaxAI ialah pilihan terus.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Untuk separuh kedua ujian, buka [panduan Nano Banana 2](/ms/nanobanana2-ecommerce-viral-selling-points/).

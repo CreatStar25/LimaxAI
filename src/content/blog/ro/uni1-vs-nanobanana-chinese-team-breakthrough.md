@@ -1,49 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: o listă de verificare pentru lettering-ul chinezesc"
+description: "Verificați caracterele chinezești, semnele de punctuație și rândurile într-un mockup de vitrină cu un brief bilingv scurt pentru un panou și o trecere manuală de corectură."
+tags: ["Caractere chinezești", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest articol se concentrează pe modelul Uni-1 și fluxul tutorialului Uni-1, acoperind caracteristicile modelului, tehnici practice de prompt și scenarii de producție într-o structură prietenoasă SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+O vitrină atrăgătoare poate ascunde o trăsătură lipsă. Pentru lettering-ul chinezesc, pregătiți un eșantion exact de text înainte de a compara editoarele. Iată un panou fictiv de magazin de ceai care încape pe două rânduri.
 
-Publicat: 2026-03-24
+> Prezintă din față o firmă de magazin cu finisaj mat. Scrie „春山茶室” pe primul rând și „营业时间 09:30–18:00” pe al doilea. Centrează ambele rânduri. Nu adăuga alte texte sau sigle.
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+## Corectați panoul la mărime naturală
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+Începeți cu numele de patru caractere. Numărați caracterele și comparați-le pe fiecare în parte cu șirul furnizat. Apoi citiți ora cu voce tare, incluzând minutele. Un program de închidere plauzibil poate fi totuși greșit.
 
-## 1. Caracteristici principale Uni-1
+| Detaliu | La ce să fiți atent |
+|---|---|
+| Script | 营业 rămâne în chineza simplificată pe tot parcursul |
+| Cifre | Zero-ul de la început și ambele două puncte rezistă |
+| Spațiere | Numele și programul rămân pe rânduri separate |
+| Perspectivă | Trăsăturile verticale rămân paralele în vedere frontală |
 
-- Randare puternică a detaliilor și consistență stabilă a subiectului.
-- Suportă rafinarea promptului în mai multe runde, de la schiță la imaginea finală.
-- Potrivit pentru imagini hero e-commerce, creativuri sociale și vizuale tutorial.
+Rulați același brief în ambele editoare înainte de a adăuga perspectivă sau reflexii. Cereți unui cititor fluent să verifice exportul final. Dacă tipografia exactă contează pentru print, generați un panou gol și plasați textul corectat pe un strat separat.
 
-## 2. Tehnici practice de prompt
-
-- Formulă prompt: subiect + scenă + stil + lumină + cameră + calitate.
-- Rulează mai întâi schițe cu cost redus, apoi fixează compoziția și strategia de culoare.
-- Păstrează cuvintele cheie de stil stabile pentru generare în lot.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de utilizare și recomandări
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
-|---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini curate | Definește mai întâi materialul, apoi adaugă lumina și limbajul camerei |
-| Consistență stil | Ton consistent între loturi | Blochează termenii de stil și iterează doar elementele variabile |
-| Potrivire comercială | Potrivit pentru copertă și vizuale de conversie | Preset raport și compoziție pe scenariu |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Verdict final
-
-În teste practice, Uni-1 arată o controlabilitate puternică și o calitate stabilă pentru vizuale comerciale. Dacă vrei un singur spațiu de lucru pentru comutarea rapidă a modelelor și producție, LimaxAI este o opțiune directă.
-
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Pentru o a doua comparație cu text existent, încercați [testul etichetei de sticlă](/ro/luma-uni1-vs-nano-banana-case-review/).

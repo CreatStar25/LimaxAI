@@ -1,50 +1,25 @@
 ---
-title: "Luma AI的Uni-1或成谷歌Nano Banana圖像主导地位的真正挑戰者"
-description: "比較 Uni-1 與 Nano Banana 的模型能力、實際生成品質和適用場景，評估 Uni-1 是否具備真正的競爭力。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 與 Nano Banana 角色一致性測試：從三個鏡頭看細節"
+description: "用月牙別針、綠色側背包和袖子上的白條紋辨認同一位快遞員。切換角度和光線時，分清楚哪些細節畫錯了，哪些只是被擋住。"
+tags: ["角色一致性", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "zh-tw"
+updatedDate: "2026-12-27"
 ---
 
-本文圍繞 Uni-1模型 與 Uni-1教程，從模型架構、功能特性、實戰技巧與業務場景四個維度進行改寫解讀，去除無關引流資訊，保留教學型結構，便於SEO收錄。
+角色在每一頁單獨看起來都很到位，但當頁面放在一起時，卻可能像三個不同的人。在為系列作品挑選編輯工具之前，先建立一份連續性設定表。
 
-关键词：Uni-1模型、Uni-1教程。
+## 定義三個錨點
 
-發佈日期：2026-03-24
+畫一位原創的成年快遞員，佩戴新月形銀色胸針、左側腰際掛著綠色背包、右袖上有一道白色條紋。左右以快遞員本身的視角為準。若有參考圖輸入功能，請在每次執行時提供同一張圖。
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+## 每格只改變一個條件
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+1. **日光下的正面視角。** 建立基準。檢查胸針造型與背包的佩戴側。
+2. **日光下的四分之三視角。** 讓快遞員轉向門口。留意條紋是否左右翻轉。被遮住的袖子應標記為無法觀察。
+3. **相同視角、黃昏時段。** 維持相同姿態，加入暖色路燈照明。背包可能看起來更暗，但仍應可辨識為綠色。
 
-## 一、Uni-1 的核心能力與技術特性
+以讀者實際會看到的尺寸列印或顯示這些畫面。將每個錨點標記為存在、改變或隱藏。比較兩款編輯工具時，只計算可見的錨點。保留原始設定表作為修改依據，如此一來，早期的錯誤才不會變成角色的一部分。
 
-- Uni-1 在細節解析與主體穩定性表現突出，適合高要求視覺任務。
-- Transformer 語義建模讓畫面結構更完整，複雜構圖更易控制。
-- 對封面、電商主圖、社媒視覺與教程配圖都有較強適配性。
-
-## 二、上手方法與提示詞技巧
-
-- 提示詞建議使用「主體 + 場景 + 風格 + 光線 + 鏡頭 + 品質參數」結構。
-- 先做低成本草圖測試，再鎖定構圖與色調批量生成。
-- 固定核心風格詞，減少無關修飾，提升一致性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、業務場景與模型選型
-
-| 維度 | Uni-1表現 | 實作建議 |
-|---|---|---|
-| 細節品質 | 紋理清晰，邊緣控制穩定 | 先寫材質，再補光線與鏡頭 |
-| 風格一致性 | 同批次輸出一致度較高 | 鎖定風格詞，少量變量調整 |
-| 商業適配 | 適合轉化導向視覺素材 | 按場景預設比例與構圖 |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 四、結論：如何把 Uni-1 用出穩定結果
-
-綜合測試顯示，Uni-1 具備可控、穩定、可量產能力。若你希望在同一平台快速切換模型並持續優化工作流，可直接在 LimaxAI 實戰。
-
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+使用[人像光線練習](/zh-tw/uni1-aesthetic-rising-star-prompt-test/)來隔離色彩偏移。

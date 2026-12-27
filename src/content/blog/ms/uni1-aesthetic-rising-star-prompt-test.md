@@ -1,49 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Prompt pencahayaan Uni-1: uji potret yang sama dengan tiga kaedah"
+description: "Gunakan ringkasan potret yang tetap untuk membandingkan cahaya siang yang lembut, cahaya sisi yang keras dan warna pantulan. Ketahui apa yang perlu diperiksa pada mata, bayang dan tona kulit."
+tags: ["Pencahayaan potret", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Artikel ini menumpukan pada model Uni-1 dan aliran kerja tutorial Uni-1, merangkumi ciri model, teknik prompt praktikal, dan senario pengeluaran dengan struktur mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Pencahayaan mengubah cara sesuatu potret dibaca walaupun ekspresi kekal sama. Untuk mencari arah yang sesuai bagi sesebuah kulit surat khabar, kekalkan bingkai dan subjek sambil mengubah satu arahan pencahayaan sahaja.
 
-Diterbitkan: 2026-03-24
+## Mulakan dengan ringkasan neutral
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+> Potret kepala-dan-bahu seorang pelukis seramik dewasa berbaju apron kelabu, menghadap kamera di dalam bengkel tembikar. Pandangan paras mata, tekstur kulit semula jadi, latar belakang tidak sarat. Tinggalkan ruang di atas kepala.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+Gunakan rujukan potret berlesen yang sama sepanjang ujian jika anda perlu membandingkan orang yang sama. Tanpa rujukan, perubahan pada ciri wajah boleh menjejaskan perbandingan tersebut.
 
-## 1. Ciri teras Uni-1
+## Tambahkan hanya satu baris pencahayaan
 
-- Rendering perincian kuat dan kekonsistenan subjek yang stabil.
-- Menyokong penambahbaikan prompt berbilang pusingan dari draf ke imej akhir.
-- Sesuai untuk imej hero e-dagang, kreatif sosial, dan visual tutorial.
+- **Cahaya tingkap.** "Tingkap besar menghadap utara, langsir kasa, bayang lembut di bawah dagu." Perhatikan peralihan beransur pada pipi dan butiran pada kedua-dua mata.
+- **Cahaya sisi yang keras.** "Matahari rendah dari kiri kamera, bayang tajam pada dinding." Semak sama ada bayang hidung sampai ke mata yang jauh dan menutup ekspresi.
+- **Warna pantulan.** "Cahaya atas yang neutral, pantulan biru lembut dari pasu berglasir di bawah bingkai." Periksa bahagian putih mata. Warna biru yang mendominasi menjadi sebab untuk mengurangkan pantulan tersebut.
 
-## 2. Teknik prompt praktikal
+## Pilih kulit surat khabar
 
-- Formula prompt: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Jalankan draf kos rendah dahulu, kemudian kunci komposisi dan strategi warna.
-- Kekalkan kata kunci gaya untuk penjanaan kelompok.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario penggunaan dan nasihat pemilihan
-
-| Dimensi | Prestasi Uni-1 | Nasihat praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi bersih | Tentukan bahan dahulu, kemudian tambah pencahayaan dan bahasa kamera |
-| Konsistensi gaya | Nada konsisten merentas kelompok | Kunci istilah gaya dan ulang hanya elemen berubah |
-| Kesesuaian komersial | Sesuai untuk visual penutup dan penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Rumusan akhir
-
-Dalam ujian praktikal, Uni-1 menunjukkan kawalan kukuh dan kualiti stabil untuk visual komersial. Jika anda mahukan satu ruang kerja untuk pertukaran model pantas dan pengeluaran, LimaxAI ialah pilihan terus.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Letakkan tiga tangkapan pada saiz akhir dan tindan headline yang sama. Pilih bingkai di mana wajah dan tajuk mudah dibaca bersama-sama. Simpan nota tentang baris pencahayaan yang tepat supaya anda boleh menggunakannya semula untuk [siri yang sepadan](/ms/uni1-real-challenger-to-nano-banana-dominance/).

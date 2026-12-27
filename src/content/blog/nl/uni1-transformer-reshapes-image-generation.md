@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Hoe je twee referentiebeelden verschillende rollen geeft in Uni-1"
+description: "Koppel een stoelfoto aan een stofmonster en schrijf instructies die vorm van textuur scheiden. Diagnose veranderingen in silhouet en materiaalschaal."
+tags: ["Referentiebeelden", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Deze herschreven Uni-1-gids legt architectuur, praktische prompting, sterke punten en productiescenario’s uit in een duidelijke SEO-vriendelijke opbouw.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Gebruik een eenvoudige houten stoel als referentie A en een close-up van geweven stof als referentie B. Het doel is om de zitting te bekleeden terwijl de stoel herkenbaar blijft.
 
-Gepubliceerd: 2026-03-24
+[Luma's technische overview](https://lumalabs.ai/uni-1/tech-specs) beschrijft een transformer die beeld- en tekstinformatie samen verwerkt. Maakt voor een praktisch brief het doel van elke input expliciet. Controleer of je gekozen interface meerdere referenties accepteert voordat je begint.
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+## Vertel de editor wat elke referentie stuurt
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> Beeld A stuurt de stoelvorm, camerahoek, poten en houtafwerking. Beeld B levert de weefsel en kleur voor het zitkussen alleen. Laat de rugleuning kaal hout. Plaats ongeveer zes herhalingen van het stofpatroon over de zitting.
 
-## 1. Kernmogelijkheden en technische sterktes van Uni-1
+## Diagnoseer het resultaat
 
-- Uni-1 biedt sterke detailsturing en betrouwbare onderwerpconsistentie bij veeleisende visuals.
-- Transformer-gestuurde semantische modellering verbetert structurele samenhang in complexe composities.
-- Geschikt voor covers, e-commerce hero’s, social assets en tutorialvisuals.
+- **Stof verspreidt zich naar de poten.** Snij B bij tot een vlak monster zonder meubelranden en herhaal de beperking tot alleen de zitting.
+- **De rugleuning verandert van vorm.** Voer A eerst alleen uit met een eenvoudig kussen. Als de vorm al afwijkt, corrigeer de bronkadering voordat je B toevoegt.
+- **Het patroon lijkt enorm.** Gebruik een monster met meerdere herhalingen en vermeld het gewenste aantal over het kussen.
 
-## 2. Promptworkflow en praktische tips
-
-- Gestructureerde prompt: onderwerp + scène + stijl + licht + camera + kwaliteit.
-- Eerst goedkope concepten, vergrendel daarna compositie en palet voor batch-output.
-- Houd stijlzoekwoorden vast en verminder ruisende modifiers.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Businessscenario’s en modelkeuze
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en stabiele randen | Definieer eerst materialen, dan licht en camera |
-| Stijlconsistentie | Hogere consistentie tussen batches | Vergrendel stijlkeywords en pas enkele variabelen aan |
-| Commerciële fit | Sterk voor conversiegerichte visuals | Stel verhouding en compositie per scenario vooraf in |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Conclusie: stabiele Uni-1-resultaten behalen
-
-In praktijktests levert Uni-1 beheersbare, stabiele en schaalbare generatiekwaliteit. Wilt u snel van model wisselen in één workspace en blijven optimaliseren, gebruik dan rechtstreeks LimaxAI.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Sla de volgorde van referenties op bij je brief. Bestanden wisselen zonder hun labels te veranderen maakt de volgende run moeilijk te interpreteren. Voor een eenvoudiger startpunt probeer dan [één referentie en één oppervlaktewijziging](/nl/luma-uni1-paradigm-revolution/).

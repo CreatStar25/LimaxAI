@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: 캐릭터 시리즈에서 일관성 테스트하기"
+description: "세 장면으로 구성된 캐릭터 시트를 만들고, 일러스트 사이에서 포즈·구도·조명이 바뀔 때 어떤 특징이 흔들리는지 추적합니다."
+tags: ["캐릭터 일관성", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
-이 재작성 Uni-1 가이드는 아키텍처, 실전 프롬프팅, 강점, 제작 시나리오를 SEO에 맞는 명확한 구조로 설명합니다.
 
-키워드: Uni-1 모델, Uni-1 튜토리얼.
+한 페이지씩 보면 설득력 있어도, 페이지를 나란히 놓고 보면 서로 다른 세 사람처럼 느껴질 수 있습니다. 시리즈에 사용할 편집 도구를 고르기 전에 연속성 시트를 먼저 만들어 보세요.
 
-게시일: 2026-03-24
+## 세 가지 기준점 정하기
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+초승달 모양의 은색 핀, 왼쪽 엉덩이에 멘 녹색 사슬백, 오른쪽 소매의 흰색 줄기 하나를 가진 오리지널 성인 배달원을 스케치하세요. 좌우는 배달원의 시점에서 판단합니다. 참조 입력을 사용할 수 있다면 모든 실행에 같은 드로잉을 제공하세요.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## 패널당 하나의 조건만 바꾸기
 
-## 1. Uni-1의 핵심 역량과 기술적 강점
+1. **주간 정면.** 기준선을 만듭니다. 핀의 모양과 사슬백이 있는 쪽을 확인하세요.
+2. **주간 3/4 각도.** 배달원을 문 쪽으로 돌립니다. 줄기가 좌우 반전되는지 살펴보세요. 가려진 소매는 관찰 불가로 표시해야 합니다.
+3. **황혼의 같은 각도.** 포즈는 유지하고 따뜻한 가로등 조명을 추가합니다. 가방은 더 어둡게 보일 수 있지만 녹색임은 알아볼 수 있어야 합니다.
 
-- Uni-1은 까다로운 비주얼에서도 디테일 제어와 피사체 일관성이 뛰어납니다.
-- Transformer 기반 의미 모델링이 복잡한 구도에서 구조적 일관성을 높입니다.
-- 커버, 이커머스 히어로, SNS 자산, 튜토리얼 비주얼에 적합합니다.
+읽는 사람이 실제로 보게 될 크기로 패널을 인쇄하거나 화면에 표시하세요. 각 기준점을 존재, 변경, 가림 중 하나로 표시하세요. 두 편집 도구를 비교할 때는 보이는 기준점만 집계하세요. 수정 작업의 참고 자료로 원본 시트를 보관해, 초기의 실수가 캐릭터의 일부로 굳어지는 것을 막으세요.
 
-## 2. 프롬프트 워크플로와 실전 팁
-
-- 구조화 프롬프트: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 시안을 돌린 뒤 구도와 팔레트를 고정해 배치 출력합니다.
-- 스타일 키워드를 고정하고 불필요한 수식어를 줄입니다.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 비즈니스 시나리오와 모델 선택
-
-| 기준 | Uni-1 성능 | 실전 조언 |
-|---|---|---|
-| 디테일 품질 | 질감 계층이 선명하고 가장자리가 안정적 | 먼저 재질을 정한 뒤 조명·카메라 추가 |
-| 스타일 일관성 | 배치 간 일관성이 높음 | 스타일 키워드를 잠그고 소수 변수만 조정 |
-| 상업 적합성 | 전환 중심 비주얼에 강함 | 시나리오별 비율·구도를 미리 설정 |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. 결론: 안정적인 Uni-1 결과를 얻으려면
-
-실전 테스트에서 Uni-1은 제어 가능하고 안정적이며 확장 가능한 생성 품질을 제공합니다. 한 작업 공간에서 빠르게 모델을 바꾸고 지속 최적화하려면 LimaxAI를 바로 사용하세요.
-
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+색상 변화를 분리해 보기 위해 [인물 조명 연습](/ko/uni1-aesthetic-rising-star-prompt-test/)을 활용하세요.

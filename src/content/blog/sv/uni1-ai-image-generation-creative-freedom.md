@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom — praktisk guide till Uni-1-funktioner, promptflöde och produktionsscenarier."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Gör en grov skiss till ett posterlayout med Uni-1"
+description: "Blocka ut en poster innan du väljer dess illustrationstil. Använd tre enkla former för att reservera plats för rubriken och hålla motivet borta från beskärningen."
+tags: ["Affischdesign", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "sv"
+updatedDate: "2026-12-27"
 ---
-Den här artikeln fokuserar på Uni-1-modellen och Uni-1-tutorialarbetsflödet, med modellfunktioner, praktiska prompttekniker och produktionsscenarier i en SEO-vänlig struktur.
 
-Nyckelord: Uni-1-modell, Uni-1-tutorial.
+Rita en rektangel för rubriken, en oval för motivet och en linje för horisonten. En så enkel skiss ger dig ett sätt att bedöma kompositionen innan du lägger tid på ytdetaljer.
 
-Publicerad: 2026-03-24
+## Skapa en layoutreferens
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+För ett vertikalt marknadsföringsposter, skugga den övre kvartsdelen lätt för att markera titelområdet. Placera ovalen i nedre högra hörn och låt horisonten löpa bakom den. Spara en ren kopia utan pilar eller handskrivna anteckningar, eftersom sådana markeringar kan dyka upp i bilden.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Använd skissen enbart för placering. Gör om ovalen till en korg med päron på ett trästånd. Håll den övre kvartsdelen som en lugn, krämvägg. Använd klipp-pappersformer och två bläck färger. Låt all text vara helt borta.
 
-## 1. Kärnfunktioner i Uni-1
+## Åtgärda layouten i rätt ordning
 
-- Stark detaljåtergivning och stabil subjektkonsistens.
-- Stöd för fleromgångsförfining av prompt från utkast till slutbild.
-- Lämplig för e-handelshero, sociala kreativa och tutorialvisuals.
+1. Lägg skissen som lager med minskad opacitet. Om korgen korsar titelområdet, flytta dess övre kant under gränsen innan du ändrar färgerna.
+2. Om horisonten går genom frukten, be om att ståndets kant försvinner bakom korgen.
+3. När layouten fungerar, lägg till rubriken som redigerbar text i ditt designtool. Kontrollera den med det längsta platsnamn du räknar med att skriva ut.
 
-## 2. Praktiska prompttekniker
-
-- Promptformel: motiv + scen + stil + ljus + kamera + kvalitet.
-- Kör först billiga utkast, lås sedan komposition och färgstrategi.
-- Håll stilnyckelord stabila för batchgenerering.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Användningsfall och urvalsråd
-
-| Dimension | Uni-1-prestanda | Praktiskt råd |
-|---|---|---|
-| Detaljkvalitet | Tydlig texturhierarki och rena kanter | Definiera material först, lägg sedan till ljus och kameraspråk |
-| Stilkonsistens | Konsekvent ton över batchar | Lås stiltermer och iterera bara variabla element |
-| Kommersiell passform | Bra för omslag och konverteringsvisuals | Förinställ proportion och komposition per scenario |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Slutsats
-
-I praktiska tester visar Uni-1 stark styrbarhet och stabil kvalitet för kommersiella bilder. Om du vill ha en arbetsyta för snabbt modellbyte och produktion är LimaxAI ett direkt alternativ.
-
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Behåll den godkända skissen för andra beskärningar. En kvadratisk poster behöver sin egen titelblock. Se [hur man testar flera output-format](/sv/new-model-that-can-rival-nanobanana/).

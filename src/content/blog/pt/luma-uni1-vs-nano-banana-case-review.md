@@ -1,50 +1,30 @@
 ---
-title: "Selecao Uni-1 Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Selecao Uni-1 Luma Uni-1 vs Nano Banana: Real Case Review and Results: guia prático sobre recursos do Uni-1, fluxo de prompts e cenários de produção."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana para fotos de produto: um plano de teste lado a lado"
+description: "Compare dois editores de imagem usando uma única foto de garrafa. Verifique fidelidade do rótulo, silhueta e sombras de contato antes de escolher uma imagem para e-commerce."
+tags: ["Fotografia de produto", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "pt"
+updatedDate: "2026-12-27"
 ---
 
-Este guia de Uni-1 modelo e Uni-1 tutorial cobre recursos, tecnicas de prompt e cenarios de uso com foco SEO.
+Uma imagem de produto tem duas funções. Precisa parecer atraente no tamanho de miniatura e mostrar o item correto quando o cliente dá zoom. Use esta folha de teste para comparar o Uni-1 e o Nano Banana na mesma tarefa. Ela não apresenta um vencedor medido.
 
-Palavras-chave: Uni-1 model, Uni-1 tutorial.
+## Prepare a comparação
 
-Publicado em: 2026-03-24
+Fotografe uma garrafa com emenda visível na tampa e um rótulo curto e legível. Use o mesmo arquivo de origem, proporção e prompt nos dois editores. Anote as variantes exatas do modelo, a data e os tamanhos de exportação. Desative o aprimoramento automático de prompt sempre que possível e registre quando não for possível desativá-lo.
 
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+> Coloque esta garrafa sobre calcário claro sob luz suave de janela vinda da esquerda. Mantenha a tampa, o formato da garrafa, o rótulo e todas as letras inalterados. Mostre a base completa e uma sombra curta projetada para a direita.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+## Avalie cada exportação
 
-## 1. Recursos principais do Uni-1
+| Verificação | Condição de aprovação |
+|---|---|
+| Rótulo | Cada caractere e quebra de linha corresponde ao original em tamanho real |
+| Silhueta | A largura da tampa e as curvas do ombro coincidem quando alinhadas sobre a imagem de origem |
+| Assentamento | A sombra encontra a base e se afasta da janela |
+| Miniatura | As bordas da garrafa permanecem nítidas no tamanho usado na loja |
 
-- Boa qualidade de detalhe e consistencia do sujeito.
-- Iteracao eficiente de prompt do rascunho ao resultado final.
-- Adequado para e-commerce, blog e social.
+Rejeite qualquer rótulo incorreto, mesmo que as outras verificações passem. Se nenhum dos editores preservar a tipografia, mantenha o recorte original e use a cena gerada como fundo. Inclua o tempo gasto com recorte e correção de sombras na sua decisão final.
 
-## 2. Tecnicas praticas de prompt
-
-- Formula: sujeito + cena + estilo + luz + camera + qualidade.
-- Teste rapido primeiro e depois fixe composicao e paleta.
-- Mantenha palavras de estilo estaveis em lote.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Cenarios de aplicacao
-
-| Dimensao | Desempenho Uni-1 | Sugestao |
-|---|---|---|
-| Detalhe | Textura limpa e bordas estaveis | Defina material e depois luz/camera |
-| Consistencia | Padrao uniforme em lote | Trave termos de estilo e altere variaveis |
-| Uso comercial | Bom para capa e conversao | Preset de proporcao por cenario |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Conclusao do teste
-
-Nos testes, Uni-1 mostrou controle forte e estabilidade para criacao comercial.
-
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+Para a segunda parte do teste, abra o [guia do Nano Banana 2](/pt/nanobanana2-ecommerce-viral-selling-points/).

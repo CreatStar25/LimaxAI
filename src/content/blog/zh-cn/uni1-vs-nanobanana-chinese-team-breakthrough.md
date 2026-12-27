@@ -1,50 +1,28 @@
 ---
-title: "UNI-1对战nanobanana，华人团队在这个领域赢麻了"
-description: "UNI-1对战nanobanana，华人团队在这个领域赢麻了——围绕 Uni-1 功能、提示词流程与实战场景的完整指南。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 和 Nano Banana 中文招牌测试：逐字检查店名和营业时间"
+description: "用虚构的「春山茶室」招牌测试中文排版。逐一核对笔画、数字、冒号和换行，再决定能否直接使用生成的文字。"
+tags: ["中文校对", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "zh-cn"
+updatedDate: "2026-12-27"
 ---
 
-本文围绕 Uni-1模型 与 Uni-1教程，结合实测案例拆解模型能力、使用技巧、功能特性与适用场景，去除无关营销内容，保留教程结构，便于SEO收录与实操落地。
+再漂亮的店面效果图，也可能藏着缺失的一笔。处理中文排版时，先准备好精确的文本样本，再去比较不同的编辑器。下面是一块虚构的茶叶店招牌，内容正好排成两行。
 
-关键词：Uni-1模型、Uni-1教程。
+> 生成一张正面视角的哑光店面招牌。第一行设为"春山茶室"，第二行设为"营业时间 09:30–18:00"。两行均居中对齐。不要出现其他文字或标识。
 
-发布日期：2026-03-24
+## 以全尺寸校对招牌
 
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+先从四字店名开始。先确认店名正好四个字，再逐字对照原文检查笔画。然后把时间读出来，包括分钟数。一个看起来合理的营业结束时间，未必就是正确的那个。
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+| 检查项 | 需要留意什么 |
+|---|---|
+| 字体 | "营业"二字全程保持简体中文 |
+| 数字 | 前导零和两个冒号都完整保留 |
+| 间距 | 店名与营业时间分处两行 |
+| 透视 | 正面视角下竖笔画保持平行 |
 
-## 一、Uni-1 模型核心功能特性
+在加入透视或反光效果之前，先在两款编辑器中使用同一条提示词。最终导出的成品最好请母语读者复核一遍。如果印刷对字体精度要求很高，可以先让模型生成一块空白招牌，再把校对过的文字放到单独图层上。
 
-- 画面细节表现稳定，主体轮廓和材质层次更清晰。
-- 支持多轮提示词迭代，便于从草图到成片逐步优化。
-- 适合电商主图、博客封面、社媒视觉等高频业务场景。
-
-## 二、实战使用技巧（含提示词结构）
-
-- 提示词结构建议：主体 + 场景 + 风格 + 光线 + 镜头 + 质量参数。
-- 先做低成本小样测试，再锁定构图与色调批量生成。
-- 固定核心风格词，减少无关修饰词，提升稳定性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、适用场景与选型建议
-
-| 维度 | Uni-1表现 | 实操建议 |
-|---|---|---|
-| 画面细节 | 纹理层次清晰，边缘控制稳定 | 先明确材质，再补充光线与镜头语言 |
-| 风格一致性 | 同批次结果风格统一度较高 | 锁定风格词，少量变量迭代 |
-| 商业适配 | 适合封面、落地页与转化素材 | 按场景预设比例和构图模板 |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 四、测评结论与优化建议
-
-综合测试结果，Uni-1在商业视觉生成中表现出较强稳定性与可控性。若你希望在同一平台快速切换模型并持续优化工作流，建议直接在 LimaxAI 实战。
-
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+若想在已有文字的基础上再做一次对比，可以看看[瓶身标签测试](/zh-cn/luma-uni1-vs-nano-banana-case-review/)。

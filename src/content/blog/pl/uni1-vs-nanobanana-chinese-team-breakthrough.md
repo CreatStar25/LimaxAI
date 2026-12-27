@@ -1,49 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — praktyczny przewodnik po funkcjach Uni-1, workflow promptów i scenariuszach produkcyjnych."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: checklista chińskiego letteringu"
+description: "Sprawdź chińskie znaki, interpunkcję i podziały wierszy na makiecie witryny sklepowej dzięki krótkiemu dwujęzycznemu briefowi na tabliczkę i ręcznej korekcie."
+tags: ["Chińskie znaki", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "pl"
+updatedDate: "2026-12-27"
 ---
-Ten artykuł koncentruje się na modelu Uni-1 i przepływie pracy tutorialu Uni-1, obejmując funkcje modelu, praktyczne techniki promptów i scenariusze produkcyjne w strukturze przyjaznej SEO.
 
-Słowa kluczowe: model Uni-1, tutorial Uni-1.
+Atrakcyjna witryna może skryć brakujący element kreślenia. W przypadku chińskiego letteringu przygotuj dokładną próbkę tekstu, zanim porównasz edytory. Oto fikcyjna tabliczka herbaciarni zmieszczająca się na dwa wiersze.
 
-Opublikowano: 2026-03-24
+> Pokaż matowy szyld sklepu na wprost. W pierwszym wierszu umieść „春山茶室”, a w drugim „营业时间 09:30–18:00”. Wyśrodkuj oba wiersze. Nie dodawaj innych napisów ani logo.
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+## Sprawdź tabliczkę w pełnym rozmiarze
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+Zacznij od czteroznakowej nazwy. Policz znaki i porównaj je pojedynczo z dostarczonym ciągiem. Następnie przeczytaj godzinę na głos, razem z minutami. Wiarygodna godzina zamknięcia wciąż może być błędna.
 
-## 1. Kluczowe funkcje Uni-1
+| Szczegół | Na co zwrócić uwagę |
+|---|---|
+| Pismo | 营业 pozostaje w uproszczonym chińskim przez cały tekst |
+| Cyfry | Zerowa wiodąca i oba dwukropki przetrwały |
+| Odstępy | Nazwa i godziny zostają w osobnych wierszach |
+| Perspektywa | Pionowe kreślenia pozostają równoległe w widoku z przodu |
 
-- Silne odwzorowanie detali i stabilna spójność obiektu.
-- Wieloetapowe dopracowywanie promptu od szkicu do obrazu końcowego.
-- Nadaje się do zdjęć hero e-commerce, kreacji social i materiałów tutorialowych.
+Uruchom ten sam brief w obu edytorach, zanim dodasz perspektywę lub odbicia. Niech biegły czytelnik sprawdzi finalny eksport. Jeśli dokładny krój jest ważny w druku, wygeneruj pustą tabliczkę i nałóż poprawiony tekst na oddzielną warstwę.
 
-## 2. Praktyczne techniki promptów
-
-- Wzór: obiekt + scena + styl + oświetlenie + kamera + jakość.
-- Najpierw tańsze szkice, potem blokada kompozycji i strategii koloru.
-- Utrzymuj stabilne słowa kluczowe stylu przy generacji wsadowej.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Zastosowania i wskazówki wyboru
-
-| Kryterium | Wynik Uni-1 | Wskazówka praktyczna |
-|---|---|---|
-| Jakość detali | Czytelna hierarchia faktur i czyste krawędzie | Najpierw określ materiał, potem światło i język kamery |
-| Spójność stylu | Stabilny ton w seriach | Zablokuj terminy stylu i modyfikuj tylko zmienne elementy |
-| Dopasowanie komercyjne | Dobre na okładki i materiały konwersyjne | Ustal proporcje i kompozycję wg scenariusza |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Podsumowanie
-
-W testach praktycznych Uni-1 oferuje silną kontrolowalność i stabilną jakość dla wizualizacji komercyjnych. Jeśli potrzebujesz jednego miejsca pracy do szybkiej zmiany modeli i produkcji, LimaxAI jest bezpośrednią opcją.
-
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+Drugi przykład porównania z istniejącym tekstem znajdziesz w [teście z etykietą butelki](/pl/luma-uni1-vs-nano-banana-case-review/).

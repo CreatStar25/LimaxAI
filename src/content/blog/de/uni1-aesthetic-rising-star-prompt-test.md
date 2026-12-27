@@ -1,50 +1,27 @@
 ---
-title: "Uni-1 Auswahl Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Uni-1 Auswahl Is Uni-1 the New Image King? Prompt Test and Aesthetic Review – Praxisleitfaden zu Uni-1-Funktionen, Prompt-Workflow und Produktionsszenarien."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1-Beleuchtungsprompts: dasselbe Porträt auf drei Arten testen"
+description: "Mit einem festen Porträt-Briefing weiches Tageslicht, hartes Seitenlicht und reflektierte Farbe vergleichen. Erfahren Sie, worauf Sie bei Augen, Schatten und Hauttönen achten sollten."
+tags: ["Porträtlicht", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "de"
+updatedDate: "2026-12-27"
 ---
 
-Dieser Beitrag zu Uni-1 Modell und Uni-1 Tutorial erklaert Funktionen, Prompt-Techniken und Einsatzszenarien in SEO-geeigneter Struktur.
+Die Beleuchtung verändert, wie ein Porträt wirkt, selbst wenn der Gesichtsausdruck gleich bleibt. Um herauszufinden, welche Richtung zu einem Cover passt, halten Sie Bildausschnitt und Motiv konstant und ändern nur eine Beleuchtungsanweisung.
 
-Schlüsselwörter: Uni-1 model, Uni-1 tutorial.
+## Mit einem neutralen Briefing beginnen
 
-Veroffentlicht: 2026-03-24
+> Porträt einer erwachsenen Keramikerin in Kopf-und-Schultern-Aufnahme, graue Schürze, dem Betrachter zugewandt in einer Töpferwerkstatt. Augenhöhe, natürliche Hauttextur, ungestörter Hintergrund. Lass Platz über dem Kopf.
 
-**[👉 Jetzt mit der Erstellung starten](https://www.limaxai.com/)**
+Verwenden Sie durchgehend dieselbe autorisierte Porträtreferenz, wenn Sie dieselbe Person vergleichen müssen. Ohne Referenz können Veränderungen der Gesichtszüge den Vergleich verfälschen.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+## Nur eine einzige Beleuchtungszeile anhängen
 
-## 1. Kernfunktionen von Uni-1
+- **Fensterlicht.** „Großes Fenster nach Norden, Golvorhang, weicher Schatten unter dem Kinn." Achten Sie auf einen allmählichen Verlauf über die Wangen und auf Details in beiden Augen.
+- **Hartes Seitenlicht.** „Tief stehende Sonne von links außerhalb des Bildes, scharfer Schatten an der Wand." Prüfen Sie, ob der Nasenschatten bis zum weiter entfernten Auge reicht und den Gesichtsausdruck verdeckt.
+- **Reflektierte Farbe.** „Neutrales Deckenlicht, schwacher blauer Lichtreflex von einer glasierten Vase unterhalb des Bildausschnitts." Kontrollieren Sie das Weiße der Augen. Ein dominanter Blastich ist ein Grund, den Reflex zu reduzieren.
 
-- Hohe Detailtreue und stabile Subjektkonsistenz.
-- Mehrstufige Prompt-Iteration vom Entwurf bis zum finalen Bild.
-- Geeignet fur E-Commerce, Blog und Social Visuals.
+## Das Cover auswählen
 
-## 2. Praktische Prompt-Techniken
-
-- Formel: Subjekt + Szene + Stil + Licht + Kamera + Qualitat.
-- Zuerst schnelle Entwurfe, dann Komposition/Farbe fixieren.
-- Stil-Keywords fur Batch-Produktion konstant halten.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Einsatzszenarien
-
-| Dimension | Uni-1 Leistung | Empfehlung |
-|---|---|---|
-| Detail | Klare Textur und saubere Kanten | Material zuerst, dann Licht/Kamera |
-| Konsistenz | Stabile Ergebnisse im Batch | Stilterme sperren und Variablen reduzieren |
-| Business-Fit | Gut fur Cover und Conversion | Ratio/Komposition je Szenario vorgeben |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Fazit
-
-In den Tests zeigt Uni-1 starke Steuerbarkeit und stabile Qualitat fur kommerzielle Visuals.
-
-**[👉 Jetzt mit der Erstellung starten](https://www.limaxai.com/)**
+Platzieren Sie die drei Zuschnitte in ihrer endgültigen Größe und legen Sie dieselbe Schlagzeile darüber. Wählen Sie den Ausschnitt, in dem Gesicht und Titel gut zusammen lesbar sind. Notieren Sie die genaue Beleuchtungszeile, damit Sie sie für [eine aufeinander abgestimmte Serie](/de/uni1-real-challenger-to-nano-banana-dominance/) wiederverwenden können.

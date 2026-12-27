@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — hướng dẫn thực hành về tính năng Uni-1, quy trình prompt và kịch bản sản xuất."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Luma Uni-1 là gì? Bản tóm tắt ngắn gọn đầu tiên cho một chỉnh sửa ảnh"
+description: "Tìm hiểu cách tách ảnh nguồn, thay đổi bạn muốn và các chi tiết phải giữ nguyên qua một lần chỉnh sửa Uni-1 bằng bản tóm tắt chụp ảnh sản phẩm có thể tái sử dụng."
+tags: ["Chỉnh sửa ảnh", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "vi"
+updatedDate: "2026-12-27"
 ---
-Bài viết tập trung vào mô hình Uni-1 và quy trình hướng dẫn Uni-1, bao gồm tính năng mô hình, kỹ thuật prompt thực tế và kịch bản sản xuất theo cấu trúc thân thiện SEO.
 
-Từ khóa: mô hình Uni-1, hướng dẫn Uni-1.
+Hãy tưởng tượng một khách hàng thích bức ảnh sản phẩm nhưng muốn thay mặt bàn bếp bằng bàn quán cà phê. Phần khó là giữ nguyên sản phẩm gốc. Một chiếc cốc được chiếu sáng đẹp mắt nhưng tay cốc khác đi là một chỉnh sửa thất bại.
 
-Đăng: 2026-03-24
+[Luma mô tả Uni-1](https://lumalabs.ai/uni-1) là một mô hình đa phương thức có thể diễn giải thông tin hình ảnh và tạo ra hình ảnh. Một cách dễ dàng để khám phá sự kết hợp đó là cung cấp cho nó một ảnh tham chiếu và một thay đổi mà bạn có thể kiểm chứng.
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+## Viết bản tóm tắt theo ba phần
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Sử dụng một bức ảnh mà bạn có quyền chỉnh sửa. Chọn một chiếc cốc có chi tiết bất đối xứng, chẳng hạn như một vết sứt nhỏ gần miệng cốc. Một dấu vết đặc trưng giúp phát hiện các thay đổi dễ hơn.
 
-## 1. Tính năng cốt lõi của Uni-1
+> Nguồn: chiếc cốc trong ảnh của tôi. Giữ nguyên vết sứt ở miệng cốc, tay cốc bên phải, góc máy ảnh và khung cắt gốc. Thay mặt bàn bằng gỗ óc chó sẫm màu. Khớp vùng bóng dưới đáy cốc với mặt bàn mới.
 
-- Dựng chi tiết mạnh và nhất quán chủ thể ổn định.
-- Hỗ trợ tinh chỉnh prompt nhiều vòng từ bản nháp đến ảnh cuối.
-- Phù hợp ảnh hero thương mại điện tử, sáng tạo mạng xã hội và hình minh họa hướng dẫn.
+Câu đầu tiên xác định chủ thể. Câu thứ hai nêu các ràng buộc. Hai câu cuối mô tả những gì được phép thay đổi. Bỏ qua các chỉ dẫn chiếu sáng phức tạp cho đến khi việc thay mặt bàn hoạt động ổn.
 
-## 2. Kỹ thuật prompt thực tế
+## Kiểm tra trước khi thêm yêu cầu khác
 
-- Công thức: chủ thể + cảnh + phong cách + ánh sáng + máy ảnh + chất lượng.
-- Chạy bản nháp chi phí thấp trước, sau đó khóa bố cục và chiến lược màu.
-- Giữ ổn định từ khóa phong cách khi tạo hàng loạt.
+So sánh hình dáng tổng thể, miệng cốc và vùng bóng tiếp xúc ở cùng mức thu phóng. Nếu chiếc cốc bị thay đổi, hãy thử lại từ ảnh gốc với chỉ dẫn chặt chẽ hơn. Nếu chiếc cốc đúng nhưng có vẻ như đang lơ lửng, hãy tập trung yêu cầu tiếp theo vào vùng tiếp xúc và bóng đổ. Lưu cả ảnh gốc và bản chỉnh sửa đã được chấp nhận.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Tình huống sử dụng và gợi ý lựa chọn
-
-| Tiêu chí | Hiệu năng Uni-1 | Gợi ý thực tế |
-|---|---|---|
-| Chất lượng chi tiết | Phân cấp chất liệu rõ và viền sạch | Xác định vật liệu trước, sau đó thêm ánh sáng và ngôn ngữ máy ảnh |
-| Nhất quán phong cách | Tông ổn định giữa các lô | Khóa thuật ngữ phong cách và chỉ thay đổi phần biến thiên |
-| Phù hợp thương mại | Tốt cho ảnh bìa và chuyển đổi | Đặt trước tỷ lệ và bố cục theo kịch bản |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Kết luận
-
-Trong thử nghiệm thực tế, Uni-1 cho khả năng kiểm soát tốt và chất lượng ổn định cho hình ảnh thương mại. Nếu bạn cần một không gian làm việc để chuyển mô hình nhanh và sản xuất, LimaxAI là lựa chọn trực tiếp.
-
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Nếu có nhiều hơn một ảnh tham chiếu, hãy dùng [hướng dẫn riêng cho từng ảnh](/vi/uni1-transformer-reshapes-image-generation/).

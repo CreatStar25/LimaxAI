@@ -1,50 +1,28 @@
 ---
-title: "Uni-1 분석 UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "Uni-1 분석 UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: 중국어 레터링 체크리스트"
+description: "짧은 이중 언어 사인 브리프와 수동 교정으로 매장 목업의 중국어 글자, 문장부호, 줄바꿈을 확인합니다."
+tags: ["중국어 교정", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
 
-이 글은 Uni-1 모델과 Uni-1 튜토리얼을 중심으로 기능, 프롬프트 기법, 실사용 시나리오를 SEO 구조로 정리합니다.
+매장 외관이 아무리 매력적어도 한 획이 빠질 수 있습니다. 중국어 레터링은 편집기를 비교하기 전에 정확한 텍스트 샘플을 준비하는 것이 먼저입니다. 아래는 두 줄로 배치되는 가상 찻집 사인입니다.
 
-키워드: Uni-1 model, Uni-1 tutorial.
+> 정면에서 본 무광 매장 사인을 만들어 주세요. 첫 줄은 "春山茶室", 두 번째 줄은 "营业时间 09:30–18:00"으로 설정하세요. 두 줄 모두 가운데 정렬하세요. 다른 텍스트나 로고는 넣지 마세요.
 
-게시일: 2026-03-24
+## 사인을 원본 크기로 교정하기
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+네 글자인 상호부터 시작하세요. 글자 수를 세고, 제공한 문자열과 한 글자씩 비교합니다. 그다음 시간을 분 단위까지 소리 내어 읽어 보세요. 그럴듯한 마감 시간도 실제와 다를 수 있습니다.
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+| 세부 항목 | 확인할 것 |
+|---|---|
+| 서체 | 营业이 처음부터 끝까지 간체 중국어로 유지되는지 |
+| 숫자 | 앞자리 0과 콜론 두 개가 모두 살아있는지 |
+| 줄 간격 | 상호와 영업 시간이 각각 다른 줄에 있는지 |
+| 원근 | 정면 뷰에서 세로 획이 평행하게 유지되는지 |
 
-## 1. Uni-1 핵심 기능
+원근이나 반사를 추가하기 전에 동일한 브리프를 두 편집기에서 모두 실행하세요. 최종 내보내기 결과물은 중국어를 유창하게 읽을 수 있는 사람에게 검토를 요청하세요. 인쇄물에서 글자 정확성이 중요하다면, 사인을 빈 상태로 생성한 뒤 교정된 텍스트를 별도 레이어에 배치하세요.
 
-- 세부 묘사가 안정적이고 피사체 일관성이 높습니다.
-- 초안부터 최종 결과까지 반복 최적화가 쉽습니다.
-- 이커머스, 블로그, 소셜 콘텐츠에 적합합니다.
-
-## 2. 실전 프롬프트 기법
-
-- 구조: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 테스트 후 구도와 색을 고정하세요.
-- 배치 생성 시 스타일 키워드를 고정하세요.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 활용 시나리오
-
-| 항목 | Uni-1 성능 | 권장사항 |
-|---|---|---|
-| 디테일 | 텍스처와 경계가 선명함 | 재질 지정 후 조명/카메라 추가 |
-| 일관성 | 배치 결과의 톤이 안정적 | 스타일 키워드 고정, 변수 최소화 |
-| 상업 적합 | 커버/전환형 이미지에 강함 | 시나리오별 비율/구도 프리셋 |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. 테스트 결론
-
-테스트 결과 Uni-1은 상업 이미지 제작에서 높은 안정성과 제어력을 보였습니다.
-
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+기존 텍스트와의 두 번째 비교는 [병 라벨 테스트](/ko/luma-uni1-vs-nano-banana-case-review/)를 시도해 보세요.

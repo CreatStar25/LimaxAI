@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: uji konsistensi merentas siri watak"
+description: "Bina helaian watak tiga adegan dan kesan fitur mana yang berubah apabila pose, bingkai dan pencahayaan berubah merentas ilustrasi."
+tags: ["Konsistensi watak", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Panduan Uni-1 yang ditulis semula ini menerangkan seni bina, prompting praktikal, kekuatan, dan senario pengeluaran dalam format jelas mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+sesebuah watak boleh kelihatan meyakinkan pada setiap halaman tetapi tetap terasa seperti tiga orang yang berbeza apabila halaman-halaman itu dilihat bersama. Bina helaian kesinambungan sebelum memilih editor untuk sesuatu siri.
 
-Diterbitkan: 2026-03-24
+## Tentukan tiga penanda
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Lakar seorang kurier dewasa rekaan sendiri dengan pin berbentuk bulan sabit berwarna perak, beg sandang hijau di pinggul kiri dan satu jalur putih pada lengan kanan. Tandai kiri dan kanan dari perspektif kurier itu. Serahkan lukisan yang sama kepada setiap percubaan apabila input rujukan tersedia.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## Tukar satu keadaan setiap panel
 
-## 1. Keupayaan teras dan kekuatan teknikal Uni-1
+1. **Paparan hadapan pada waktu siang.** Tetapkan garis asas. Periksa bentuk pin dan sisi beg sandang.
+2. **Paparan tiga perempat pada waktu siang.** Pusingkan kurier ke arah sebuah pintu. Perhatikan sama ada jalur itu menjadi pantulan cermin. Lengan yang tersembunyi harus ditanda tidak dapat dilihat.
+3. **Paparan sama pada waktu senja.** Kekalkan pose dan perkenalkan pencahayaan jalan yang hangat. Beg itu boleh kelihatan lebih gelap tetapi masih dapat dikenali sebagai hijau.
 
-- Uni-1 memberi kawalan perincian kukuh dan konsistensi subjek yang boleh dipercayai untuk visual menuntut.
-- Pemodelan semantik berasaskan Transformer meningkatkan koherensi struktur dalam komposisi kompleks.
-- Sesuai untuk kulit buku, hero e-dagang, aset sosial, dan visual tutorial.
+Cetak atau paparkan panel pada saiz yang akan dilihat oleh pembaca. Tanda setiap penanda sebagai ada, berubah atau tersembunyi. Kira hanya penanda yang kelihatan apabila membandingkan kedua-dua editor. Simpan helaian asal sebagai rujukan untuk pembetulan supaya kesilapan awal tidak menjadi sebahagian daripada watak itu.
 
-## 2. Alur kerja prompt dan petua praktikal
-
-- Prompt berstruktur: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Mulakan dengan draf kos rendah, kemudian kunci komposisi dan palet untuk output kelompok.
-- Kekalkan kata kunci gaya dan kurangkan pengubah yang mengganggu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario perniagaan dan pemilihan model
-
-| Dimensi | Prestasi Uni-1 | Cadangan praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi stabil | Tentukan bahan dahulu, kemudian cahaya dan kamera |
-| Konsistensi gaya | Konsistensi lebih tinggi merentas kelompok | Kunci kata gaya dan laraskan sedikit pembolehubah |
-| Kesesuaian komersial | Kuat untuk visual penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Rumusan: cara mendapat keputusan Uni-1 yang stabil
-
-Dalam ujian praktikal, Uni-1 menghasilkan kualiti penjanaan yang terkawal, stabil, dan skala besar. Untuk menukar model dengan pantas dalam satu ruang kerja dan mengoptimumkan berterusan, gunakan LimaxAI secara langsung.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Gunakan [latihan pencahayaan potret](/ms/uni1-aesthetic-rising-star-prompt-test/) untuk mengasingkan anjakan warna.

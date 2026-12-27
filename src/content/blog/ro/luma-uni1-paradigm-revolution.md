@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Ce este Luma Uni-1? Un prim brief pentru editarea unei imagini"
+description: "Află cum să separi o imagine-sursă, modificarea dorită și detaliile care trebuie să reziste unei editări Uni-1 printr-un brief reutilizabil de fotografie de produs."
+tags: ["Editare foto", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest articol se concentrează pe modelul Uni-1 și fluxul tutorialului Uni-1, acoperind caracteristicile modelului, tehnici practice de prompt și scenarii de producție într-o structură prietenoasă SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+Imaginează-ți un client care îi place o fotografie de produs, dar vrea să înlocuiască blatul de bucătărie cu o masă de cafenea. Partea grea e să păstrezi produsul original intact. O cană iluminată frumos, dar cu un mâner diferit, este o editare eșuată.
 
-Publicat: 2026-03-24
+[Luma descrie Uni-1](https://lumalabs.ai/uni-1) ca pe un model multimodal care poate interpreta informații vizuale și poate genera imagini. O modalitate simplă de a explora acea combinație este să îi oferi o singură referință și o singură modificare pe care o poți verifica.
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+## Scrie brieful în trei părți
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Folosește o fotografie pe care ai permisiunea să o editezi. Alege o cană cu un detaliu asimetric, cum ar fi o ciobitură mică lângă margine. O urmă distinctă face modificările mai ușor de depistat.
 
-## 1. Caracteristici principale Uni-1
+> Sursă: cana din fotografia mea. Păstrează marginea ciobită, mânerul în dreapta, unghiul camerei și decupajul original. Înlocuște blatul de bucătărie cu nuc închis la culoare. Potrivește umbra de sub bază cu noul suprafață.
 
-- Randare puternică a detaliilor și consistență stabilă a subiectului.
-- Suportă rafinarea promptului în mai multe runde, de la schiță la imaginea finală.
-- Potrivit pentru imagini hero e-commerce, creativuri sociale și vizuale tutorial.
+Prima propoziție identifică subiectul. A doua enumeră constrângerile. Ultimele două descriu ce se poate schimba. Sare peste instrucțiunile elaborate de iluminat până când înlocuirea suprafeței funcționează.
 
-## 2. Tehnici practice de prompt
+## Inspectează înainte de a adăuga o altă solicitare
 
-- Formulă prompt: subiect + scenă + stil + lumină + cameră + calitate.
-- Rulează mai întâi schițe cu cost redus, apoi fixează compoziția și strategia de culoare.
-- Păstrează cuvintele cheie de stil stabile pentru generare în lot.
+Compară silueta, marginea și umbra de contact la același nivel de zoom. Dacă cana se schimbă, reia de la originalul cu o instrucțiune mai strictă. Dacă cana e corectă, dar pare că plutește, concentrează următoarea solicitare pe contact și umbră. Salvează atât originalul, cât și editarea acceptată.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de utilizare și recomandări
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
-|---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini curate | Definește mai întâi materialul, apoi adaugă lumina și limbajul camerei |
-| Consistență stil | Ton consistent între loturi | Blochează termenii de stil și iterează doar elementele variabile |
-| Potrivire comercială | Potrivit pentru copertă și vizuale de conversie | Preset raport și compoziție pe scenariu |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Verdict final
-
-În teste practice, Uni-1 arată o controlabilitate puternică și o calitate stabilă pentru vizuale comerciale. Dacă vrei un singur spațiu de lucru pentru comutarea rapidă a modelelor și producție, LimaxAI este o opțiune directă.
-
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Pentru mai mult de o referință, folosește [instrucțiuni separate pentru fiecare imagine](/ro/uni1-transformer-reshapes-image-generation/).

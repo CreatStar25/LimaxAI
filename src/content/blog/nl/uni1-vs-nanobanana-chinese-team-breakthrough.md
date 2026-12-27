@@ -1,49 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: een controlelijst voor Chinese lettering"
+description: "Controleer Chinese tekens, leestekens en regelinden in een voorbeeld van een winkelpand met een korte tweetalige opschriftbrief en een handmatige correctieronde."
+tags: ["Chinese karakters", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Dit artikel richt zich op het Uni-1-model en de Uni-1-tutorialworkflow, met modelmogelijkheden, praktische prompttechnieken en productiescenario’s in een SEO-vriendelijke structuur.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Een fraai winkelpand kan een ontbrekende penseelstreep verbergen. Bereid bij Chinese lettering een exacte voorbeeldtekst voor voordat je editors vergelijkt. Hieronder staat een verzonnen opschrift voor een theewinkel dat op twee regels past.
 
-Gepubliceerd: 2026-03-24
+> Toon een mat winkelbord recht van voren. Zet “春山茶室” op de eerste regel en “营业时间 09:30–18:00” op de tweede. Centreer beide regels en voeg geen andere tekst of logo’s toe.
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+## Controleer het opschrift op volledige grootte
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+Begin met de naam van vier tekens. Tel het aantal tekens en vergelijk ze los met de aangeleverde tekenreeks. Lees daarna de tijd hardop voor, inclusief de minuten. Een plausibele sluitingstijd kan nog steeds de verkeerde zijn.
 
-## 1. Kernfuncties van Uni-1
+| Detail | Waar je op let |
+|---|---|
+| Schrift | 营业 blijft overal in vereenvoudigd Chinees |
+| Cijfers | De voorloopnul en beide dubbele puntjes blijven staan |
+| Opmaak | De naam en de openingstijden blijven op aparte regels staan |
+| Perspectief | Verticale streven blijven parallel in de voorste aanzicht |
 
-- Sterke detailweergave en stabiele onderwerpconsistentie.
-- Ondersteunt meertrondse promptverfijning van schets tot eindbeeld.
-- Geschikt voor e-commerce hero-beelden, social creatives en tutorialvisuals.
+Voer dezelfde brief in beide editors uit voordat je perspectief of weerkaatsingen toevoegt. Laat een vloeiende lezer de finale export nakijken. Als de exacte lettertypes voor drukwerk tellen, genereer dan een leeg opschrift en plaats de nagekeken tekst op een aparte laag.
 
-## 2. Praktische prompttechnieken
-
-- Promptformule: onderwerp + scène + stijl + belichting + camera + kwaliteit.
-- Eerst goedkope concepten, daarna compositie en kleurstrategie vastzetten.
-- Houd stijlzoekwoorden stabiel voor batchgeneratie.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use cases en keuzeadvies
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en schone randen | Definieer eerst materiaal, voeg daarna licht en camerataal toe |
-| Stijlconsistentie | Consistente toon over batches | Vergrendel stijltermen en varieer alleen elementen |
-| Commerciële fit | Sterk voor covers en conversievisuals | Preset verhouding en compositie per scenario |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Eindoordeel
-
-In praktijktests toont Uni-1 sterke bestuurbaarheid en stabiele kwaliteit voor commerciële visuals. Als je één workspace wilt voor snel modelwisselen en productie, is LimaxAI een directe optie.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Voor een tweede vergelijking met bestaande tekst kun je de [fleslabeltest](/nl/luma-uni1-vs-nano-banana-case-review/) proberen.

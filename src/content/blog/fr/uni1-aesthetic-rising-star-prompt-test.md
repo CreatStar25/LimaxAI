@@ -1,50 +1,27 @@
 ---
-title: "Selection Uni-1 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Selection Uni-1 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review : guide pratique des fonctionnalités Uni-1, du workflow de prompts et des scénarios de production."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Prompts d'éclairage Uni-1 : tester le même portrait de trois façons"
+description: "Utilisez un brief portrait fixe pour comparer lumière du jour douce, lumière rasante dure et couleur renvoyée. Apprenez quoi inspecter dans les yeux, les ombres et les tons de peau."
+tags: ["Éclairage de portrait", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "fr"
+updatedDate: "2026-12-27"
 ---
 
-Ce guide Uni-1 modele et Uni-1 tutoriel couvre fonctions, techniques de prompt et cas d’usage dans une structure SEO claire.
+L'éclairage change la lecture d'un portrait même lorsque l'expression reste identique. Pour déterminer quelle direction convient à une couverture, maintenez le cadrage et le sujet constants et ne modifiez qu'une seule instruction d'éclairage.
 
-Mots-clés: Uni-1 model, Uni-1 tutorial.
+## Commencez par un brief neutre
 
-Publie le : 2026-03-24
+> Portrait en buste d'un céramiste adulte portant un tablier gris, face à la caméra dans un atelier de poterie. Vue à hauteur des yeux, texture de peau naturelle, arrière-plan dégagé. Laissez de l'espace au-dessus de la tête.
 
-**[👉 Commencez a creer maintenant](https://www.limaxai.com/)**
+Utilisez la même référence de portrait autorisée du début à la fin si vous devez comparer la même personne. Sans référence, les variations des traits du visage peuvent fausser la comparaison.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+## N'ajoutez qu'une seule ligne d'éclairage
 
-## 1. Fonctions principales de Uni-1
+- **Lumière de fenêtre.** « Grande fenêtre orientée au nord, rideau de gaze, ombre douce sous le menton. » Recherchez une transition progressive sur les joues et du détail dans les deux yeux.
+- **Lumière rasante dure.** « Soleil bas venant de la gauche de la caméra, ombre nette sur le mur. » Vérifiez si l'ombre du nez atteint l'œil éloigné et masque l'expression.
+- **Couleur renvoyée.** « Éclairage neutre venant du plafond, léger rebond bleu d'un vase émaillé hors champ en bas. » Inspectez le blanc des yeux. Une teinte bleue dominante justifie de réduire le rebond.
 
-- Bon niveau de detail et sujet stable.
-- Iteration efficace du prompt du brouillon au rendu final.
-- Adapté au e-commerce, blog et social media.
+## Choisissez la couverture
 
-## 2. Techniques de prompt
-
-- Structure: sujet + scene + style + lumiere + camera + qualite.
-- Faire un brouillon rapide puis verrouiller composition et couleur.
-- Conserver les mots de style en production batch.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarios d’utilisation
-
-| Dimension | Performance Uni-1 | Conseil |
-|---|---|---|
-| Detail | Texture nette et contours propres | Definir matiere puis lumiere/camera |
-| Cohérence | Sorties stables en lot | Verrouiller le style et varier peu |
-| Commerce | Efficace pour couverture et conversion | Predefinir ratio et composition |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Conclusion
-
-Uni-1 montre une bonne controle et stabilite pour les visuels commerciaux.
-
-**[👉 Commencez a creer maintenant](https://www.limaxai.com/)**
+Placez les trois recadrages à leur taille finale et superposez le même titre. Choisissez le cadre où le visage et le titre se lisent facilement ensemble. Notez la ligne d'éclairage exacte afin de pouvoir la réutiliser pour [une série coordonnée](/fr/uni1-real-challenger-to-nano-banana-dominance/).

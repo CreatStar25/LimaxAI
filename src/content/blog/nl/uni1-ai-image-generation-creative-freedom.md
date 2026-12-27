@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Zet een ruwe schets om in een posterlay-out met Uni-1"
+description: "Bouw een poster op in blokken voordat je de illustratiestijl kiest. Gebruik drie eenvoudige vormen om ruimte voor de kop vrij te houden en het onderwerp uit de snijrand te houden."
+tags: ["Posterontwerp", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Dit artikel richt zich op het Uni-1-model en de Uni-1-tutorialworkflow, met modelmogelijkheden, praktische prompttechnieken en productiescenario’s in een SEO-vriendelijke structuur.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Teken een rechthoek voor de kop, een ovaal voor het onderwerp en een lijn voor de horizon. Een schets als deze geeft je de mogelijkheid om de compositie te beoordelen voordat je tijd besteedt aan oppervlakkige details.
 
-Gepubliceerd: 2026-03-24
+## Maak een lay-outreferentie
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Voor een verticale marktposter schraap je het bovenste kwart licht in om het titelgebied aan te duiden. Plaats de ovaal rechtsonder en laat de horizon erachter doorlopen. Bewaar een schone kopie zonder pijlen of handschriften, omdat die merken in de afbeelding kunnen verschijnen.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Gebruik de schets alleen voor de plaatsing. Maak van de ovaal een mand met peren op een houten kraam. Laat het bovenste kwart een rustige crèmekleurige muur. Gebruik knipvormen en twee inktkleuren. Laat alle tekst weg.
 
-## 1. Kernfuncties van Uni-1
+## Herstel de lay-out in de juiste volgorde
 
-- Sterke detailweergave en stabiele onderwerpconsistentie.
-- Ondersteunt meertrondse promptverfijning van schets tot eindbeeld.
-- Geschikt voor e-commerce hero-beelden, social creatives en tutorialvisuals.
+1. Leg de schets met verminderde dekking overheen. Als de mand het titelgebied raakt, schuif je de bovenrand naar beneden tot onder de grens voordat je de kleuren verandert.
+2. Als de horizon door het fruit loopt, vraag dan om de rand van de kraam achter de mand te verdwijnen.
+3. Als de lay-out werkt, voeg je de kop toe als bewerkbare tekst in je ontwerptool. Controleer dit met de langste locatienaam die je verwacht te drukken.
 
-## 2. Praktische prompttechnieken
-
-- Promptformule: onderwerp + scène + stijl + belichting + camera + kwaliteit.
-- Eerst goedkope concepten, daarna compositie en kleurstrategie vastzetten.
-- Houd stijlzoekwoorden stabiel voor batchgeneratie.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use cases en keuzeadvies
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en schone randen | Definieer eerst materiaal, voeg daarna licht en camerataal toe |
-| Stijlconsistentie | Consistente toon over batches | Vergrendel stijltermen en varieer alleen elementen |
-| Commerciële fit | Sterk voor covers en conversievisuals | Preset verhouding en compositie per scenario |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Eindoordeel
-
-In praktijktests toont Uni-1 sterke bestuurbaarheid en stabiele kwaliteit voor commerciële visuals. Als je één workspace wilt voor snel modelwisselen en productie, is LimaxAI een directe optie.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Bewaar de goedgekeurde schets voor andere croppers. Een vierkante poster heeft zijn eigen titelblok nodig. Zie [hoe je verschillende uitvoeringsformaten test](/nl/new-model-that-can-rival-nanobanana/).

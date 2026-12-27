@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana voor productfoto's: een vergelijkend testplan"
+description: "Vergelijk twee beeldbewerkingsprogramma's met één flesfoto. Controleer labeltrouw, silhouet en contactschaduwen voordat je een ecommerce-afbeelding kiest."
+tags: ["Productfotografie", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Dit artikel richt zich op het Uni-1-model en de Uni-1-tutorialworkflow, met modelmogelijkheden, praktische prompttechnieken en productiescenario’s in een SEO-vriendelijke structuur.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Een productfoto heeft twee taken. Hij moet er aantrekkelijk uitzien op thumbnailformaat en het juiste product tonen wanneer een klant inzoomt. Gebruik deze testsheet om Uni-1 en Nano Banana te vergelijken op dezelfde opdracht. Hij bevat geen gemeten winnaar.
 
-Gepubliceerd: 2026-03-24
+## Zet de vergelijking op
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Fotografeer een fles met een zichtbare deugdlijn op de dop en een kort, leesbaar label. Gebruik hetzelfde bronbestand, beeldverhouding en prompt in beide editors. Noteer de exacte modelvarianten, de datum en de exportformaten. Zet automatische promptverbetering uit voor zover mogelijk, en leg vast waar dat niet lukt.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Plaats deze fles op licht kalksteen onder zacht raamlicht van links. Houd de dop, de flesvorm, het label en alle tekst ongewijzigd. Toon de volledige onderkant en een korte schaduw naar rechts.
 
-## 1. Kernfuncties van Uni-1
+## Beoordeel elke export
 
-- Sterke detailweergave en stabiele onderwerpconsistentie.
-- Ondersteunt meertrondse promptverfijning van schets tot eindbeeld.
-- Geschikt voor e-commerce hero-beelden, social creatives en tutorialvisuals.
+| Controle | Slagingsvoorwaarde |
+|---|---|
+| Label | Elk teken en elke regeleinde komt op volledige grootte overeen met het origineel |
+| Silhouet | De dopbreedte en de schouderronden komen overeen wanneer je ze over de bron legt |
+| Verankering | De schaduw raakt de onderkant en valt weg van het raam |
+| Thumbnail | De randen van de fles blijven distinguisheerbaar op de formaat die in de winkel wordt gebruikt |
 
-## 2. Praktische prompttechnieken
+Keur elk onjuist label af, ook als de andere controles slagen. Als geen van beide editors de tekst types goed houdt, gebruik dan de oorspronkelijke cutout en pas het gegenereerde tafereel als achtergrond toe. Neem in je eindbeslissing ook de tijd meewerk die je besteedt aan maskeren en het corrigeren van schaduwen.
 
-- Promptformule: onderwerp + scène + stijl + belichting + camera + kwaliteit.
-- Eerst goedkope concepten, daarna compositie en kleurstrategie vastzetten.
-- Houd stijlzoekwoorden stabiel voor batchgeneratie.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use cases en keuzeadvies
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en schone randen | Definieer eerst materiaal, voeg daarna licht en camerataal toe |
-| Stijlconsistentie | Consistente toon over batches | Vergrendel stijltermen en varieer alleen elementen |
-| Commerciële fit | Sterk voor covers en conversievisuals | Preset verhouding en compositie per scenario |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Eindoordeel
-
-In praktijktests toont Uni-1 sterke bestuurbaarheid en stabiele kwaliteit voor commerciële visuals. Als je één workspace wilt voor snel modelwisselen en productie, is LimaxAI een directe optie.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Voor het tweede deel van de test opent de [Nano Banana 2-gids](/nl/nanobanana2-ecommerce-viral-selling-points/).

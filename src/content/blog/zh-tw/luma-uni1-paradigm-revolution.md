@@ -1,50 +1,27 @@
 ---
-title: "Luma AI发布Uni-1：图像生成领域的范式革命，打破谷歌OpenAI双雄垄断"
-description: "解析 Luma AI Uni-1 的模型能力、圖像生成方法與產業定位，了解它如何挑戰 Google 與 OpenAI 的主流模型。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Luma Uni-1 修圖入門：換掉桌面，保留杯子的細節"
+description: "想把廚房檯面換成咖啡館的木桌，卻連杯把也變了？把原圖、要保留的特徵和修改需求分開寫，再檢查杯底的陰影。"
+tags: ["圖片編輯", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "zh-tw"
+updatedDate: "2026-12-27"
 ---
 
-本文圍繞 Uni-1模型 與 Uni-1教程，結合實測案例拆解模型能力、使用技巧、功能特性與適用場景，去除無關行銷內容，保留教學結構，便於SEO收錄與實作落地。
+想像一位客戶喜歡某張產品照片，但想把廚房流理台換成咖啡廳桌面。最困難的部分在於保持原始產品完好無損。一個打光精美但把手不同的杯子，就是一場失敗的編輯。
 
-关键词：Uni-1模型、Uni-1教程。
+[Luma 將 Uni-1 描述](https://lumalabs.ai/uni-1)為一個能解讀視覺資訊並生成圖像的多模態模型。探索這種組合的簡單方式，是提供一個參考圖像以及一個可驗證的變更。
 
-發佈日期：2026-03-24
+## 把修圖需求分成三段
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+使用你有權限編輯的相片。選一個帶有非對稱細節的馬克杯，例如靠近杯緣的小缺口。獨特的標記能讓變更更容易被偵測。
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> 來源：我相片中的馬克杯。保留有缺口的杯緣、右側的把手、相機角度和原始裁切。將流理檯面換成深色胡桃木。讓底部的陰影配合新的表面。
 
-## 一、Uni-1 模型核心功能特性
+第一句話點明主體。第二句列出限制條件。最後兩句描述哪些部分可以改變。在表面置換成功之前，先跳過複雜的燈光指示。
 
-- 畫面細節表現穩定，主體輪廓與材質層次更清晰。
-- 支援多輪提示詞迭代，便於從草圖到成片逐步優化。
-- 適合電商主圖、部落格封面、社媒視覺等高頻場景。
+## 在提出另一個請求之前先檢查
 
-## 二、實戰使用技巧（含提示詞結構）
+在同一縮放層級下比較輪廓、杯緣和接觸陰影。如果馬克杯變了，就從原始圖片重新嘗試，並使用更緊密的指令。如果馬克杯正確但看起來像浮起來，就讓下一個請求聚焦在接觸面和陰影。同時儲存原始圖片和已接受的編輯結果。
 
-- 提示詞建議結構：主體 + 場景 + 風格 + 光線 + 鏡頭 + 品質參數。
-- 先做低成本小樣，再鎖定構圖與色調批量生成。
-- 固定核心風格詞，減少無關修飾，提升穩定性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、適用場景與選型建議
-
-| 維度 | Uni-1表現 | 實作建議 |
-|---|---|---|
-| 畫面細節 | 紋理清晰，邊緣控制穩定 | 先明確材質，再補充光線與鏡頭 |
-| 風格一致性 | 同批次輸出一致度高 | 鎖定風格詞，少量變量迭代 |
-| 商業適配 | 適合封面與轉化素材 | 按場景預設比例與構圖 |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 四、測評結論與優化建議
-
-綜合測試顯示，Uni-1在商業視覺生成上具備良好穩定性與可控性。若你希望在同一平台快速切換模型並持續優化流程，建議直接在 LimaxAI 實戰。
-
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+如果需要超過一個參考圖像，請使用[每張圖片的獨立指令](/zh-tw/uni1-transformer-reshapes-image-generation/)。

@@ -1,50 +1,25 @@
 ---
-title: "Luma AI 的 Uni-1 如何用Transformer 重塑圖像生成？"
-description: "拆解 Luma AI Uni-1 如何運用 Transformer 重塑圖像生成，說明模型架構、提示詞理解與視覺品質上的改進。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 雙參考圖教學：保留木椅外型，只換椅墊布料"
+description: "一張木椅照搭配一張布料特寫，分別指定外型與材質。從花紋重複次數檢查比例，並修正椅背也被套上布紋的問題。"
+tags: ["參考圖", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "zh-tw"
+updatedDate: "2026-12-27"
 ---
 
-本文圍繞 Uni-1模型 與 Uni-1教程，從模型架構、功能特性、實戰技巧與業務場景四個維度進行改寫解讀，去除無關引流資訊，保留教學型結構，便於SEO收錄。
+以一把素木椅作為參考圖 A，以編織布料的特寫作為參考圖 B。目標是在保留椅子可辨識度的前提下，重新包覆椅墊。
 
-关键词：Uni-1模型、Uni-1教程。
+[Luma 的技術總覽](https://lumalabs.ai/uni-1/tech-specs)描述了一種能同時處理影像與文字資訊的 Transformer 架構。若要撰寫實務需求說明，請明確標示每張輸入圖的用途。開始之前，先確認你所使用的介面支援多張參考圖。
 
-發佈日期：2026-03-24
+## 告知編輯器每張參考圖各自控制什麼
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+> 影像 A 控制椅子的造型、相機角度、椅腳與木質塗裝。影像 B 僅提供椅墊所需的編織紋理與色彩。椅背維持裸木。讓花紋沿著椅墊寬度重複約六次。
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+## 診斷結果
 
-## 一、Uni-1 的核心能力與技術特性
+- **布料蔓延到椅腳。** 將 B 裁切成不含家具邊緣的純布料樣片，並再次強調僅套用於椅墊的限制。
+- **椅背造型跑掉。** 先只跑 A，並加上素面椅墊。若造型已經偏移，請先修正來源圖的構圖，再加入 B。
+- **圖樣看起來過大。** 使用呈現多次重複的樣片，並註明椅墊上期望的重複次數。
 
-- Uni-1 在細節解析與主體穩定性表現突出，適合高要求視覺任務。
-- Transformer 語義建模讓畫面結構更完整，複雜構圖更易控制。
-- 對封面、電商主圖、社媒視覺與教程配圖都有較強適配性。
-
-## 二、上手方法與提示詞技巧
-
-- 提示詞建議使用「主體 + 場景 + 風格 + 光線 + 鏡頭 + 品質參數」結構。
-- 先做低成本草圖測試，再鎖定構圖與色調批量生成。
-- 固定核心風格詞，減少無關修飾，提升一致性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、業務場景與模型選型
-
-| 維度 | Uni-1表現 | 實作建議 |
-|---|---|---|
-| 細節品質 | 紋理清晰，邊緣控制穩定 | 先寫材質，再補光線與鏡頭 |
-| 風格一致性 | 同批次輸出一致度較高 | 鎖定風格詞，少量變量調整 |
-| 商業適配 | 適合轉化導向視覺素材 | 按場景預設比例與構圖 |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 四、結論：如何把 Uni-1 用出穩定結果
-
-綜合測試顯示，Uni-1 具備可控、穩定、可量產能力。若你希望在同一平台快速切換模型並持續優化工作流，可直接在 LimaxAI 實戰。
-
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+請將參考圖的順序與需求說明一併保存。若只交換檔案卻未更動其標籤，下一次執行結果就很難判讀。若想從更簡單的方式入門，請試試[用一張參考圖替換桌面](/zh-tw/luma-uni1-paradigm-revolution/)。

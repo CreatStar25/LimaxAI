@@ -1,50 +1,28 @@
 ---
-title: "UNI-1对战nanobanana，华人团队在这个领域赢麻了"
-description: "從模型能力與實際生成結果分析 UNI-1 對戰 Nano Banana 的表現，聚焦華人團隊在圖像生成領域的技術突破。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 與 Nano Banana 中文招牌測試：店名和營業時間怎麼校對？"
+description: "以「春山茶室」的兩行簡體字招牌為例，逐字比對筆畫、數字、標點和換行，判斷送印前是否需要另外排字。"
+tags: ["中文校對", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "zh-tw"
+updatedDate: "2026-12-27"
 ---
 
-本文圍繞 Uni-1模型 與 Uni-1教程，結合實測案例拆解模型能力、使用技巧、功能特性與適用場景，去除無關行銷內容，保留教學結構，便於SEO收錄與實作落地。
+再好看的店面模擬圖，也可能藏著一個缺筆的字。處理中文字體時，先準備好精確的文字範例，再比較不同的編輯器。以下是一個虛構的茶行招牌，內容正好排成兩行。
 
-关键词：Uni-1模型、Uni-1教程。
+> 建立一個正面視角的霧面店面招牌。第一行設為「春山茶室」，第二行設為「营业时间 09:30–18:00」。兩行都置中。畫面中不要出現其他文字或標誌。
 
-發佈日期：2026-03-24
+## 以全尺寸校對招牌內容
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+先從四個字的名稱開始。先確認店名正好四個字，再對照原稿逐字檢查筆畫。接著把時間念出來，包含分鐘。看起來合理的營業時間，也可能其實是錯的。
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+| 檢查項目 | 要注意的地方 |
+|---|---|
+| 字形 | 「营业」全過程都維持簡體中文 |
+| 數字 | 前面的零與兩個冒號都要保留 |
+| 間距 | 名稱與營業時間要分成兩行 |
+| 透視 | 正面視圖中，豎筆要保持平行 |
 
-## 一、Uni-1 模型核心功能特性
+在加上透視或反光效果之前，先在兩款編輯器中使用相同的提示詞。最後匯出的檔案，請找一位中文流利的人複核。如果印刷需要完全精準的字型，可以先產生空白招牌，再把校對過的文字放到獨立圖層上。
 
-- 畫面細節表現穩定，主體輪廓與材質層次更清晰。
-- 支援多輪提示詞迭代，便於從草圖到成片逐步優化。
-- 適合電商主圖、部落格封面、社媒視覺等高頻場景。
-
-## 二、實戰使用技巧（含提示詞結構）
-
-- 提示詞建議結構：主體 + 場景 + 風格 + 光線 + 鏡頭 + 品質參數。
-- 先做低成本小樣，再鎖定構圖與色調批量生成。
-- 固定核心風格詞，減少無關修飾，提升穩定性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、適用場景與選型建議
-
-| 維度 | Uni-1表現 | 實作建議 |
-|---|---|---|
-| 畫面細節 | 紋理清晰，邊緣控制穩定 | 先明確材質，再補充光線與鏡頭 |
-| 風格一致性 | 同批次輸出一致度高 | 鎖定風格詞，少量變量迭代 |
-| 商業適配 | 適合封面與轉化素材 | 按場景預設比例與構圖 |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 四、測評結論與優化建議
-
-綜合測試顯示，Uni-1在商業視覺生成上具備良好穩定性與可控性。若你希望在同一平台快速切換模型並持續優化流程，建議直接在 LimaxAI 實戰。
-
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+若要用既有文字做第二輪比較，可以試試 [瓶身標籤測試](/zh-tw/luma-uni1-vs-nano-banana-case-review/)。

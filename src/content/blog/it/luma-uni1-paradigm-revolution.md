@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — guida pratica a funzionalità Uni-1, workflow dei prompt e scenari di produzione."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Cos'è Luma Uni-1? Un primo brief per un ritocco immagine"
+description: "Impara a separare immagine sorgente, modifica desiderata e dettagli che devono sopravvivere a un ritocco con Uni-1 grazie a un brief riutilizzabile per la fotografia di prodotto."
+tags: ["Modifica delle immagini", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "it"
+updatedDate: "2026-12-27"
 ---
-Questo articolo si concentra sul modello Uni-1 e sul flusso del tutorial Uni-1, con funzionalità del modello, tecniche pratiche di prompt e scenari di produzione in una struttura SEO-friendly.
 
-Parole chiave: modello Uni-1, tutorial Uni-1.
+Immagina un cliente a cui piace una foto di prodotto ma che vuole sostituire il piano della cucina con un tavolino da caffè. La parte difficile è mantenere intatto il prodotto originale. Una tazza magnificamente illuminata ma con un manico diverso è un ritocco fallito.
 
-Pubblicato: 2026-03-24
+[Luma descrive Uni-1](https://lumalabs.ai/uni-1) come un modello multimodale in grado di interpretare informazioni visive e generare immagini. Un modo semplice per esplorare questa combinazione è dargli un riferimento e una modifica che si può verificare.
 
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+## Scrivi il brief in tre parti
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Usa una foto che hai il permesso di modificare. Scegli una tazza con un dettaglio asimmetrico, come una piccola scheggiatura vicino al bordo. Un segno distintivo rende più facile individuare i cambiamenti.
 
-## 1. Caratteristiche principali di Uni-1
+> Sorgente: la tazza nella mia foto. Mantieni il bordo scheggiato, il manico a destra, l'angolo della fotocamera e il ritaglio originale. Sostituisci il piano di lavoro con noce scuro. Adatta l'ombra sotto la base alla nuova superficie.
 
-- Ottimo dettaglio e coerenza stabile del soggetto.
-- Supporta affinamento multi-round del prompt dalla bozza all’immagine finale.
-- Adatto a hero e-commerce, creatività social e visual tutorial.
+La prima frase identifica il soggetto. La seconda enuncia i vincoli. Le ultime due descrivono ciò che può cambiare. Salta le elaborate indicazioni sull'illuminazione finché il cambio di superficie non funziona.
 
-## 2. Tecniche pratiche di prompt
+## Ispeziona prima di aggiungere un'altra richiesta
 
-- Formula: soggetto + scena + stile + illuminazione + camera + qualità.
-- Prima bozze a basso costo, poi blocca composizione e strategia colore.
-- Mantieni stabili le parole chiave di stile per la generazione in batch.
+Confronta la sagoma, il bordo e l'ombra di contatto allo stesso livello di zoom. Se la tazza cambia, riprova dall'originale con un'istruzione più vincolante. Se la tazza è corretta ma sembra fluttuare, concentra la prossima richiesta sul contatto e l'ombra. Salva sia l'originale sia il ritocco accettato.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Casi d’uso e consigli di scelta
-
-| Dimensione | Prestazioni Uni-1 | Consiglio pratico |
-|---|---|---|
-| Qualità del dettaglio | Gerarchia delle texture chiara e bordi puliti | Definisci prima i materiali, poi aggiungi luce e linguaggio di ripresa |
-| Coerenza di stile | Tono uniforme tra i batch | Blocca i termini di stile e itera solo gli elementi variabili |
-| Idoneità commerciale | Ottima per copertine e visual di conversione | Imposta in anticipo proporzioni e composizione per scenario |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Verdetto finale
-
-Nei test pratici, Uni-1 offre forte controllabilità e qualità stabile per visual commerciali. Se vuoi un unico workspace per cambiare modello rapidamente e produrre, LimaxAI è un’opzione diretta.
-
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Per più di un riferimento, usa [istruzioni separate per ciascuna immagine](/it/uni1-transformer-reshapes-image-generation/).

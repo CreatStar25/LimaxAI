@@ -1,50 +1,25 @@
 ---
-title: "Selecao Uni-1 Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Selecao Uni-1 Uni-1 Is Here: AI Image Generation for Creative Freedom: guia prático sobre recursos do Uni-1, fluxo de prompts e cenários de produção."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Transforme um rascunho em um layout de pôster com Uni-1"
+description: "Monte a estrutura de um pôster antes de escolher seu estilo de ilustração. Use três formas simples para reservar o espaço do título e manter o assunto longe do corte."
+tags: ["Design de cartazes", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "pt"
+updatedDate: "2026-12-27"
 ---
 
-Este guia de Uni-1 modelo e Uni-1 tutorial cobre recursos, tecnicas de prompt e cenarios de uso com foco SEO.
+Desenhe um retângulo para o título, um oval para o assunto e uma linha para o horizonte. Um rascunho tão simples dá a você uma maneira de avaliar a composição antes de gastar tempo com detalhes de superfície.
 
-Palavras-chave: Uni-1 model, Uni-1 tutorial.
+## Crie uma referência de layout
 
-Publicado em: 2026-03-24
+Para um pôster vertical de mercado, sombre levemente o quarto superior para marcar a área do título. Coloque o oval na parte inferior direita e trace o horizonte atrás dele. Salve uma cópia limpa sem setas ou anotações escritas, já que essas marcas podem aparecer na imagem.
 
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+> Use o rascunho apenas para o posicionamento. Transforme o oval em uma cesta de peras sobre uma banca de madeira. Mantenha o quarto superior como uma parede creme discreta. Use formas de papel recortado e duas cores de tinta. Deixe todo o texto de fora.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+## Corrija o layout em ordem
 
-## 1. Recursos principais do Uni-1
+1. Sobreponha o rascunho com opacidade reduzida. Se a cesta cruzar a área do título, traga sua borda superior para baixo do limite antes de alterar as cores.
+2. Se o horizonte passar pelas frutas, peça que a borda da banca desapareça atrás da cesta.
+3. Quando o layout funcionar, adicione o título como texto editável na sua ferramenta de design. Verifique-o com o nome de local mais longo que você pretende imprimir.
 
-- Boa qualidade de detalhe e consistencia do sujeito.
-- Iteracao eficiente de prompt do rascunho ao resultado final.
-- Adequado para e-commerce, blog e social.
-
-## 2. Tecnicas praticas de prompt
-
-- Formula: sujeito + cena + estilo + luz + camera + qualidade.
-- Teste rapido primeiro e depois fixe composicao e paleta.
-- Mantenha palavras de estilo estaveis em lote.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Cenarios de aplicacao
-
-| Dimensao | Desempenho Uni-1 | Sugestao |
-|---|---|---|
-| Detalhe | Textura limpa e bordas estaveis | Defina material e depois luz/camera |
-| Consistencia | Padrao uniforme em lote | Trave termos de estilo e altere variaveis |
-| Uso comercial | Bom para capa e conversao | Preset de proporcao por cenario |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Conclusao do teste
-
-Nos testes, Uni-1 mostrou controle forte e estabilidade para criacao comercial.
-
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+Guarde o rascunho aprovado para outros recortes. Um pôster quadrado precisa do seu próprio bloco de título. Veja [como testar vários tamanhos de saída](/pt/new-model-that-can-rival-nanobanana/).

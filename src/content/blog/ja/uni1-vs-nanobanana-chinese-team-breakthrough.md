@@ -1,50 +1,28 @@
 ---
-title: "Uni-1検証 UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "Uni-1検証 UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — Uni-1 の機能、プロンプト手順、実運用シナリオを解説する実践ガイド。"
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 と Nano Banana：中国語レタリングのチェックリスト"
+description: "短い中国語の看板用プロンプトと手動の校正で、店舗モックアップの漢字・句読点・改行を確認する。"
+tags: ["中国語の文字校正", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "ja"
+updatedDate: "2026-12-27"
 ---
 
-本記事はUni-1モデルとUni-1チュートリアルを軸に、機能特性・プロンプト運用・実務シーンをSEO構成で解説します。
+魅力的な店舗外観でも、1本画（ひょう）が抜けていることはあります。中国語のレタリングでは、エディターを比較する前に正確なテキストサンプルを用意しましょう。以下は2行に収まる架空の茶店の看板です。
 
-キーワード: Uni-1 model, Uni-1 tutorial.
+> マット仕上げの店舗看板を正面から写す。1行目を「春山茶室」、2行目を「营业时间 09:30–18:00」とする。両行を中央揃えにする。その他の文字やロゴは含めない。
 
-公開日：2026-03-24
+## 看板をフルサイズで校正する
 
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+まず4文字の店名から始めます。文字数を数え、提供された文字列と一文字ずつ突き合わせます。次に、分まで含めて営業時間を声に出して読み上げます。それらしい閉店時間でも、実際には違うことがあるからです。
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+| 項目 | 確認する点 |
+|---|---|
+| 書体 | 营业 が全編で簡体字のまま保たれているか |
+| 数字 | 先頭のゼロと2つのコロンが残っているか |
+| 空白 | 店名と営業時間が別々の行に分かれているか |
+| 遠近法 | 正面図で縦画が平行のまま保たれているか |
 
-## 1. Uni-1の主要機能
+遠近法や反射を足す前に、同じブリーフを両方のエディターで実行します。最終的な書き出しは、中国語が堪能な読者に確認してもらいましょう。印刷で正確なタイポグラフィが重要な場合は、空白の看板を生成し、校正済みテキストを別レイヤーに配置します。
 
-- 高いディテール再現と被写体の安定性。
-- 下書きから完成まで段階的にプロンプト改善が可能。
-- EC、ブログ、SNS用ビジュアルに適合。
-
-## 2. 実践プロンプト運用
-
-- 構成：被写体 + シーン + スタイル + 光 + カメラ + 品質。
-- 先に低コスト試作し、構図と色を固定。
-- 量産時はスタイル語を固定して一貫性を確保。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 活用シーンと選定
-
-| 評価軸 | Uni-1の傾向 | 実務アドバイス |
-|---|---|---|
-| ディテール | 質感が明確で輪郭が安定 | 素材指定の後に光とレンズを追加 |
-| 一貫性 | 同条件で結果が揃いやすい | スタイル語を固定し変数を絞る |
-| 商用適合 | カバー/販促画像に向く | 用途ごとに比率と構図を事前設定 |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. 検証まとめ
-
-実測ではUni-1は商用ビジュアルで安定した品質と操作性を示しました。
-
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+既存テキストでの2回目の比較には、[ボトルラベルのテスト](/ja/luma-uni1-vs-nano-banana-case-review/)もお試しください。

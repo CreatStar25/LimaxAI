@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom — praktyczny przewodnik po funkcjach Uni-1, workflow promptów i scenariuszach produkcyjnych."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Zamień szkic w układ plakatu za pomocą Uni-1"
+description: "Zaplanuj układ plakatu, zanim wybierzesz styl ilustracji. Trzy proste kształty pozwolą zarezerwować miejsce na nagłówek i utrzymać motyw z dala od kadru."
+tags: ["Projektowanie plakatów", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "pl"
+updatedDate: "2026-12-27"
 ---
-Ten artykuł koncentruje się na modelu Uni-1 i przepływie pracy tutorialu Uni-1, obejmując funkcje modelu, praktyczne techniki promptów i scenariusze produkcyjne w strukturze przyjaznej SEO.
 
-Słowa kluczowe: model Uni-1, tutorial Uni-1.
+Narysuj prostokąt na nagłówek, elipsę na motyw oraz linię horyzontu. Tak prosty szkic daje sposób na ocenę kompozycji, zanim poświęcisz czas na detale wykończeniowe.
 
-Opublikowano: 2026-03-24
+## Przygotuj referencję układu
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+W pionowym plakcie targowym lekko zacieniuj górną czwartą część, oznaczając strefę tytułu. Umieść elipsę w prawym dolnym rogu i poprowadź linię horyzontu za nią. Zapisz czystą kopię bez strzałek ani notatek, ponieważ takie oznaczenia mogą pojawić się na obrazie.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Użyj szkicu wyłącznie do rozmieszczenia elementów. Zamień elipsę na kosz gruszek na drewnianej straganowej ladzie. Górną czwartą część zostaw jako spokojną, kremową ścianę. Zastosuj kształty wycięte z papieru i dwa kolory tuszu. Nie dodawaj żadnego tekstu.
 
-## 1. Kluczowe funkcje Uni-1
+## Poprawiaj układ krok po kroku
 
-- Silne odwzorowanie detali i stabilna spójność obiektu.
-- Wieloetapowe dopracowywanie promptu od szkicu do obrazu końcowego.
-- Nadaje się do zdjęć hero e-commerce, kreacji social i materiałów tutorialowych.
+1. Nałóż szkic z redukcją krycia. Jeśli kosz przecina strefę tytułu, przenieś jego górną krawędź poniżej granicy, zanim zmienisz kolory.
+2. Jeśli linia horyzontu przebiega przez owoce, poproś, aby krawędź lady zniknęła za koszem.
+3. Gdy układ już działa, dodaj nagłówek jako edytowalny tekst w swoim narzędziu graficznym. Sprawdź go za pomocą najdłuższej nazwy miejsca, jaką zamierzasz wydrukować.
 
-## 2. Praktyczne techniki promptów
-
-- Wzór: obiekt + scena + styl + oświetlenie + kamera + jakość.
-- Najpierw tańsze szkice, potem blokada kompozycji i strategii koloru.
-- Utrzymuj stabilne słowa kluczowe stylu przy generacji wsadowej.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Zastosowania i wskazówki wyboru
-
-| Kryterium | Wynik Uni-1 | Wskazówka praktyczna |
-|---|---|---|
-| Jakość detali | Czytelna hierarchia faktur i czyste krawędzie | Najpierw określ materiał, potem światło i język kamery |
-| Spójność stylu | Stabilny ton w seriach | Zablokuj terminy stylu i modyfikuj tylko zmienne elementy |
-| Dopasowanie komercyjne | Dobre na okładki i materiały konwersyjne | Ustal proporcje i kompozycję wg scenariusza |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Podsumowanie
-
-W testach praktycznych Uni-1 oferuje silną kontrolowalność i stabilną jakość dla wizualizacji komercyjnych. Jeśli potrzebujesz jednego miejsca pracy do szybkiej zmiany modeli i produkcji, LimaxAI jest bezpośrednią opcją.
-
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+Zachowaj zatwierdzony szkic do innych kadrowań. Plakat kwadratowy wymaga własnego bloku tytułowego. Zobacz [jak testować kilka formatów eksportu](/pl/new-model-that-can-rival-nanobanana/).

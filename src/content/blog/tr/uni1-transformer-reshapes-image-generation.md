@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1'de iki referans görselini farklı rollerle nasıl kullanırsınız"
+description: "Bir sandalye fotoğrafını bir kumaş örneğiyle eşleştirin ve biçimi dokudan ayıran talimatlar yazın. Silüet ve malzeme ölçeğindeki değişimleri teşhis edin."
+tags: ["Referans görseller", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu yeniden yazılmış Uni-1 rehberi mimari, pratik istem, güçlü yönler ve üretim senaryolarını net ve SEO odaklı bir yapıda açıklar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Sade bir ahşap sandalyeyi referans A, dokunmuş bir kumaşın yakın çekimini ise referans B olarak kullanın. Amaç, sandalyeyi tanınabilir tutarak oturma yüzeyini yeniden döşemektir.
 
-Yayın tarihi: 2026-03-24
+[Luma'nın teknik genel bakışı](https://lumalabs.ai/uni-1/tech-specs), görüntü ve metin bilgisini birlikte işleyen bir transformer modelini tanımlıyor. Pratik bir brifing için her girdinin amacını açıkça belirtin. Başlamadan önce seçtiğiniz arayüzün birden fazla referansı kabul ettiğini kontrol edin.
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+## Düzenleyiciye her referansın neyi kontrol ettiğini anlatın
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> A görüntüsü sandalyenin biçimini, kamera açısını, ayakları ve ahşap yüzeyini kontrol eder. B görüntüsü yalnızca oturma yastığı için dokuma deseni ve renk sağlar. Sırtlığı çıplak ahşap bırakın. Kumaş deseninden oturma yüzeyine yaklaşık altı tekrar sığacak şekilde yerleştirin.
 
-## 1. Uni-1’in temel yetenekleri ve teknik güçlü yönleri
+## Sonucu teşhis edin
 
-- Uni-1 zorlu görsellerde güçlü detay kontrolü ve güvenilir özne tutarlılığı sunar.
-- Transformer tabanlı anlamsal modelleme karmaşık kompozisyonlarda yapısal bütünlüğü artırır.
-- Kapak tasarımı, e-ticaret kahraman görselleri, sosyal varlıklar ve eğitim görselleri için uygundur.
+- **Kumaş ayaklara yayılıyor.** B'yi mobilya kenarları olmayan düz bir numuneye kırpın ve yalnızca oturma yüzeyi kısıtlamasını tekrarlayın.
+- **Sırtlığın biçimi değişiyor.** Önce yalnızca A'yı düz bir yastıkla çalıştırın. Biçim zaten kayıyorsa, B'yi eklemeden önce kaynak karelemeyi düzeltin.
+- **Desen devasa görünüyor.** Birden fazla tekrar gösteren bir numune kullanın ve yastık üzerindeki istenen tekrar sayısını belirtin.
 
-## 2. İstem akışı ve pratik ipuçları
-
-- Yapılandırılmış istem: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, ardından toplu çıktı için kompozisyon ve paleti kilitleyin.
-- Stil anahtar kelimelerini sabit tutun ve gürültülü niteleyicileri azaltın.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. İş senaryoları ve model seçimi
-
-| Boyut | Uni-1 performansı | Pratik öneri |
-|---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve stabil kenarlar | Önce malzemeleri tanımlayın, sonra ışık ve kamera |
-| Stil tutarlılığı | Toplu çıktılar arasında daha yüksek tutarlılık | Stil terimlerini kilitleyin ve az sayıda değişkeni ayarlayın |
-| Ticari uygunluk | Dönüşüm odaklı görseller için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Sonuç: Kararlı Uni-1 sonuçları nasıl alınır
-
-Pratik testlerde Uni-1 kontrol edilebilir, kararlı ve ölçeklenebilir üretim kalitesi sunar. Tek çalışma alanında hızlı model değişimi ve sürekli optimizasyon için doğrudan LimaxAI kullanın.
-
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Referans sırasını brifinginizle birlikte kaydedin. Dosyaları etiketlerini değiştirmeden değiştirmek, sonraki çalıştırmayı yorumlamayı zorlaştırır. Daha basit bir başlangıç noktası için [tek referans ve tek yüzey değişikliği](/tr/luma-uni1-paradigm-revolution/) deneyin.

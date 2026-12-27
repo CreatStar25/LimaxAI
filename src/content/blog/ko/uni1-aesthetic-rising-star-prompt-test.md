@@ -1,50 +1,27 @@
 ---
-title: "Uni-1 분석 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Uni-1 분석 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 조명 프롬프트: 같은 인물을 세 가지 방식으로 테스트하기"
+description: "고정된 인물 브리프로 부드러운 자연광, 강한 측면광, 반사색을 비교하고 눈·그림자·피부 톤에서 무엇을 봐야 하는지 알아보세요."
+tags: ["인물 조명", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
 
-이 글은 Uni-1 모델과 Uni-1 튜토리얼을 중심으로 기능, 프롬프트 기법, 실사용 시나리오를 SEO 구조로 정리합니다.
+표정이 그대로라도 조명이 바뀌면 인물 사진의 인상이 달라집니다. 표지에 어떤 방향이 어울리는지 알아보려면 프레이밍과 피사체는 그대로 두고 조명 지시문 하나만 바꿔 보세요.
 
-키워드: Uni-1 model, Uni-1 tutorial.
+## 중립적인 브리프로 시작하기
 
-게시일: 2026-03-24
+> 회색 앞치마를 착용한 성인 도예가를 헤드앤숄더로 촬영, 도예 작업실에서 카메라를 정면으로 바라본다. 눈높이 뷰, 자연스러운 피부 질감, 군더더기 없는 배경. 머리 위 여백을 남길 것.
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+같은 인물을 비교해야 한다면 매번 같은 승인된 인물 레퍼런스를 사용하세요. 레퍼런스 없이 진행하면 얼굴 특징이 변해 비교가 왜곡될 수 있습니다.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+## 조명 문장 한 줄만 덧붙이기
 
-## 1. Uni-1 핵심 기능
+- **창문광.** "북향의 큰 창문, 거즈 커튼, 턱 아래 부드러운 그림자." 볼을 따라 이어지는 완만한 명암 전환과 양쪽 눈의 디테일을 확인하세요.
+- **강한 측면광.** "카메라 왼쪽에서 들어오는 낮은 태양광, 벽에 선명한 그림자." 코 그림자가 반대편 눈까지 닿아 표정을 가리는지 확인하세요.
+- **반사색.** "중성의 천장광, 프레임 아래 유약이 발린 화병에서 반사되는 옅은 파스란 톤." 눈의 흰자위를 살펴보세요. 파란 기울기가 지배적이라면 반사광을 줄여야 한다는 신호입니다.
 
-- 세부 묘사가 안정적이고 피사체 일관성이 높습니다.
-- 초안부터 최종 결과까지 반복 최적화가 쉽습니다.
-- 이커머스, 블로그, 소셜 콘텐츠에 적합합니다.
+## 표지 고르기
 
-## 2. 실전 프롬프트 기법
-
-- 구조: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 테스트 후 구도와 색을 고정하세요.
-- 배치 생성 시 스타일 키워드를 고정하세요.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 활용 시나리오
-
-| 항목 | Uni-1 성능 | 권장사항 |
-|---|---|---|
-| 디테일 | 텍스처와 경계가 선명함 | 재질 지정 후 조명/카메라 추가 |
-| 일관성 | 배치 결과의 톤이 안정적 | 스타일 키워드 고정, 변수 최소화 |
-| 상업 적합 | 커버/전환형 이미지에 강함 | 시나리오별 비율/구도 프리셋 |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. 테스트 결론
-
-테스트 결과 Uni-1은 상업 이미지 제작에서 높은 안정성과 제어력을 보였습니다.
-
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+세 개의 크롭을 최종 크기로 놓고 같은 헤드라인을 겹쳐 보세요. 얼굴과 제목이 함께 읽기 쉬운 프레임을 고르세요. 정확한 조명 문장에 메모를 남겨 두면 [일관된 인물 시리즈](/ko/uni1-real-challenger-to-nano-banana-dominance/)에도 그대로 재사용할 수 있습니다.

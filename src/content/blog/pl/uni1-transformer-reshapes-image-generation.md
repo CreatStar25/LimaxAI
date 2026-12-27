@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — praktyczny przewodnik po funkcjach Uni-1, workflow promptów i scenariuszach produkcyjnych."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Jak nadać dwóm obrazom referencyjnym różne role w Uni-1"
+description: "Połącz zdjęcie krzesła z próbką tkaniny i napisz instrukcje, które rozdzielą kształt od tekstury. Zdiagnozuj zmiany w sylwetce i skali materiału."
+tags: ["Obrazy referencyjne", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "pl"
+updatedDate: "2026-12-27"
 ---
-Ten przewodnik Uni-1 w nowej wersji wyjaśnia architekturę, praktyczne prompty, mocne strony i scenariusze produkcyjne w przejrzystej strukturze pod SEO.
 
-Słowa kluczowe: model Uni-1, tutorial Uni-1.
+Użyj prostego drewnianego krzesła jako referencji A oraz zbliżenia plecionej tkaniny jako referencji B. Celem jest tapicerowanie siedziska przy zachowaniu rozpoznawalności krzesła.
 
-Opublikowano: 2026-03-24
+[Techniczny przegląd Uni-1](https://lumalabs.ai/uni-1/tech-specs) opisuje transformer, który przetwarza informacje obrazowe i tekstowe jednocześnie. Aby przygotować praktyczny brief, jasno określ cel każdego z wejść. Sprawdź, czy wybrany interfejs obsługuje wiele referencji, zanim zaczniesz.
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+## Określ, za co odpowiada każda referencja
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> Obraz A kontroluje kształt krzesła, kąt kamery, nogi i wykończenie drewna. Obraz B dostarcza splot i kolor wyłącznie do poduszki siedziska. Oparcie pozostaje z gołego drewna. Dopasuj około sześciu powtórzeń wzoru tkaniny na siedzisku.
 
-## 1. Kluczowe możliwości i mocne strony techniczne Uni-1
+## Zdiagnozuj wynik
 
-- Uni-1 zapewnia silną kontrolę detali i niezawodną spójność obiektu przy wymagających wizualizacjach.
-- Semantyczne modelowanie z użyciem Transformer poprawia spójność strukturalną w złożonych kompozycjach.
-- Nadaje się do okładek, zdjęć hero e-commerce, treści social i materiałów tutorialowych.
+- **Tkanina rozprzestrzenia się na nogi.** Przytnij B do płaskiej próbki bez krawędzi mebli i powtórz ograniczenie dotyczące wyłącznie siedziska.
+- **Oparcie zmienia kształt.** Najpierw uruchom samo A z zwykłą poduszką. Jeśli kształt już się zmienia, napraw kadrowanie źródła, zanim dodasz B.
+- **Wzór wygląda na ogromny.** Użyj próbki pokazującej wiele powtórzeń i podaj oczekiwaną liczbę powtórzeń na poduszce.
 
-## 2. Przepływ promptów i praktyczne wskazówki
-
-- Ustrukturyzowany prompt: obiekt + scena + styl + światło + kamera + jakość.
-- Najpierw tańsze szkice, potem zablokuj kompozycję i paletę dla wyjścia wsadowego.
-- Utrzymuj słowa kluczowe stylu i ograniczaj szumne modyfikatory.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenariusze biznesowe i wybór modelu
-
-| Kryterium | Wynik Uni-1 | Wskazówka |
-|---|---|---|
-| Jakość detali | Czytelna hierarchia faktur i stabilne krawędzie | Najpierw materiały, potem światło i kamera |
-| Spójność stylu | Wyższa spójność między seriami | Zablokuj słowa stylu i zmieniaj niewiele zmiennych |
-| Dopasowanie komercyjne | Mocne w wizualizacjach konwersyjnych | Ustal proporcje i kompozycję wg scenariusza |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Podsumowanie: jak uzyskać stabilne wyniki Uni-1
-
-W testach Uni-1 daje kontrolowalną, stabilną i skalowalną jakość generacji. Jeśli chcesz szybko przełączać modele w jednym miejscu pracy i stale optymalizować, użyj bezpośrednio LimaxAI.
-
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+Zapisz kolejność referencji razem z briefem. Zamiana plików bez zmiany ich etykiet utrudnia interpretację kolejnego uruchomienia. Dla prostszego punktu wyjścia wypróbuj [jedną referencję i jedną zmianę powierzchni](/pl/luma-uni1-paradigm-revolution/).

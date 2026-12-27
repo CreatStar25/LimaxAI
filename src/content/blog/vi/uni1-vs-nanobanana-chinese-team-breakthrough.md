@@ -1,49 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — hướng dẫn thực hành về tính năng Uni-1, quy trình prompt và kịch bản sản xuất."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 so với Nano Banana: bảng kiểm tra chữ Hán"
+description: "Kiểm tra ký tự tiếng Trung, dấu câu và ngắt dòng trong một mẫu mô phỏng mặt tiền cửa hàng với bản mô tả ngắn về biển báo song ngữ và một lượt hiệu đính thủ công."
+tags: ["Chữ Hán", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "vi"
+updatedDate: "2026-12-27"
 ---
-Bài viết tập trung vào mô hình Uni-1 và quy trình hướng dẫn Uni-1, bao gồm tính năng mô hình, kỹ thuật prompt thực tế và kịch bản sản xuất theo cấu trúc thân thiện SEO.
 
-Từ khóa: mô hình Uni-1, hướng dẫn Uni-1.
+Một mặt tiền cửa hàng bắt mắt vẫn có thể che đi một nét chữ thiếu. Với chữ Hán, hãy chuẩn bị sẵn một mẫu chữ chính xác trước khi so sánh các trình chỉnh sửa. Dưới đây là biển báo của một tiệm trà hư cấu, vừa trên hai dòng.
 
-Đăng: 2026-03-24
+> Tạo góc nhìn trực diện của một tấm biển cửa hàng mờ. Đặt dòng thứ nhất là “春山茶室” và dòng thứ hai là “营业时间 09:30–18:00”. Căn giữa cả hai dòng. Không thêm chữ hay logo nào khác.
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+## Hiệu đính biển báo ở kích thước thật
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+Bắt đầu với tên bốn chữ. Đếm số ký tự và so sánh từng ký tự với chuỗi đã cho. Sau đó đọc to phần giờ, kể cả phút. Một giờ đóng cửa nghe hợp lý vẫn có thể là sai.
 
-## 1. Tính năng cốt lõi của Uni-1
+| Chi tiết | Cần kiểm tra gì |
+|---|---|
+| Chữ viết | 营业 giữ nguyên dạng chữ Trung Quốc giản thể xuyên suốt |
+| Số | Số 0 đứng đầu và cả hai dấu hai chấm còn nguyên |
+| Khoảng cách | Tên và giờ mở cửa nằm trên hai dòng riêng biệt |
+| Phối cảnh | Các nét dọc vẫn song song ở góc nhìn trực diện |
 
-- Dựng chi tiết mạnh và nhất quán chủ thể ổn định.
-- Hỗ trợ tinh chỉnh prompt nhiều vòng từ bản nháp đến ảnh cuối.
-- Phù hợp ảnh hero thương mại điện tử, sáng tạo mạng xã hội và hình minh họa hướng dẫn.
+Chạy cùng một bản mô tả trong cả hai trình chỉnh sửa trước khi thêm phối cảnh hay hiệu ứng phản chiếu. Hãy nhờ một người đọc thông thạo rà soát bản xuất cuối cùng. Nếu cần độ chính xác tuyệt đối của kiểu chữ để in ấn, hãy tạo một tấm biển trống rồi đặt phần chữ đã hiệu đính lên một lớp riêng.
 
-## 2. Kỹ thuật prompt thực tế
-
-- Công thức: chủ thể + cảnh + phong cách + ánh sáng + máy ảnh + chất lượng.
-- Chạy bản nháp chi phí thấp trước, sau đó khóa bố cục và chiến lược màu.
-- Giữ ổn định từ khóa phong cách khi tạo hàng loạt.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Tình huống sử dụng và gợi ý lựa chọn
-
-| Tiêu chí | Hiệu năng Uni-1 | Gợi ý thực tế |
-|---|---|---|
-| Chất lượng chi tiết | Phân cấp chất liệu rõ và viền sạch | Xác định vật liệu trước, sau đó thêm ánh sáng và ngôn ngữ máy ảnh |
-| Nhất quán phong cách | Tông ổn định giữa các lô | Khóa thuật ngữ phong cách và chỉ thay đổi phần biến thiên |
-| Phù hợp thương mại | Tốt cho ảnh bìa và chuyển đổi | Đặt trước tỷ lệ và bố cục theo kịch bản |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Kết luận
-
-Trong thử nghiệm thực tế, Uni-1 cho khả năng kiểm soát tốt và chất lượng ổn định cho hình ảnh thương mại. Nếu bạn cần một không gian làm việc để chuyển mô hình nhanh và sản xuất, LimaxAI là lựa chọn trực tiếp.
-
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Để so sánh lần thứ hai với phần chữ có sẵn, hãy thử [bài kiểm tra nhãn chai](/vi/luma-uni1-vs-nano-banana-case-review/).

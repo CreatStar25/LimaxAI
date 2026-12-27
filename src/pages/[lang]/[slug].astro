@@ -98,7 +98,7 @@ const structuredAuthor = isLimaxAuthor
 
     {/* 1. 面包屑导航 (Breadcrumbs) */}
     <nav class="flex items-center text-sm text-gray-500 mb-8" aria-label="Breadcrumb">
-      <ol class="inline-flex items-center space-x-1 md:space-x-2">
+      <ol class="inline-flex min-w-0 items-center gap-1 md:gap-2">
         <li class="inline-flex items-center">
           <a href={mainSiteHome} class="inline-flex items-center hover:text-blue-600 transition-colors">
             <svg class="w-3 h-3 mr-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
@@ -109,18 +109,18 @@ const structuredAuthor = isLimaxAuthor
         </li>
         <li>
           <div class="flex items-center">
-            <svg class="w-3 h-3 text-gray-400 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+            <svg class="w-3 h-3 shrink-0 text-gray-400 mx-1 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
               <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
             </svg>
             <a href={`/${entry.data.lang}/blog/`} class="ml-1 hover:text-blue-600 transition-colors">{t.navbar.blog}</a>
           </div>
         </li>
-        <li>
+        <li class="min-w-0" aria-current="page">
           <div class="flex items-center">
-            <svg class="w-3 h-3 text-gray-400 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+            <svg class="w-3 h-3 shrink-0 text-gray-400 mx-1 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
               <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
             </svg>
-            <span class="ml-1 text-gray-900 font-medium truncate max-w-[150px] sm:max-w-xs">
+            <span class="ms-1 text-gray-900 font-medium truncate max-w-[150px] sm:max-w-xs">
               {entry.data.title}
             </span>
           </div>
@@ -163,7 +163,7 @@ const structuredAuthor = isLimaxAuthor
         </span>
       </div>
 
-      <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-6 leading-tight">
+      <h1 class="text-3xl md:text-5xl [overflow-wrap:anywhere] font-extrabold text-gray-900 tracking-tight mb-6 leading-tight">
         {entry.data.title}
       </h1>
 
@@ -177,7 +177,7 @@ const structuredAuthor = isLimaxAuthor
     </header>
 
     {/* 文章正文 */}
-    <div class="prose prose-lg prose-blue mx-auto text-gray-700 leading-relaxed [&_table]:block [&_table]:w-full [&_table]:overflow-x-auto [&_table]:whitespace-nowrap sm:[&_table]:whitespace-normal">
+    <div class="prose prose-lg prose-blue [overflow-wrap:anywhere] mx-auto text-gray-700 leading-relaxed [&_table]:block [&_table]:w-full [&_table]:overflow-x-auto [&_table]:whitespace-nowrap sm:[&_table]:whitespace-normal">
       <Content />
     </div>
 

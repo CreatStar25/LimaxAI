@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — hướng dẫn thực hành về tính năng Uni-1, quy trình prompt và kịch bản sản xuất."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Cách gán vai trò khác nhau cho hai ảnh tham chiếu trong Uni-1"
+description: "Kết hợp ảnh một chiếc ghế với mẫu vải và viết chỉ dẫn tách biệt hình dạng khỏi chất liệu. Chẩn đoán các thay đổi về đường nét và tỷ lệ hoa văn."
+tags: ["Ảnh tham chiếu", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "vi"
+updatedDate: "2026-12-27"
 ---
-Hướng dẫn Uni-1 được viết lại này giải thích kiến trúc, prompting thực tế, điểm mạnh và kịch bản sản xuất theo cấu trúc rõ ràng, thân thiện SEO.
 
-Từ khóa: mô hình Uni-1, hướng dẫn Uni-1.
+Dùng một chiếc ghế gỗ trơn làm ảnh tham chiếu A và ảnh cận cảnh vải dệt làm ảnh tham chiếu B. Mục tiêu là bọc lại phần đệm ngồi mà vẫn giữ chiếc ghế nhận ra được.
 
-Đăng: 2026-03-24
+[Bài tổng quan kỹ thuật của Luma](https://lumalabs.ai/uni-1/tech-specs) mô tả một mô hình transformer xử lý thông tin hình ảnh và văn bản cùng lúc. Với một bản tóm tắt ngắn gọn, hãy nêu rõ mục đích của từng ảnh đầu vào. Kiểm tra xem giao diện bạn chọn có chấp nhận nhiều ảnh tham chiếu hay không trước khi bắt đầu.
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+## Nói với công cụ chỉnh sửa biết mỗi ảnh tham chiếu kiểm soát điều gì
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> Ảnh A kiểm soát hình dạng chiếc ghế, góc máy, chân ghế và lớp hoàn thiện gỗ. Ảnh B cung cấp hoa văn dệt và màu sắc chỉ cho phần đệm ngồi. Giữ phần tựa lưng nguyên gỗ. Cho khoảng sáu lần lặp hoa văn vải phủ ngang phần đệm.
 
-## 1. Năng lực cốt lõi và điểm mạnh kỹ thuật của Uni-1
+## Chẩn đoán kết quả
 
-- Uni-1 cho khả năng kiểm soát chi tiết mạnh và nhất quán chủ thể đáng tin trên hình ảnh khó.
-- Mô hình ngữ nghĩa Transformer cải thiện tính nhất quán cấu trúc trong bố cục phức tạp.
-- Phù hợp bìa, hero thương mại điện tử, tài sản mạng xã hội và hình minh họa hướng dẫn.
+- **Vải lan sang cả chân ghế.** Cắt ảnh B thành một mẫu vải phẳng không có cạnh đồ nội thất và nhắc lại ràng buộc chỉ áp dụng cho phần đệm.
+- **Phần tựa lưng đổi hình dạng.** Chạy ảnh A một mình với một chiếc đệm trơn trước. Nếu hình dạng đã bị lệch, hãy sửa cách cắt khung ảnh nguồn trước khi thêm ảnh B.
+- **Hoa văn trông quá lớn.** Dùng mẫu vải hiển thị nhiều lần lặp và nêu rõ số lần lặp mong muốn trên phần đệm.
 
-## 2. Quy trình prompt và mẹo thực tế
-
-- Prompt có cấu trúc: chủ thể + cảnh + phong cách + ánh sáng + máy ảnh + chất lượng.
-- Bắt đầu bằng bản nháp chi phí thấp, sau đó khóa bố cục và bảng màu cho đầu ra hàng loạt.
-- Giữ cố định từ khóa phong cách và giảm bớt từ bổ trợ gây nhiễu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kịch cảnh kinh doanh và lựa chọn mô hình
-
-| Tiêu chí | Hiệu năng Uni-1 | Gợi ý thực tế |
-|---|---|---|
-| Chất lượng chi tiết | Phân cấp chất liệu rõ và cạnh ổn định | Xác định vật liệu trước, sau đó ánh sáng và máy ảnh |
-| Nhất quán phong cách | Nhất quán cao hơn giữa các lô | Khóa từ khóa phong cách và chỉ chỉnh vài biến |
-| Phù hợp thương mại | Mạnh cho hình ảnh chuyển đổi | Đặt trước tỷ lệ và bố cục theo kịch bản |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Kết luận: cách có kết quả Uni-1 ổn định
-
-Trong thử nghiệm thực tế, Uni-1 mang lại chất lượng sinh có thể kiểm soát, ổn định và mở rộng. Để chuyển nhanh giữa các mô hình trong một không gian làm việc và tối ưu liên tục, hãy dùng trực tiếp LimaxAI.
-
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Lưu thứ tự ảnh tham chiếu cùng với bản tóm tắt chỉ dẫn. Đổi tệp mà không đổi nhãn của chúng sẽ khiến lần chạy tiếp theo rất khó lý giải. Nếu muốn một điểm khởi đầu đơn giản hơn, hãy thử [một ảnh tham chiếu và một thay đổi về bề mặt](/vi/luma-uni1-paradigm-revolution/).

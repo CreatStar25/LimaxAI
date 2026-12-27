@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom: panduan praktis fitur Uni-1, alur prompt, dan skenario produksi."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Ubah sketsa kasar menjadi tata letak poster dengan Uni-1"
+description: "Buat kerangka poster sebelum memilih gaya ilustrasinya. Gunakan tiga bentuk sederhana untuk menyiapkan ruang judul dan menjaga subjek tetap jauh dari bagian yang terpotong."
+tags: ["Desain poster", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "id"
+updatedDate: "2026-12-27"
 ---
-Artikel ini berfokus pada model Uni-1 dan alur kerja tutorial Uni-1, mencakup fitur model, teknik prompt praktis, dan skenario produksi dengan struktur yang ramah SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Gambar sebuah persegi panjang untuk judul, sebuah oval untuk subjek, dan sebuah garis untuk cakrawala. Sketsa sesederhana ini memberi Anda cara menilai komposisi sebelum menghabiskan waktu pada detail permukaan.
 
-Diterbitkan: 2026-03-24
+## Buat referensi tata letak
 
-**[👉 Mulai membuat sekarang](https://www.limaxai.com/)**
+Untuk poster pasar vertikal, arsir seperempat bagian atas secara ringan untuk menandai area judul. Letakkan oval di kanan bawah dan tarik garis cakrawala di belakangnya. Simpan salinan bersih tanpa panah atau catatan tertulis, karena tanda-tanda tersebut bisa muncul di dalam gambar.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Gunakan sketsa hanya untuk penempatan. Ubah oval menjadi keranjang berisi pir di atas lapak kayu. Biarkan seperempat atas tetap berupa dinding krem yang tenang. Gunakan bentuk potongan kertas dan dua warna tinta. Jangan sertakan teks apa pun.
 
-## 1. Fitur inti Uni-1
+## Perbaiki tata letak secara berurutan
 
-- Rendering detail kuat dan konsistensi subjek yang stabil.
-- Mendukung penyempurnaan prompt multi-putaran dari draf hingga gambar akhir.
-- Cocok untuk gambar hero e-commerce, kreatif sosial, dan visual tutorial.
+1. Tumpangkan sketsa dengan opasitas yang diturunkan. Jika keranjang menjangkau area judul, turunkan tepi atasnya ke bawah batas tersebut sebelum mengubah warna.
+2. Jika garis cakrawala menembus buah-buahan, minta tepi lapak menghilang di belakang keranjang.
+3. Ketika tata letaknya sudah pas, tambahkan judul sebagai teks yang bisa disunting di aplikasi desain Anda. Uji dengan nama lokasi terpanjang yang Anda perkirakan akan dicetak.
 
-## 2. Teknik prompt praktis
-
-- Rumus prompt: subjek + adegan + gaya + pencahayaan + kamera + kualitas.
-- Jalankan draf hemat biaya dulu, lalu kunci komposisi dan strategi warna.
-- Pertahankan kata kunci gaya untuk generasi batch.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kasus penggunaan dan saran pemilihan
-
-| Dimensi | Performa Uni-1 | Saran praktis |
-|---|---|---|
-| Kualitas detail | Hierarki tekstur jelas dan tepi bersih | Tentukan material dulu, lalu tambahkan pencahayaan dan bahasa kamera |
-| Konsistensi gaya | Nada konsisten antar batch | Kunci istilah gaya dan iterasi hanya elemen variabel |
-| Kesesuaian komersial | Cocok untuk sampul dan visual konversi | Preset rasio dan komposisi per skenario |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Kesimpulan akhir
-
-Dalam pengujian praktis, Uni-1 menunjukkan keterkendalian kuat dan kualitas stabil untuk visual komersial. Jika Anda ingin satu ruang kerja untuk pergantian model cepat dan produksi, LimaxAI adalah pilihan langsung.
-
-**[👉 Mulai membuat sekarang](https://www.limaxai.com/)**
+Simpan sketsa yang sudah disetujui untuk potongan ukuran lain. Poster persegi membutuhkan blok judulnya sendiri. Lihat [cara menguji beberapa ukuran keluaran](/id/new-model-that-can-rival-nanobanana/).

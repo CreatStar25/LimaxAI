@@ -1,50 +1,27 @@
 ---
-title: "Seleccion Midjourney · Uni-1 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Seleccion Midjourney · Uni-1 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review: guía práctica sobre funciones de Uni-1, flujo de prompts y escenarios de producción."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Prompts de iluminación para Uni-1: prueba el mismo retrato de tres formas"
+description: "Usa un mismo brief de retrato para comparar luz diurna suave, luz lateral dura y color reflejado. Aprende qué revisar en los ojos, las sombras y los tonos de piel."
+tags: ["Iluminación de retratos", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "es"
+updatedDate: "2026-12-27"
 ---
 
-Este articulo sobre Uni-1 modelo y Uni-1 tutorial resume funciones clave, tecnicas de prompt y escenarios reales con estructura SEO.
+La iluminación cambia cómo se percibe un retrato incluso cuando la expresión permanece igual. Para descubrir qué dirección le conviene a una portada, mantén fijos el encuadre y el sujeto y cambia una sola instrucción de iluminación.
 
-Palabras clave: Uni-1 model, Uni-1 tutorial.
+## Empieza con un brief neutro
 
-Publicado: 2026-03-24
+> Retrato de cabeza y hombros de una alfarera adulta con un delantal gris, de frente a la cámara en un taller de cerámica. Vista a la altura de los ojos, textura de piel natural, fondo sin elementos que distraigan. Deja espacio por encima de la cabeza.
 
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Usa la misma referencia de retrato autorizada en todo el proceso si necesitas comparar a la misma persona. Sin una referencia, los cambios en los rasgos faciales pueden distorsionar la comparación.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+## Añade solo una línea de iluminación
 
-## 1. Caracteristicas clave de Uni-1
+- **Luz de ventana.** «Gran ventana orientada al norte, cortina de gasa, sombra suave bajo el mentón.» Observa una transición gradual por los pómulos y detalle en ambos ojos.
+- **Luz lateral dura.** «Sol bajo desde la izquierda de la cámara, sombra nítida en la pared.» Comprueba si la sombra de la nariz llega al ojo más lejano y oculta la expresión.
+- **Color reflejado.** «Luz neutra cenital, leve rebote azulado de un jarrón vidriado fuera del encuadre, por debajo.» Revisa el blanco de los ojos. Un predominio azulado es un motivo para reducir el rebote.
 
-- Detalle visual estable y buena coherencia de sujeto.
-- Permite iteraciones de prompt desde borrador hasta version final.
-- Apto para e-commerce, blog y contenidos sociales.
+## Elige la portada
 
-## 2. Tecnicas de uso y prompts
-
-- Estructura: sujeto + escena + estilo + luz + camara + calidad.
-- Primero prueba rapida, luego fija composicion y color.
-- Mantener palabras de estilo para lotes consistentes.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Escenarios recomendados
-
-| Dimension | Rendimiento Uni-1 | Sugerencia |
-|---|---|---|
-| Detalle | Textura clara y bordes limpios | Define material y luego luz/camara |
-| Consistencia | Resultados estables por lote | Bloquea estilo y cambia solo variables |
-| Comercial | Bueno para portada y conversion | Preajusta ratio y composicion |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Conclusion de la prueba
-
-En pruebas reales, Uni-1 destaca por control y estabilidad para imagen comercial.
-
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Coloca los tres recortes a su tamaño final y superpón el mismo titular. Elige el fotograma donde el rostro y el título se lean bien juntos. Anota la línea de iluminación exacta para poder reutilizarla en [una serie coordinada](/es/uni1-real-challenger-to-nano-banana-dominance/).

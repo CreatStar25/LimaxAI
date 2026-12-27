@@ -1,50 +1,27 @@
 ---
-title: "Seleccion Midjourney · Uni-1 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Seleccion Midjourney · Uni-1 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation: guía práctica sobre funciones de Uni-1, flujo de prompts y escenarios de producción."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "¿Qué es Luma Uni-1? Un primer resumen para una edición de imagen"
+description: "Aprende a separar la imagen de origen, el cambio que deseas y los detalles que deben sobrevivir a una edición con Uni-1 mediante un resumen reutilizable de fotografía de producto."
+tags: ["Edición de imágenes", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "es"
+updatedDate: "2026-12-27"
 ---
 
-Este articulo sobre Uni-1 modelo y Uni-1 tutorial resume funciones clave, tecnicas de prompt y escenarios reales con estructura SEO.
+Imagina a un cliente que le gusta una foto de producto pero quiere cambiar la encimera de la cocina por una mesa de café. Lo difícil es mantener el producto original intacto. Una taza bellamente iluminada con un asa diferente es una edición fallida.
 
-Palabras clave: Uni-1 model, Uni-1 tutorial.
+[Luma describe Uni-1](https://lumalabs.ai/uni-1) como un modelo multimodal que puede interpretar información visual y generar imágenes. Una forma sencilla de explorar esa combinación es darle una referencia y un cambio que puedas verificar.
 
-Publicado: 2026-03-24
+## Redacta el resumen en tres partes
 
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Usa una foto que tengas permiso para editar. Elige una taza con un detalle asimétrico, como una pequeña muesca cerca del borde. Una marca distintiva facilita detectar los cambios.
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> Origen: la taza de mi foto. Conserva el borde con muesca, el asa a la derecha, el ángulo de cámara y el recorte original. Reemplaza la encimera con nogal oscuro. Ajusta la sombra bajo la base a la nueva superficie.
 
-## 1. Caracteristicas clave de Uni-1
+La primera oración identifica el sujeto. La segunda nombra las restricciones. Las dos últimas describen lo que puede cambiar. Omite instrucciones elaboradas de iluminación hasta que el cambio de superficie funcione.
 
-- Detalle visual estable y buena coherencia de sujeto.
-- Permite iteraciones de prompt desde borrador hasta version final.
-- Apto para e-commerce, blog y contenidos sociales.
+## Inspecciona antes de añadir otra solicitud
 
-## 2. Tecnicas de uso y prompts
+Compara la silueta, el borde y la sombra de contacto al mismo nivel de zoom. Si la taza cambia, reintenta desde el original con una instrucción más precisa. Si la taza es correcta pero parece flotar, enfoca la siguiente solicitud en el contacto y la sombra. Guarda tanto el original como la edición aceptada.
 
-- Estructura: sujeto + escena + estilo + luz + camara + calidad.
-- Primero prueba rapida, luego fija composicion y color.
-- Mantener palabras de estilo para lotes consistentes.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Escenarios recomendados
-
-| Dimension | Rendimiento Uni-1 | Sugerencia |
-|---|---|---|
-| Detalle | Textura clara y bordes limpios | Define material y luego luz/camara |
-| Consistencia | Resultados estables por lote | Bloquea estilo y cambia solo variables |
-| Comercial | Bueno para portada y conversion | Preajusta ratio y composicion |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Conclusion de la prueba
-
-En pruebas reales, Uni-1 destaca por control y estabilidad para imagen comercial.
-
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Para más de una referencia, usa [instrucciones separadas para cada imagen](/es/uni1-transformer-reshapes-image-generation/).

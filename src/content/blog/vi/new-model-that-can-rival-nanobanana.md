@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — hướng dẫn thực hành về tính năng Uni-1, quy trình prompt và kịch bản sản xuất."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "So sánh Uni-1 và Nano Banana qua ba kích thước quảng cáo"
+description: "Thử nghiệm một ô vuông, một banner ngang và một story dọc từ cùng một brief. Theo dõi việc cắt ảnh, khoảng trống cho tiêu đề và số lượng bố cục sẵn sàng bàn giao."
+tags: ["Kích thước quảng cáo", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "vi"
+updatedDate: "2026-12-27"
 ---
-Hướng dẫn Uni-1 được viết lại này giải thích kiến trúc, prompting thực tế, điểm mạnh và kịch bản sản xuất theo cấu trúc rõ ràng, thân thiện SEO.
 
-Từ khóa: mô hình Uni-1, hướng dẫn Uni-1.
+Một nhà thiết kế chiến dịch có thể cần ba bố cục hữu ích từ cùng một ý tưởng. Một hình ảnh vuông tốt có thể trở nên tốn kém nếu hai định dạng còn lại phải làm lại từ đầu.
 
-Đăng: 2026-03-24
+## Chuẩn bị một khung cảnh chủ đạo
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Sử dụng một bức ảnh đã được duyệt chụp chiếc xe đạp đỏ trước bức tường nhạt màu. Đánh dấu những đặc điểm phải tồn tại qua từng lần cắt: cả hai bánh xe, tay nắm ghi đông và màu khung xe. Cung cấp ảnh gốc cho từng công cụ chỉnh sửa ở từng kích thước.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Năng lực cốt lõi và điểm mạnh kỹ thuật của Uni-1
-
-- Uni-1 cho khả năng kiểm soát chi tiết mạnh và nhất quán chủ thể đáng tin trên hình ảnh khó.
-- Mô hình ngữ nghĩa Transformer cải thiện tính nhất quán cấu trúc trong bố cục phức tạp.
-- Phù hợp bìa, hero thương mại điện tử, tài sản mạng xã hội và hình minh họa hướng dẫn.
-
-## 2. Quy trình prompt và mẹo thực tế
-
-- Prompt có cấu trúc: chủ thể + cảnh + phong cách + ánh sáng + máy ảnh + chất lượng.
-- Bắt đầu bằng bản nháp chi phí thấp, sau đó khóa bố cục và bảng màu cho đầu ra hàng loạt.
-- Giữ cố định từ khóa phong cách và giảm bớt từ bổ trợ gây nhiễu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kịch cảnh kinh doanh và lựa chọn mô hình
-
-| Tiêu chí | Hiệu năng Uni-1 | Gợi ý thực tế |
+| Vị trí đặt | Chỉ dẫn cần thêm vào brief | Lý do thường bị từ chối |
 |---|---|---|
-| Chất lượng chi tiết | Phân cấp chất liệu rõ và cạnh ổn định | Xác định vật liệu trước, sau đó ánh sáng và máy ảnh |
-| Nhất quán phong cách | Nhất quán cao hơn giữa các lô | Khóa từ khóa phong cách và chỉ chỉnh vài biến |
-| Phù hợp thương mại | Mạnh cho hình ảnh chuyển đổi | Đặt trước tỷ lệ và bố cục theo kịch bản |
+| Ô vuông | Căn giữa xe đạp và bao gồm cả hai bánh xe | Một bánh xe chạm vào khung ảnh |
+| Banner ngang | Đặt xe đạp bên phải và kéo dài bức tường sang trái | Các vật thể mới lấp đầy khu vực tiêu đề |
+| Story dọc | Giữ xe đạp dưới trung tâm và kéo dài bức tường lên trên | Khung xe bị kéo giãn để lấp đầy chiều cao |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Đánh giá các tệp được bàn giao
 
-## 4. Kết luận: cách có kết quả Uni-1 ổn định
+Xuất từng kết quả, sau đó đặt chúng vào mẫu quảng cáo thực tế. Thêm tiêu đề dài nhất và kiểm tra các điều khiển của nền tảng trên story. Nếu tỷ lệ yêu cầu không khả dụng, ghi lại thao tác cắt thủ công như một bước phát sinh.
 
-Trong thử nghiệm thực tế, Uni-1 mang lại chất lượng sinh có thể kiểm soát, ổn định và mở rộng. Để chuyển nhanh giữa các mô hình trong một không gian làm việc và tối ưu liên tục, hãy dùng trực tiếp LimaxAI.
+Đếm số kích thước đạt yêu cầu mà không cần chỉnh sửa. Nếu hòa, so sánh số phút đã dành để sửa các bố cục còn lại. Một banner bóng bẩy duy nhất vẫn có thể là lựa chọn kém nếu nhóm xuất bản cả ba kích thước mỗi ngày.
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Để có tài liệu tham khảo về bố cục có thể tái sử dụng, hãy bắt đầu với [bản phác thảo ba hình dạng](/vi/uni1-ai-image-generation-creative-freedom/).

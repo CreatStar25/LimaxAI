@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "세 가지 광고 크기에서 Uni-1과 Nano Banana 비교"
+description: "하나의 브리프로 정사각형 타일, 가로 배너, 세로 스토리를 테스트합니다. 크롭, 헤드라인 공간, 납품 가능한 레이아웃 수를 추적하세요."
+tags: ["광고 규격", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
-이 재작성 Uni-1 가이드는 아키텍처, 실전 프롬프팅, 강점, 제작 시나리오를 SEO에 맞는 명확한 구조로 설명합니다.
 
-키워드: Uni-1 모델, Uni-1 튜토리얼.
+캠페인 디자이너는 하나의 콘셉트에서 세 가지 실용적인 레이아웃이 필요할 수 있습니다. 강력한 정사각형 이미지라도 나머지 두 형식을 다시 만들어야 한다면 비용이 커질 수 있습니다.
 
-게시일: 2026-03-24
+## 마스터 씬 하나 준비하기
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+연한 벽을 배경으로 한 빨간 자전거 사진 중 승인된 것을 사용하세요. 모든 크롭에서 반드시 살아남아야 할 요소인 두 바퀴, 핸들바 그립, 프레임 색상을 표시하세요. 각 크기별로 원본 파일을 모든 편집기에 제공하세요.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Uni-1의 핵심 역량과 기술적 강점
-
-- Uni-1은 까다로운 비주얼에서도 디테일 제어와 피사체 일관성이 뛰어납니다.
-- Transformer 기반 의미 모델링이 복잡한 구도에서 구조적 일관성을 높입니다.
-- 커버, 이커머스 히어로, SNS 자산, 튜토리얼 비주얼에 적합합니다.
-
-## 2. 프롬프트 워크플로와 실전 팁
-
-- 구조화 프롬프트: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 시안을 돌린 뒤 구도와 팔레트를 고정해 배치 출력합니다.
-- 스타일 키워드를 고정하고 불필요한 수식어를 줄입니다.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 비즈니스 시나리오와 모델 선택
-
-| 기준 | Uni-1 성능 | 실전 조언 |
+| 배치 | 브리프에 추가할 지시 사항 | 거부되는 일반적 이유 |
 |---|---|---|
-| 디테일 품질 | 질감 계층이 선명하고 가장자리가 안정적 | 먼저 재질을 정한 뒤 조명·카메라 추가 |
-| 스타일 일관성 | 배치 간 일관성이 높음 | 스타일 키워드를 잠그고 소수 변수만 조정 |
-| 상업 적합성 | 전환 중심 비주얼에 강함 | 시나리오별 비율·구도를 미리 설정 |
+| 정사각형 타일 | 자전거를 중앙에 배치하고 두 타일을 모두 포함 | 바퀴가 프레임에 닿음 |
+| 가로 배너 | 자전거를 오른쪽에 배치하고 벽을 왼쪽으로 확장 | 새 개체가 헤드라인 영역을 채움 |
+| 세로 스토리 | 자전거를 중앙 아래에 유지하고 벽을 위로 확장 | 프레임이 세로로 채워지도록 늘어남 |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## 납품된 파일 판정하기
 
-## 4. 결론: 안정적인 Uni-1 결과를 얻으려면
+각 결과를 내보낸 다음 실제 광고 템플릿에 배치하세요. 가장 긴 헤드라인을 추가하고 스토리에서 플랫폼 컨트롤을 확인하세요. 요청한 비율을 사용할 수 없는 경우, 수동 크롭을 추가 단계로 기록하세요.
 
-실전 테스트에서 Uni-1은 제어 가능하고 안정적이며 확장 가능한 생성 품질을 제공합니다. 한 작업 공간에서 빠르게 모델을 바꾸고 지속 최적화하려면 LimaxAI를 바로 사용하세요.
+수정 없이 통과한 크기의 수를 세세요. 동점인 경우, 남은 레이아웃을 수정하는 데 소요된 분을 비교하세요. 다듬어진 배너 하나라도 세 가지 크기를 매일 게시하는 팀에는 부적합할 수 있습니다.
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+재사용 가능한 구도 참고 자료가 필요하면 [세 가지 형태 스케치](/ko/uni1-ai-image-generation-creative-freedom/)부터 시작하세요.

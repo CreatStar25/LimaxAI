@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — praktisk guide till Uni-1-funktioner, promptflöde och produktionsscenarier."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Vad är Luma Uni-1? En första brief för en bildredigering"
+description: "Lär dig separera källbilden, förändringen du vill ha och de detaljer som måste överleva en Uni-1-redigering med en återanvändbar brief för produktfotografering."
+tags: ["Bildredigering", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "sv"
+updatedDate: "2026-12-27"
 ---
-Den här artikeln fokuserar på Uni-1-modellen och Uni-1-tutorialarbetsflödet, med modellfunktioner, praktiska prompttekniker och produktionsscenarier i en SEO-vänlig struktur.
 
-Nyckelord: Uni-1-modell, Uni-1-tutorial.
+Föreställ dig en kund som gillar en produktfoto men vill byta ut köksbänken mot ett kafébord. Den svåra delen är att behålla den ursprungliga produkten intakt. En vackert belyst kopp med ett annat handtag är en misslyckad redigering.
 
-Publicerad: 2026-03-24
+[Luma beskriver Uni-1](https://lumalabs.ai/uni-1) som en multimodal modell som kan tolka visuell information och generera bilder. Ett enkelt sätt att utforska den kombinationen är att ge den en referens och en förändring du kan verifiera.
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+## Skriv briefen i tre delar
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Använd ett foto du har rätt att redigera. Välj en mugg med en asymmetrisk detalj, till exempel en liten skava nära kanten. Ett distinkt märke gör förändringar lättare att upptäcka.
 
-## 1. Kärnfunktioner i Uni-1
+> Källa: muggen i mitt foto. Behåll den skavda kanten, handtaget till höger, kameravinkeln och den ursprungliga bildbeskärningen. Ersätt bänkskivan med mörk valnöt. Anpassa skuggan under basen till den nya ytan.
 
-- Stark detaljåtergivning och stabil subjektkonsistens.
-- Stöd för fleromgångsförfining av prompt från utkast till slutbild.
-- Lämplig för e-handelshero, sociala kreativa och tutorialvisuals.
+Den första meningen identifierar motivet. Den andra namnger begränsningarna. De sista två beskriver vad som får ändras. Hoppa över elaborerade belysningsinstruktioner tills ytbysket fungerar.
 
-## 2. Praktiska prompttekniker
+## Granska innan du lägger till ytterligare en begäran
 
-- Promptformel: motiv + scen + stil + ljus + kamera + kvalitet.
-- Kör först billiga utkast, lås sedan komposition och färgstrategi.
-- Håll stilnyckelord stabila för batchgenerering.
+Jämför silhuetten, kanten och kontaktskuggan vid samma zoomnivå. Om muggen ändras, försök igen från originalet med en striktare instruktion. Om muggen är korrekt men verkar sväva, fokusera nästa begäran på kontakt och skugga. Spara både originalet och den accepterade redigeringen.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Användningsfall och urvalsråd
-
-| Dimension | Uni-1-prestanda | Praktiskt råd |
-|---|---|---|
-| Detaljkvalitet | Tydlig texturhierarki och rena kanter | Definiera material först, lägg sedan till ljus och kameraspråk |
-| Stilkonsistens | Konsekvent ton över batchar | Lås stiltermer och iterera bara variabla element |
-| Kommersiell passform | Bra för omslag och konverteringsvisuals | Förinställ proportion och komposition per scenario |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Slutsats
-
-I praktiska tester visar Uni-1 stark styrbarhet och stabil kvalitet för kommersiella bilder. Om du vill ha en arbetsyta för snabbt modellbyte och produktion är LimaxAI ett direkt alternativ.
-
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Vid mer än en referens, använd [separata instruktioner för varje bild](/sv/uni1-transformer-reshapes-image-generation/).

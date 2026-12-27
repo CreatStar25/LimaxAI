@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Luma Uni-1 nedir? Bir görsel düzenleme için ilk kısa brifing"
+description: "Kaynak görseli, yapmak istediğiniz değişikliği ve bir Uni-1 düzenlemesinden sağ çıkması gereken ayrıntıları yeniden kullanılabilir bir ürün fotoğrafçılığı brifingiyle nasıl ayıracağınızı öğrenin."
+tags: ["Görsel düzenleme", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu makale Uni-1 modeli ve Uni-1 eğitim akışına odaklanır; model özellikleri, pratik istem teknikleri ve SEO dostu yapıda üretim senaryolarını kapsar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Bir ürün fotoğrafını beğenen ama mutfak tezgâhını bir kafe masasıyla değiştirmek isteyen bir müşteri düşünün. Zor kısım, orijinal ürünü olduğu gibi korumaktır. Farklı bir kulp ile güzel ışıklandırılmış bir fincan, başarısız bir düzenlemedir.
 
-Yayın tarihi: 2026-03-24
+[Luma, Uni-1'i](https://lumalabs.ai/uni-1) görsel bilgileri yorumlayabilen ve görsel üretebilen çok modlu bir model olarak tanımlıyor. Bu kombinasyonu keşfetmenin kolay bir yolu, ona bir referans ve doğrulayabileceğiniz tek bir değişiklik vermenizdir.
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+## Brifingi üç bölümde yazın
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Düzenleme izniniz olan bir fotoğraf kullanın. Kenarında küçük bir kırık gibi asimetrik bir ayrıntısı olan bir kupa seçin. Ayırt edici bir işaret, değişiklikleri algılamayı kolaylaştırır.
 
-## 1. Uni-1’in temel özellikleri
+> Kaynak: Fotoğrafımdaki kupa. Kırık kenarı, sağdaki kulpunu, kamera açısını ve orijinal kırpımı koru. Tezgâhı koyu ceviz ağacıyla değiştir. Tabanın altındaki gölgeyi yeni yüzeyle uyumlu hale getir.
 
-- Güçlü detay işleme ve kararlı özne tutarlılığı.
-- Taslaktan nihai görüntüye çok turlu istem iyileştirmesi.
-- E-ticaret kahraman görselleri, sosyal içerikler ve eğitim görselleri için uygundur.
+İlk cümle konseyi tanımlar. İkincisi kısıtlamaları sayar. Son ikisi neyin değişebileceğini anlatır. Yüzey değişimi çalışana kadar ayrıntılı ışıklandırma talimatlarını atlayın.
 
-## 2. Pratik istem teknikleri
+## Başka bir istek eklemeden önce inceleyin
 
-- İstem formülü: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, sonra kompozisyon ve renk stratejisini kilitleyin.
-- Toplu üretimde stil anahtar kelimelerini sabit tutun.
+Silueti, kenarı ve temas gölgesini aynı yakınlaştırmada karşılaştırın. Kupa değiştiyse, daha sıkı bir talimatlla orijinalden yeniden deneyin. Kupa doğruysa ama havada süzülüyormuş gibi duruyorsa, bir sonraki isteği temas ve gölgeye odaklayın. Hem orijinali hem de kabul edilen düzenlemeyi kaydedin.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kullanım senaryoları ve seçim önerileri
-
-| Boyut | Uni-1 performansı | Pratik öneri |
-|---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve temiz kenarlar | Önce malzemeyi tanımlayın, sonra ışık ve kamera dilini ekleyin |
-| Stil tutarlılığı | Partiler arası tutarlı ton | Stil terimlerini kilitleyin, yalnızca değişken öğeleri yineleyin |
-| Ticari uygunluk | Kapak ve dönüşüm görselleri için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Sonuç
-
-Pratik testlerde Uni-1, ticari görseller için güçlü kontrol ve kararlı kalite sunar. Tek bir çalışma alanında hızlı model değişimi ve üretim istiyorsanız LimaxAI doğrudan bir seçenektir.
-
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Birden fazla referans için [her görsel için ayrı talimatlar](/tr/uni1-transformer-reshapes-image-generation/) kullanın.

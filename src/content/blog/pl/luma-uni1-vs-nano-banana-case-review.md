@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — praktyczny przewodnik po funkcjach Uni-1, workflow promptów i scenariuszach produkcyjnych."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana do zdjęć produktowych: plan testu porównawczego"
+description: "Porównaj dwa edytory obrazów na podstawie jednej fotografii butelki. Sprawdź wierność etykiety, sylwetkę i cienie kontaktowe, zanim wybierzesz zdjęcie do sklepu internetowego."
+tags: ["Fotografia produktowa", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "pl"
+updatedDate: "2026-12-27"
 ---
-Ten artykuł koncentruje się na modelu Uni-1 i przepływie pracy tutorialu Uni-1, obejmując funkcje modelu, praktyczne techniki promptów i scenariusze produkcyjne w strukturze przyjaznej SEO.
 
-Słowa kluczowe: model Uni-1, tutorial Uni-1.
+Zdjęcie produktowe ma dwa zadania. Musi wyglądać atrakcyjnie w rozmiarze miniatury i poprawnie przedstawiać produkt, gdy klient powiększy obraz. Skorzystaj z tej karty testowej, aby porównać Uni-1 i Nano Banana na tym samym zadaniu. Nie wskazuje ona jednego, zmierzonego zwycięzcy.
 
-Opublikowano: 2026-03-24
+## Przygotuj porównanie
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+Zfotografuj butelkę z widoczną linią na nakrętce i krótką, czytelną etykietą. Użyj tego samego pliku źródłowego, proporcji i promptu w obu edytorach. Zapisz dokładne warianty modeli, datę oraz rozmiary eksportu. Wyłącz automatyczne ulepszanie promptu, jeśli to możliwe, a jeśli nie jest to możliwe — odnotuj to.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Umieść tę butelkę na jasnowoskowym wapieniu przy miękkim świetle okiennym padającym od lewej. Zachowaj nakrętkę, kształt butelki, etykietę i całe napisy bez zmian. Pokaż pełną podstawę i krótki cień rzucany w prawo.
 
-## 1. Kluczowe funkcje Uni-1
+## Oceń każdy eksport
 
-- Silne odwzorowanie detali i stabilna spójność obiektu.
-- Wieloetapowe dopracowywanie promptu od szkicu do obrazu końcowego.
-- Nadaje się do zdjęć hero e-commerce, kreacji social i materiałów tutorialowych.
+| Kryterium | Warunek zaliczenia |
+|---|---|
+| Etykieta | Każdy znak i każdy złamany wiersz zgadza się z oryginałem w pełnym powiększeniu |
+| Sylwetka | Szerokość nakrętki i krzywizny barków zgadzają się po nałożeniu na plik źródłowy |
+| Osadzenie | Cień styka się z podstawą i rozchodzi się od okna |
+| Miniatura | Krawędzie butelki pozostają wyraźne w rozmiarze używanym w sklepie |
 
-## 2. Praktyczne techniki promptów
+Odrzuć każdy eksport z nieprawidłową etykietą, nawet jeśli pozostałe kryteria zostaną spełnione. Jeśli żaden edytor nie zachowuje typografii, zachowaj oryginalne wycięcie i użyj wygenerowanej scenerii jako tła. Uwzględnij czas spędzony na maskowaniu i poprawianiu cieni w ostatecznej decyzji.
 
-- Wzór: obiekt + scena + styl + oświetlenie + kamera + jakość.
-- Najpierw tańsze szkice, potem blokada kompozycji i strategii koloru.
-- Utrzymuj stabilne słowa kluczowe stylu przy generacji wsadowej.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Zastosowania i wskazówki wyboru
-
-| Kryterium | Wynik Uni-1 | Wskazówka praktyczna |
-|---|---|---|
-| Jakość detali | Czytelna hierarchia faktur i czyste krawędzie | Najpierw określ materiał, potem światło i język kamery |
-| Spójność stylu | Stabilny ton w seriach | Zablokuj terminy stylu i modyfikuj tylko zmienne elementy |
-| Dopasowanie komercyjne | Dobre na okładki i materiały konwersyjne | Ustal proporcje i kompozycję wg scenariusza |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Podsumowanie
-
-W testach praktycznych Uni-1 oferuje silną kontrolowalność i stabilną jakość dla wizualizacji komercyjnych. Jeśli potrzebujesz jednego miejsca pracy do szybkiej zmiany modeli i produkcji, LimaxAI jest bezpośrednią opcją.
-
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+W drugiej części testu otwórz [przewodnik po Nano Banana 2](/pl/nanobanana2-ecommerce-viral-selling-points/).

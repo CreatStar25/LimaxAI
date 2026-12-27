@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: test consistentie binnen een personageserie"
+description: "Maak een character sheet met drie taferelen en volg welke kenmerken afwijken naarmate pose, opnamekader en verlichting veranderen in de illustraties."
+tags: ["Personageconsistentie", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Deze herschreven Uni-1-gids legt architectuur, praktische prompting, sterke punten en productiescenario’s uit in een duidelijke SEO-vriendelijke opbouw.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Een personage kan overtuigend ogen op elke afzonderlijke pagina en toch aanvoelen als drie verschillende mensen zodra de pagina's naast elkaar komen te staan. Maak een continuïteitssheet voordat je een editor kiest voor een serie.
 
-Gepubliceerd: 2026-03-24
+## Definieer drie ankerpunten
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Teken een oorspronkelijk volwassen koerier met een maansikkelvormige zilveren pin, een groene brieftasch aan de linkerheup en één witte streep op de rechtermouw. Markeer links en rechts vanuit het perspectief van de koerier. Lever dezelfde tekening aan elke run aan wanneer referentie-invoer beschikbaar is.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## Verander één omstandigheid per paneel
 
-## 1. Kernmogelijkheden en technische sterktes van Uni-1
+1. **Vooraanzicht in daglicht.** Leg het uitgangspunt vast. Controleer de vorm van de pin en de zijde van de brieftasch.
+2. **Drie-kwart-zicht in daglicht.** Draai de koerier richting een deuropening. Let op een gespiegeld streepje. Een verborgen mouw moet worden gemarkeerd als niet-waarneembaar.
+3. **Hetzelfde zicht bij schemer.** Houd de pose aan en voer warm straatverlichting in. De tas kan donkerder lijken terwijl hij herkenbaar groen blijft.
 
-- Uni-1 biedt sterke detailsturing en betrouwbare onderwerpconsistentie bij veeleisende visuals.
-- Transformer-gestuurde semantische modellering verbetert structurele samenhang in complexe composities.
-- Geschikt voor covers, e-commerce hero’s, social assets en tutorialvisuals.
+Print of toon de panelen op de grootte die lezers zullen zien. Markeer elk ankerpunt als aanwezig, gewijzigd of verborgen. Tel alleen zichtbare ankerpunten mee bij het vergelijken van de twee editors. Houd de oorspronkelijke sheet aan als referentie voor revisies, zodat een eerdere fout niet deel gaat uitmaken van het personage.
 
-## 2. Promptworkflow en praktische tips
-
-- Gestructureerde prompt: onderwerp + scène + stijl + licht + camera + kwaliteit.
-- Eerst goedkope concepten, vergrendel daarna compositie en palet voor batch-output.
-- Houd stijlzoekwoorden vast en verminder ruisende modifiers.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Businessscenario’s en modelkeuze
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en stabiele randen | Definieer eerst materialen, dan licht en camera |
-| Stijlconsistentie | Hogere consistentie tussen batches | Vergrendel stijlkeywords en pas enkele variabelen aan |
-| Commerciële fit | Sterk voor conversiegerichte visuals | Stel verhouding en compositie per scenario vooraf in |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Conclusie: stabiele Uni-1-resultaten behalen
-
-In praktijktests levert Uni-1 beheersbare, stabiele en schaalbare generatiekwaliteit. Wilt u snel van model wisselen in één workspace en blijven optimaliseren, gebruik dan rechtstreeks LimaxAI.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Gebruik [de oefening portretverlichting](/nl/uni1-aesthetic-rising-star-prompt-test/) om kleurafwijking te isoleren.

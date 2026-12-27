@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation: panduan praktis fitur Uni-1, alur prompt, dan skenario produksi."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Cara Memberikan Peran Berbeda pada Dua Gambar Referensi di Uni-1"
+description: "Pasangkan foto kursi dengan sampel kain dan tulis instruksi yang memisahkan bentuk dari tekstur. Diagnosis perubahan pada siluet dan skala material."
+tags: ["Gambar referensi", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "id"
+updatedDate: "2026-12-27"
 ---
-Panduan Uni-1 yang ditulis ulang ini menjelaskan arsitektur, prompting praktis, kekuatan model, dan skenario produksi dalam format yang jelas dan ramah SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Gunakan kursi kayu polos sebagai referensi A dan close-up kain tenun sebagai referensi B. Tujuannya adalah melapisi ulang dudukan kursi sambil tetap mempertahankan bentuk kursi yang dikenali.
 
-Diterbitkan: 2026-03-24
+[Tinjauan teknis Luma](https://lumalabs.ai/uni-1/tech-specs) menjelaskan sebuah transformer yang memproses informasi gambar dan teks secara bersamaan. Untuk membuat brief yang praktis, jelaskan secara eksplisit tujuan setiap input. Pastikan antarmuka yang Anda pilih mendukung beberapa referensi sebelum memulai.
 
-**[👉 Mulai membuat sekarang](https://www.limaxai.com/)**
+## Beri tahu editor apa yang dikendalikan setiap referensi
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> Gambar A mengendalikan bentuk kursi, sudut kamera, kaki, dan finishing kayunya. Gambar B menyediakan motif tenun dan warna hanya untuk bantalan dudukan. Biarkan sandaran tetap kayu polos. Pasang sekitar enam pengulangan pola kain melintang di dudukan.
 
-## 1. Kapabilitas inti dan kekuatan teknis Uni-1
+## Diagnosis hasil
 
-- Uni-1 memberi kontrol detail kuat dan konsistensi subjek yang andal untuk visual menantang.
-- Pemodelan semantik berbasis Transformer meningkatkan koherensi struktural pada komposisi kompleks.
-- Cocok untuk desain sampul, hero e-commerce, aset sosial, dan visual tutorial.
+- **Kain menyebar hingga ke kaki kursi.** Crop B menjadi swatch datar tanpa tepi furnitur dan ulangi batasan hanya untuk dudukan.
+- **Sandaran berubah bentuk.** Jalankan A saja dengan bantalan polos terlebih dahulu. Jika bentuknya sudah menyimpang, perbaiki pembingkaian sumber sebelum menambahkan B.
+- **Motif terlihat terlalu besar.** Gunakan swatch yang menampilkan beberapa pengulangan dan sebutkan jumlah yang diinginkan melintang di bantalan.
 
-## 2. Alur prompt dan tips praktis
-
-- Prompt terstruktur: subjek + adegan + gaya + pencahayaan + kamera + kualitas.
-- Mulai dari draf murah, lalu kunci komposisi dan palet untuk keluaran batch.
-- Pertahankan kata kunci gaya dan kurangi modifier yang mengganggu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Skenario bisnis dan pemilihan model
-
-| Dimensi | Performa Uni-1 | Saran praktis |
-|---|---|---|
-| Kualitas detail | Hierarki tekstur jelas dan tepi stabil | Tentukan material dulu, lalu pencahayaan dan kamera |
-| Konsistensi gaya | Konsistensi lebih tinggi antar batch | Kunci kata gaya dan sesuaikan sedikit variabel |
-| Kesesuaian komersial | Kuat untuk visual konversi | Preset rasio dan komposisi per skenario |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Kesimpulan: cara mendapatkan hasil Uni-1 yang stabil
-
-Dalam pengujian praktis, Uni-1 menghasilkan kualitas generasi yang terkendali, stabil, dan skalabel. Jika ingin beralih model cepat dalam satu workspace dan terus mengoptimalkan, gunakan LimaxAI langsung.
-
-**[👉 Mulai membuat sekarang](https://www.limaxai.com/)**
+Simpan urutan referensi bersama brief Anda. Mengganti file tanpa mengubah labelnya akan membuat eksekusi berikutnya sulit diinterpretasikan. Untuk titik awal yang lebih sederhana, coba [satu referensi dan satu perubahan permukaan](/id/luma-uni1-paradigm-revolution/).

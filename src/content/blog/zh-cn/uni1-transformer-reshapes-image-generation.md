@@ -1,50 +1,25 @@
 ---
-title: "Luma AI 的 Uni-1 如何用Transformer 重塑图像生成？"
-description: "Luma AI 的 Uni-1 如何用Transformer 重塑图像生成？——围绕 Uni-1 功能、提示词流程与实战场景的完整指南。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 双参考图怎么用？保留椅子造型，只换坐垫面料"
+description: "让椅子照片决定结构，让布料特写提供颜色和纹理。用图案重复次数检查比例，找出靠背也被改动时该调整的指令。"
+tags: ["参考图", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "zh-cn"
+updatedDate: "2026-12-27"
 ---
 
-本文围绕 Uni-1模型 与 Uni-1教程，从模型架构、功能特性、实战技巧与业务场景四个维度进行改写解读，去除无关引流信息，保留教程型结构，便于SEO收录。
+以一把素木椅作为参考图 A，以一张编织面料特写作为参考图 B。目标是更换坐垫软包，同时让椅子本身依然可辨认。
 
-关键词：Uni-1模型、Uni-1教程。
+[Luma 的技术概述](https://lumalabs.ai/uni-1/tech-specs)介绍了一种可同时处理图像与文本信息的 Transformer 架构。就实际撰写需求而言，要明确每张输入图的用途。开始之前，先确认你所使用的界面支持多张参考图。
 
-发布日期：2026-03-24
+## 告诉编辑器每张参考图负责什么
 
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+> 图像 A 控制椅子的造型、相机角度、椅腿和木质饰面。图像 B 仅提供坐垫的织纹与颜色。靠背保持裸木。沿坐垫宽度让布料花纹重复约六次。
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+## 诊断结果
 
-## 一、Uni-1 的核心能力与技术特性
+- **面料蔓延到了椅腿上。** 将 B 裁剪为不含家具边缘的平面小样，并重申"仅限座面"这一约束。
+- **靠背形状发生变化。** 先只用 A 加一个普通坐垫试跑一次。如果椅子已经变形，就先修正源图构图，再加入 B。
+- **图案看起来过大。** 使用包含多个循环的小样，并说明坐垫上期望的循环数量。
 
-- Uni-1 在细节解析和主体稳定性上表现突出，适合高要求视觉任务。
-- Transformer 语义建模能力让画面结构更完整，复杂构图更易控制。
-- 对封面、电商主图、社媒视觉和教程配图都有较强适配性。
-
-## 二、上手方法与提示词技巧
-
-- 提示词建议采用“主体 + 场景 + 风格 + 光线 + 镜头 + 质量参数”结构。
-- 先做低成本草图测试，再锁定构图与色调进行批量生成。
-- 固定核心风格关键词，减少无关修饰词，提升一致性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、业务场景与模型选型
-
-| 维度 | Uni-1表现 | 实践建议 |
-|---|---|---|
-| 细节质量 | 纹理层次清晰，边缘控制稳定 | 先写材质，再补充光线与镜头 |
-| 风格一致性 | 同批次输出风格统一度较高 | 锁定风格词，只调整少量变量 |
-| 商业适配 | 适合转化导向视觉素材 | 按业务场景预设比例与构图 |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 四、结论：如何把 Uni-1 用出稳定结果
-
-综合测试表明，Uni-1 具备可控、稳定、可量产的能力。若你希望在同一平台快速切换模型并持续优化工作流，可直接在 LimaxAI 开始实战。
-
-**[👉 立刻开始创作](https://www.limaxai.com/)**
+把参考图的顺序与需求一起保存下来。只更换文件而不改标签，会让下一次生成的结果难以解读。如果想从更简单的场景入手，可以试试[单张参考图加一处表面改动](/zh-cn/luma-uni1-paradigm-revolution/)。

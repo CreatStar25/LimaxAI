@@ -1,50 +1,27 @@
 ---
-title: "Uni-1 분석 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Uni-1 분석 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Luma Uni-1이란 무엇인가? 이미지 편집을 위한 첫 번째 브리프"
+description: "Uni-1 편집에서 원본 이미지, 원하는 변경 사항, 그리고 반드시 보존되어야 할 세부 요소들을 재사용 가능한 제품 사진 브리프로 분리하는 방법을 알아봅니다."
+tags: ["이미지 편집", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
 
-이 글은 Uni-1 모델과 Uni-1 튜토리얼을 중심으로 기능, 프롬프트 기법, 실사용 시나리오를 SEO 구조로 정리합니다.
+클라이언트가 제품 사진은 마음에 들어 하지만 주방 카운터를 카페 테이블로 바꾸고 싶어 한다고 상상해 보세요. 가장 어려운 부분은 원본 제품을 온전히 유지하는 일입니다. 조명이 아무리 아름다워도 컵 손잡이가 달라졌다면 편집에 실패한 것입니다.
 
-키워드: Uni-1 model, Uni-1 tutorial.
+[Luma가 설명하는 Uni-1](https://lumalabs.ai/uni-1)은 시각 정보를 해석하고 이미지를 생성할 수 있는 멀티모달 모델입니다. 이 조합을 손쉽게 탐색하는 방법은 검증할 수 있는 하나의 변경 사항과 하나의 참조 이미지를 함께 제공하는 것입니다.
 
-게시일: 2026-03-24
+## 브리프를 세 부분으로 작성하기
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+편집 권한이 있는 사진을 사용하세요. 림 근처의 작은 흠집처럼 비대칭적인 세부 요소가 있는 머그잔을 선택하세요. 독특한 표시가 있으면 변경 사항을 더 쉽게 감지할 수 있습니다.
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> 출처: 내 사진 속의 머그잔. 흠집진 림, 오른쪽 손잡이, 카메라 각도, 원본 크롭을 유지하세요. 카운트탑을 다크 월넛으로 교체하세요. 바닥의 그림자를 새 표면에 맞춰주세요.
 
-## 1. Uni-1 핵심 기능
+첫 번째 문장은 대상을 지정합니다. 두 번째 문장은 제약 조건을 명시합니다. 마지막 두 문장은 변경 가능한 사항을 설명합니다. 표면 교체가 작동할 때까지 복잡한 조명 지시사항은 건너뛰세요.
 
-- 세부 묘사가 안정적이고 피사체 일관성이 높습니다.
-- 초안부터 최종 결과까지 반복 최적화가 쉽습니다.
-- 이커머스, 블로그, 소셜 콘텐츠에 적합합니다.
+## 추가 요청 전에 결과 확인하기
 
-## 2. 실전 프롬프트 기법
+동일한 줌 레벨에서 실루엣, 림, 그리고 접촉 그림자를 비교하세요. 머그잔이 변경되었다면, 더 엄격한 지침으로 원본부터 다시 시도하세요. 머그잔은 정확하지만 떠 있는 것처럼 보인다면, 다음 요청에서 접촉과 그림자에 집중하세요. 원본과 승인된 편집본 모두 저장하세요.
 
-- 구조: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 테스트 후 구도와 색을 고정하세요.
-- 배치 생성 시 스타일 키워드를 고정하세요.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 활용 시나리오
-
-| 항목 | Uni-1 성능 | 권장사항 |
-|---|---|---|
-| 디테일 | 텍스처와 경계가 선명함 | 재질 지정 후 조명/카메라 추가 |
-| 일관성 | 배치 결과의 톤이 안정적 | 스타일 키워드 고정, 변수 최소화 |
-| 상업 적합 | 커버/전환형 이미지에 강함 | 시나리오별 비율/구도 프리셋 |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. 테스트 결론
-
-테스트 결과 Uni-1은 상업 이미지 제작에서 높은 안정성과 제어력을 보였습니다.
-
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+여러 참조 이미지를 사용하는 경우, [각 이미지별로 별도의 지침을 사용하세요](/ko/uni1-transformer-reshapes-image-generation/).

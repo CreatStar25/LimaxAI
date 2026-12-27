@@ -1,49 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 aydınlatma istemleri: aynı portreyi üç farklı şekilde deneyin"
+description: "Sabit bir portre brifiyle yumuşak gün ışığını, sert yan ışığı ve yansıyan rengi karşılaştırın. Gözlerde, gölgelerde ve ten tonlarında nelere dikkat edeceğinizi öğrenin."
+tags: ["Portre ışığı", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu makale Uni-1 modeli ve Uni-1 eğitim akışına odaklanır; model özellikleri, pratik istem teknikleri ve SEO dostu yapıda üretim senaryolarını kapsar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Aynı ifade korunsaydı bile ışık, bir portrenin nasıl algılandığını değiştirir. Kapağa hangi yönün uygun olduğunu bulmak için kareyi ve konuyu sabit tutun ve yalnızca tek bir aydınlatma talimatını değiştirin.
 
-Yayın tarihi: 2026-03-24
+## Nötr bir brifle başlayın
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+> Gri önlıklı, seramik atölyesinde kameraya dönük duran yetişkin bir seramikçinin baş ve omuz portresi. Göz hizasından çekim, doğal ten dokusu, sade arka plan. Başın üstünde boşluk bırakın.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+Aynı kişiyi karşılaştırmanız gerekiyorsa tüm süreçte aynı yetkili portre referansını kullanın. Referans olmadan yüz hatlarındaki değişimler karşılaştırmayı bozabilir.
 
-## 1. Uni-1’in temel özellikleri
+## Yalnızca tek bir aydınlatma satırı ekleyin
 
-- Güçlü detay işleme ve kararlı özne tutarlılığı.
-- Taslaktan nihai görüntüye çok turlu istem iyileştirmesi.
-- E-ticaret kahraman görselleri, sosyal içerikler ve eğitim görselleri için uygundur.
+- **Pencere ışığı.** "Büyük kuzey cephe pencere, tülbent perde, çene altında yumuşak gölge." Yanaklar boyunca kademeli bir geçiş ve her iki gözde ayrıntı arayın.
+- **Sert yan ışık.** "Kameranın solundan alçak güneş, duvarda keskin gölge." Burun gölgesinin uzakta kalan göze ulaşıp ifadesi gizleyip gizlemediğini kontrol edin.
+- **Yansıyan renk.** "Nötr tavan ışığı, kare dışındaki sırlı bir vazodan hafif mavi yansıma." Göz aklarına bakın. Baskın bir mavi tonlama, yansımayı azaltmanız gerektiğinin işareti olabilir.
 
-## 2. Pratik istem teknikleri
+## Kapağı seçin
 
-- İstem formülü: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, sonra kompozisyon ve renk stratejisini kilitleyin.
-- Toplu üretimde stil anahtar kelimelerini sabit tutun.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kullanım senaryoları ve seçim önerileri
-
-| Boyut | Uni-1 performansı | Pratik öneri |
-|---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve temiz kenarlar | Önce malzemeyi tanımlayın, sonra ışık ve kamera dilini ekleyin |
-| Stil tutarlılığı | Partiler arası tutarlı ton | Stil terimlerini kilitleyin, yalnızca değişken öğeleri yineleyin |
-| Ticari uygunluk | Kapak ve dönüşüm görselleri için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Sonuç
-
-Pratik testlerde Uni-1, ticari görseller için güçlü kontrol ve kararlı kalite sunar. Tek bir çalışma alanında hızlı model değişimi ve üretim istiyorsanız LimaxAI doğrudan bir seçenektir.
-
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Üç kırpmayı son boyutlarına getirin ve aynı manşeti üzerine yerleştirin. Yüz ile başlığın birlikte kolay okunduğu kareyi seçin. Tam aydınlatma satırına dair notlar tutun; böylece [uyumlu bir seri](/tr/uni1-real-challenger-to-nano-banana-dominance/) için yeniden kullanabilirsiniz.

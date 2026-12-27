@@ -1,49 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Prompts de iluminare Uni-1: testează același portret în trei variante"
+description: "Folosește un brief fix pentru portret ca să compari lumina de zi difuză, lumina tare laterală și culoarea reflectată. Învață ce să verifici la ochi, umbre și tonurile pielii."
+tags: ["Iluminarea portretului", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest articol se concentrează pe modelul Uni-1 și fluxul tutorialului Uni-1, acoperind caracteristicile modelului, tehnici practice de prompt și scenarii de producție într-o structură prietenoasă SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+Iluminarea schimbă modul în care se citește un portret, chiar dacă expresia rămâne aceeași. Ca să afli ce direcție se potrivește unei coperte, păstrează cadrul și subiectul constante și modifică o singură instrucțiune de iluminare.
 
-Publicat: 2026-03-24
+## Începe cu un brief neutru
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+> Portret bust al unui olar adult în șorț gri, care privește spre cameră într-un atelier de ceramică. Cadru la nivelul ochilor, textură naturală a pielii, fundal neîncărcat. Lasă spațiu deasupra capului.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+Folosește aceeași referință de portret autorizată pe tot parcursul testului dacă vrei să compari același om. Fără o referință, modificările trăsăturilor faciale pot distorsiona comparația.
 
-## 1. Caracteristici principale Uni-1
+## Adaugă doar o linie de iluminare
 
-- Randare puternică a detaliilor și consistență stabilă a subiectului.
-- Suportă rafinarea promptului în mai multe runde, de la schiță la imaginea finală.
-- Potrivit pentru imagini hero e-commerce, creativuri sociale și vizuale tutorial.
+- **Lumina de fereastră.** „Fereastră mare orientată spre nord, storuri subțiri, umbră moale sub bărbie.” Uită-te la o tranziție treptată pe obrajii și la prezența detaliului în ambii ochi.
+- **Lumină tare laterală.** „Soare jos din stânga camerei, umbră netedă pe perete.” Verifică dacă umbra nasului ajunge la ochiul aflat mai departe și îi ascunde expresia.
+- **Culoare reflectată.** „Lumină neutră de sus, o reflexie albastruie slabă de la un vas smălțuit sub cadrul imaginii.” Inspectează albul ochilor. O nuanță albastră dominantă e un motiv să reduci reflexia.
 
-## 2. Tehnici practice de prompt
+## Alege coperta
 
-- Formulă prompt: subiect + scenă + stil + lumină + cameră + calitate.
-- Rulează mai întâi schițe cu cost redus, apoi fixează compoziția și strategia de culoare.
-- Păstrează cuvintele cheie de stil stabile pentru generare în lot.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de utilizare și recomandări
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
-|---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini curate | Definește mai întâi materialul, apoi adaugă lumina și limbajul camerei |
-| Consistență stil | Ton consistent între loturi | Blochează termenii de stil și iterează doar elementele variabile |
-| Potrivire comercială | Potrivit pentru copertă și vizuale de conversie | Preset raport și compoziție pe scenariu |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Verdict final
-
-În teste practice, Uni-1 arată o controlabilitate puternică și o calitate stabilă pentru vizuale comerciale. Dacă vrei un singur spațiu de lucru pentru comutarea rapidă a modelelor și producție, LimaxAI este o opțiune directă.
-
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Așază cele trei decupaje la mărimea finală și suprapune același titlu. Alege cadrul în care fața și titlul se citesc ușor împreună. Păstrează notițe despre linia exactă de iluminare ca s-o poți refolosi pentru [o serie coordonată](/ro/uni1-real-challenger-to-nano-banana-dominance/).

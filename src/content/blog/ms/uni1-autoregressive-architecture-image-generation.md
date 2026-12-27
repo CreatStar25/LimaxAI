@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation"
-description: "Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation: panduan praktikal ciri Uni-1, aliran prompt dan senario pengeluaran."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Apa maksud penjanaan autoregresif dalam Luma Uni-1"
+description: "Panduan bahasa mudah tentang urutan, konteks dan suntingan imej dalam Uni-1, dengan contoh meja yang membezakan reka bentuk model daripada hasil yang kelihatan."
+tags: ["Model autoregresif", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-9.png"
 lang: "ms"
+updatedDate: "2026-12-27"
 ---
-Panduan Uni-1 yang ditulis semula ini menerangkan seni bina, prompting praktikal, kekuatan, dan senario pengeluaran dalam format jelas mesra SEO.
 
-Kata kunci: model Uni-1, tutorial Uni-1.
+Apabila anda meminta buku merah di bawah cawan biru, perkataan "di bawah" melakukan kerja yang sama pentingnya dengan nama warna. Ia menentukan suatu hubungan yang mesti ditunjukkan dalam hasil output.
 
-Diterbitkan: 2026-03-24
+## Maksud istilah teknikal
 
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+[Penerangan teknikal Luma](https://lumalabs.ai/uni-1/tech-specs) mengenal pasti reka bentuk autoregresif. Dalam istilah yang dipermudahkan, setiap elemen seterusnya diramalkan menggunakan konteks yang tersedia lebih awal dalam urutan. Konteks ini boleh merangkumi perwakilan kedua-dua bahasa dan gambar.
 
-![Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-9.png)
+Analogi teks boleh membantu. Selepas "cawan itu berada di atas," beberapa pengakhiran masih mungkin. Memberikan sistem sebuah foto buku merah tertentu menambah maklumat tentang objek yang anda maksudkan. Analogi ini tidak menentukan susunan piksel individu yang muncul.
 
-## 1. Keupayaan teras dan kekuatan teknikal Uni-1
+## Cuba ujian hubungan
 
-- Uni-1 memberi kawalan perincian kukuh dan konsistensi subjek yang boleh dipercayai untuk visual menuntut.
-- Pemodelan semantik berasaskan Transformer meningkatkan koherensi struktur dalam komposisi kompleks.
-- Sesuai untuk kulit buku, hero e-dagang, aset sosial, dan visual tutorial.
+> Letakkan cawan seramik biru di atas buku merah yang tertutup. Tepi hadapan buku itu harus menutup sebahagian kecil pensel kuning yang terletak di belakangnya.
 
-## 2. Alur kerja prompt dan petua praktikal
+Lukis pandangan sisi di atas kertas terlebih dahulu. Objek manakah yang menyokong cawan? Tepi manakah yang harus hilang? Sekarang tukar sahaja perkataan "di belakang" kepada "di hadapan" dan periksa pensel itu.
 
-- Prompt berstruktur: subjek + adegan + gaya + pencahayaan + kamera + kualiti.
-- Mulakan dengan draf kos rendah, kemudian kunci komposisi dan palet untuk output kelompok.
-- Kekalkan kata kunci gaya dan kurangkan pengubah yang mengganggu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Senario perniagaan dan pemilihan model
-
-| Dimensi | Prestasi Uni-1 | Cadangan praktikal |
-|---|---|---|
-| Kualiti perincian | Hierarki tekstur jelas dan tepi stabil | Tentukan bahan dahulu, kemudian cahaya dan kamera |
-| Konsistensi gaya | Konsistensi lebih tinggi merentas kelompok | Kunci kata gaya dan laraskan sedikit pembolehubah |
-| Kesesuaian komersial | Kuat untuk visual penukaran | Tetapkan nisbah dan komposisi mengikut senario |
-
-![Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-9.png)
-
-## 4. Rumusan: cara mendapat keputusan Uni-1 yang stabil
-
-Dalam ujian praktikal, Uni-1 menghasilkan kualiti penjanaan yang terkawal, stabil, dan skala besar. Untuk menukar model dengan pantas dalam satu ruang kerja dan mengoptimumkan berterusan, gunakan LimaxAI secara langsung.
-
-**[👉 Mula mencipta sekarang](https://www.limaxai.com/)**
+Jika pensel itu langsung tidak bergerak, anda telah mempelajari sesuatu tentang permintaan tersebut. Sepasang imej semata-mata tidak dapat mendedahkan perwakilan dalaman atau membuktikan sebab kegagalannya. Untuk ujian yang berbeza, [tetapkan peranan kepada dua rujukan](/ms/uni1-transformer-reshapes-image-generation/).

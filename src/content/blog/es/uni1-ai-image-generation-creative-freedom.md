@@ -1,50 +1,25 @@
 ---
-title: "Seleccion Midjourney · Uni-1 Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Seleccion Midjourney · Uni-1 Uni-1 Is Here: AI Image Generation for Creative Freedom: guía práctica sobre funciones de Uni-1, flujo de prompts y escenarios de producción."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Convierte un boceto rápido en un diseño de póster con Uni-1"
+description: "Define la estructura de un póster antes de elegir su estilo de ilustración. Usa tres formas simples para reservar el espacio del titular y mantener el sujeto lejos del recorte."
+tags: ["Diseño de carteles", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "es"
+updatedDate: "2026-12-27"
 ---
 
-Este articulo sobre Uni-1 modelo y Uni-1 tutorial resume funciones clave, tecnicas de prompt y escenarios reales con estructura SEO.
+Dibuja un rectángulo para el titular, un óvalo para el sujeto y una línea para el horizonte. Un boceto tan sencillo te permite evaluar la composición antes de invertir tiempo en los detalles de superficie.
 
-Palabras clave: Uni-1 model, Uni-1 tutorial.
+## Crea una referencia de diseño
 
-Publicado: 2026-03-24
+Para un póster vertical de mercado, sombrea ligeramente el cuarto superior para marcar el área del título. Coloca el óvalo en la parte inferior derecha y traza el horizonte detrás de él. Guarda una copia limpia sin flechas ni notas escritas, ya que esas marcas pueden aparecer en la imagen.
 
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+> Usa el boceto solo para la colocación. Convierte el óvalo en una cesta de peras sobre un puesto de madera. Deja el cuarto superior como una pared lisa de color crema. Usa formas de papel recortado y dos tintas. No incluyas ningún texto.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+## Corrige el diseño por orden
 
-## 1. Caracteristicas clave de Uni-1
+1. Superpón el boceto con opacidad reducida. Si la cesta cruza el área del título, baja su borde superior por debajo del límite antes de cambiar los colores.
+2. Si el horizonte atraviesa la fruta, pide que el borde del puesto desaparezca detrás de la cesta.
+3. Cuando el diseño funcione, añade el titular como texto editable en tu herramienta de diseño. Compruébalo con el nombre de lugar más largo que esperes imprimir.
 
-- Detalle visual estable y buena coherencia de sujeto.
-- Permite iteraciones de prompt desde borrador hasta version final.
-- Apto para e-commerce, blog y contenidos sociales.
-
-## 2. Tecnicas de uso y prompts
-
-- Estructura: sujeto + escena + estilo + luz + camara + calidad.
-- Primero prueba rapida, luego fija composicion y color.
-- Mantener palabras de estilo para lotes consistentes.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Escenarios recomendados
-
-| Dimension | Rendimiento Uni-1 | Sugerencia |
-|---|---|---|
-| Detalle | Textura clara y bordes limpios | Define material y luego luz/camara |
-| Consistencia | Resultados estables por lote | Bloquea estilo y cambia solo variables |
-| Comercial | Bueno para portada y conversion | Preajusta ratio y composicion |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Conclusion de la prueba
-
-En pruebas reales, Uni-1 destaca por control y estabilidad para imagen comercial.
-
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Conserva el boceto aprobado para otros recortes. Un póster cuadrado necesita su propio bloque de título. Consulta [cómo probar varios tamaños de salida](/es/new-model-that-can-rival-nanobanana/).

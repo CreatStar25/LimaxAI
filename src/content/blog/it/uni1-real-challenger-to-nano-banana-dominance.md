@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance — guida pratica a funzionalità Uni-1, workflow dei prompt e scenari di produzione."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: test di coerenza su una serie di personaggi"
+description: "Crea un character sheet a tre scene e individua quali tratti variano al cambiare di posa, inquadratura e illuminazione tra le illustrazioni."
+tags: ["Coerenza dei personaggi", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "it"
+updatedDate: "2026-12-27"
 ---
-Questa guida Uni-1 riscritta spiega architettura, prompting pratico, punti di forza e scenari di produzione in un formato chiaro e orientato alla SEO.
 
-Parole chiave: modello Uni-1, tutorial Uni-1.
+Un personaggio può risultare convincente su ogni pagina eppure dare l'impressione di essere tre persone diverse quando le pagine vengono messe a confronto. Prepara una scheda di continuità prima di scegliere un editor per una serie.
 
-Pubblicato: 2026-03-24
+## Defini tre punti di riferimento
 
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Disegna un corriere adulto originale con una spilla argentata a forma di mezzaluna, una tracolla verde sul fianco sinistro e una striscia bianca sulla manica destra. Indica sinistra e destra dal punto di vista del corriere. Fornisci lo stesso disegno a ogni esecuzione quando è disponibile un input di riferimento.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## Cambia una condizione per pannello
 
-## 1. Capacità chiave e punti di forza tecnici di Uni-1
+1. **Vista frontale in pieno giorno.** Stabilisci la base di riferimento. Verifica la forma della spilla e il lato della tracolla.
+2. **Vista di tre quarti in pieno giorno.** Gira il corriere verso una porta d'ingresso. Attenzione a una striscia speculare. Una manica nascosta dovrebbe essere segnalata come non osservabile.
+3. **Stessa vista al tramonto.** Mantieni la posa e introduce un'illuminazione stradale calda. La borsa può apparire più scura pur restando riconoscibilmente verde.
 
-- Uni-1 offre forte controllo dei dettagli e coerenza affidabile del soggetto su visual impegnativi.
-- Il modeling semantico basato su Transformer migliora la coerenza strutturale nelle composizioni complesse.
-- Adatto a copertine, hero e-commerce, asset social e visual tutorial.
+Stampa o visualizza i pannelli alla dimensione che i lettori utilizzeranno. Segna ogni punto di riferimento come presente, modificato o nascosto. Conta solo i riferimenti visibili quando confronti i due editor. Conserva la scheda originale come riferimento per le revisioni, così che un errore iniziale non diventi parte del personaggio.
 
-## 2. Flusso di prompt e suggerimenti pratici
-
-- Prompt strutturato: soggetto + scena + stile + luce + camera + qualità.
-- Prima bozze a basso costo, poi blocca composizione e palette per output in batch.
-- Mantieni fisse le parole chiave di stile e riduci i modificatori rumorosi.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenari business e scelta del modello
-
-| Dimensione | Prestazioni Uni-1 | Consiglio pratico |
-|---|---|---|
-| Qualità del dettaglio | Gerarchia texture chiara e bordi stabili | Definisci prima i materiali, poi luce e camera |
-| Coerenza di stile | Maggiore coerenza tra batch | Blocca le keyword di stile e modifica poche variabili |
-| Idoneità commerciale | Ottima per visual di conversione | Imposta proporzioni e composizione per scenario |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Conclusione: come ottenere risultati stabili con Uni-1
-
-Nei test pratici Uni-1 offre qualità di generazione controllabile, stabile e scalabile. Per passare rapidamente tra modelli in un unico workspace e ottimizzare in continuo, usa LimaxAI direttamente.
-
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Usa [l'esercizio sull'illuminazione dei ritratti](/it/uni1-aesthetic-rising-star-prompt-test/) per isolare le derive di colore.

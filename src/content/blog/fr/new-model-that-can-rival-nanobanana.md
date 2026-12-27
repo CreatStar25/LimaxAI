@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana : guide pratique des fonctionnalités Uni-1, du workflow de prompts et des scénarios de production."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Compare Uni-1 et Nano Banana sur trois formats publicitaires"
+description: "Testez une vignette carrée, une bannière large et un story vertical à partir d'un seul brief. Suivez le recadrage, l'espace réservé au titre et le nombre de mises en page prêtes à être livrées."
+tags: ["Formats publicitaires", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "fr"
+updatedDate: "2026-12-27"
 ---
-Ce guide Uni-1 réécrit explique l’architecture, le prompting pratique, les atouts et les scénarios de production dans un format clair et orienté SEO.
 
-Mots-clés : modèle Uni-1, tutoriel Uni-1.
+Un graphiste publicitaire peut avoir besoin de trois mises en page exploitables à partir d'un seul concept. Une belle image carrée peut vite devenir coûteuse si les deux autres formats doivent être reconstruits de zéro.
 
-Publié le : 2026-03-24
+## Préparer une scène maîtresse
 
-**[👉 Commencez à créer maintenant](https://www.limaxai.com/)**
+Utilisez une photo validée d'un vélo rouge devant un mur pâle. Identifiez les éléments qui doivent survivre à chaque recadrage : les deux roues, les poignées du guidon et la couleur du cadre. Fournissez l'original à chaque éditeur pour chaque format.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Capacités clés et atouts techniques d’Uni-1
-
-- Uni-1 offre un contrôle fin des détails et une cohérence de sujet fiable sur des visuels exigeants.
-- La modélisation sémantique par Transformer améliore la cohérence structurelle dans les compositions complexes.
-- Idéal pour les couvertures, visuels e-commerce, contenus sociaux et visuels tutoriels.
-
-## 2. Flux de prompts et conseils pratiques
-
-- Prompt structuré : sujet + scène + style + lumière + caméra + qualité.
-- Commencez par des brouillons peu coûteux, puis verrouillez composition et palette pour le lot.
-- Fixez les mots-clés de style et réduisez les modificateurs parasites.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Cas d’usage business et choix du modèle
-
-| Dimension | Performance Uni-1 | Conseil |
+| Emplacement | Consigne à ajouter au brief | Motif de rejet fréquent |
 |---|---|---|
-| Qualité de détail | Hiérarchie de textures nette et bords stables | Définissez d’abord les matériaux, puis lumière et caméra |
-| Cohérence de style | Meilleure cohérence entre lots | Verrouillez les termes de style et ne variez que quelques paramètres |
-| Pertinence commerciale | Très adapté aux visuels de conversion | Prédéfinissez ratio et composition par scénario |
+| Vignette carrée | Centrer le vélo et inclure les deux pneus | Une roue touche le bord du cadre |
+| Bannière large | Placer le vélo à droite et prolonger le mur vers la gauche | De nouveaux objets envahissent la zone du titre |
+| Story vertical | Garder le vélo sous le centre et prolonger le mur au-dessus | Le cadre est étiré pour combler la hauteur |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Évaluer les fichiers livrés
 
-## 4. Conclusion : obtenir des résultats stables avec Uni-1
+Exportez chaque résultat, puis intégrez-le dans le modèle publicitaire réel. Ajoutez le titre le plus long et vérifiez les contrôles de la plateforme sur le story. Si un ratio demandé est indisponible, notez le recadrage manuel comme étape supplémentaire.
 
-Dans les tests, Uni-1 offre une qualité de génération maîtrisable, stable et scalable. Pour changer rapidement de modèle dans un même espace et optimiser en continu, utilisez LimaxAI directement.
+Comptez les formats qui passent sans correction. En cas d'égalité, comparez les minutes consacrées à réparer les mises en page restantes. Une bannière impeccable peut tout de même rester un mauvais choix pour une équipe qui publie les trois formats chaque jour.
 
-**[👉 Commencez à créer maintenant](https://www.limaxai.com/)**
+Pour une référence de composition réutilisable, commencez par [un croquis à trois formats](/fr/uni1-ai-image-generation-creative-freedom/).

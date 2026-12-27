@@ -1,50 +1,27 @@
 ---
-title: "Uni-1検証 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Uni-1検証 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — Uni-1 の機能、プロンプト手順、実運用シナリオを解説する実践ガイド。"
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Luma Uni-1 とは？画像編集のための最初のブリーフ"
+description: "画像編集で守るべき要素を、再利用可能なプロダクト写真ブリーフとして、元画像・変更したい点・維持すべきディテールに分けて考える方法を紹介します。"
+tags: ["画像編集", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "ja"
+updatedDate: "2026-12-27"
 ---
 
-本記事はUni-1モデルとUni-1チュートリアルを軸に、機能特性・プロンプト運用・実務シーンをSEO構成で解説します。
+クライアントから「この製品写真は好きだけど、キッチンのカウンターをカフェのテーブルに変えてほしい」という依頼があったとします。難しいのは、元の製品をそのまま保つことです。美しい光が当たったカップなのに取手の形が変わってしまったら、それは編集の失敗です。
 
-キーワード: Uni-1 model, Uni-1 tutorial.
+[Luma は Uni-1](https://lumalabs.ai/uni-1) を、視覚情報を解釈して画像を生成できるマルチモーダルモデルだと説明しています。この組み合わせを試す簡単な方法は、参照画像を1枚与え、検証できる変更を1つだけ依頼することです。
 
-公開日：2026-03-24
+## ブリーフは3つのパートで書く
 
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+編集の許可を得ている写真を使いましょう。縁に小さなかけらが取れた傷のような、左右非対称のディテールがあるマグカップを選んでください。目印となる特徴があると、変更点を見分けやすくなります。
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> 元画像：私の写真写っているマグカップ。縁のかけら、右側にある取手、カメラアングル、元の切り抜きはそのままキープ。カウンターをダークウォールナットに置き換えて。底の下の影を新しい表面に合わせて。
 
-## 1. Uni-1の主要機能
+1文目は被写体を指定します。2文目は制約を明記します。最後の2文が、変更してよい箇所を説明しています。表面の置き換えがうまくいくまでは、凝った照明の指示は省略しましょう。
 
-- 高いディテール再現と被写体の安定性。
-- 下書きから完成まで段階的にプロンプト改善が可能。
-- EC、ブログ、SNS用ビジュアルに適合。
+## 次の依頼を追加する前に確認する
 
-## 2. 実践プロンプト運用
+同じ拡大率で、輪郭・縁・接地点の影を比較します。マグカップが変わってしまった場合は、より具体的な指示で元画像からやり直します。マグカップは正しいが浮いて見える場合は、次の依頼を接地感と影に絞ります。元画像と承認した編集結果の両方を保存しておきましょう。
 
-- 構成：被写体 + シーン + スタイル + 光 + カメラ + 品質。
-- 先に低コスト試作し、構図と色を固定。
-- 量産時はスタイル語を固定して一貫性を確保。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 活用シーンと選定
-
-| 評価軸 | Uni-1の傾向 | 実務アドバイス |
-|---|---|---|
-| ディテール | 質感が明確で輪郭が安定 | 素材指定の後に光とレンズを追加 |
-| 一貫性 | 同条件で結果が揃いやすい | スタイル語を固定し変数を絞る |
-| 商用適合 | カバー/販促画像に向く | 用途ごとに比率と構図を事前設定 |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. 検証まとめ
-
-実測ではUni-1は商用ビジュアルで安定した品質と操作性を示しました。
-
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+参照画像が複数ある場合は、[画像ごとに別の指示を使う](/ja/uni1-transformer-reshapes-image-generation/)のがおすすめです。

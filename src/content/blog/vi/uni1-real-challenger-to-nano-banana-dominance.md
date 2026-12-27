@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance — hướng dẫn thực hành về tính năng Uni-1, quy trình prompt và kịch bản sản xuất."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 so với Nano Banana: kiểm tra độ nhất quán trong một loạt nhân vật"
+description: "Tạo bảng nhân vật ba cảnh và theo dõi những đặc điểm bị lệch khi tư thế, khung hình và ánh sáng thay đổi giữa các hình minh họa."
+tags: ["Tính nhất quán của nhân vật", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "vi"
+updatedDate: "2026-12-27"
 ---
-Hướng dẫn Uni-1 được viết lại này giải thích kiến trúc, prompting thực tế, điểm mạnh và kịch bản sản xuất theo cấu trúc rõ ràng, thân thiện SEO.
 
-Từ khóa: mô hình Uni-1, hướng dẫn Uni-1.
+Một nhân vật có thể trông thuyết phục trên từng trang nhưng vẫn giống ba người khác nhau khi đặt các trang cạnh nhau. Hãy lập một bảng liên tục (continuity sheet) trước khi chọn công cụ chỉnh sửa cho một loạt tác phẩm.
 
-Đăng: 2026-03-24
+## Xác định ba điểm neo
 
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Vẽ phác một người giao hàng trưởng thành gốc, với chiếc ghim bạc hình lưỡi liềm, túi xách màu xanh lá đeo bên hông trái và một sọc trắng trên tay áo phải. Xác định trái và phải theo góc nhìn của người giao hàng. Cung cấp cùng một hình vẽ cho mỗi lần chạy khi có đầu vào tham chiếu.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## Thay đổi một điều kiện mỗi khung
 
-## 1. Năng lực cốt lõi và điểm mạnh kỹ thuật của Uni-1
+1. **Góc nhìn chính diện dưới ánh sáng ban ngày.** Thiết lập mốc ban đầu. Kiểm tra hình dạng chiếc ghim và bên đeo của chiếc túi.
+2. **Góc nhìn ba phần tư dưới ánh sáng ban ngày.** Cho người giao hàng quay về phía một khung cửa. Chú ý xem sọc có bị lật bên không. Một tay áo bị che nên được đánh dấu là không quan sát được.
+3. **Cùng góc nhìn vào lúc chạng vạng.** Giữ nguyên tư thế và bổ sung ánh đèn đường ấm. Chiếc túi có thể trông sẫm hơn nhưng vẫn nhận ra được là màu xanh lá.
 
-- Uni-1 cho khả năng kiểm soát chi tiết mạnh và nhất quán chủ thể đáng tin trên hình ảnh khó.
-- Mô hình ngữ nghĩa Transformer cải thiện tính nhất quán cấu trúc trong bố cục phức tạp.
-- Phù hợp bìa, hero thương mại điện tử, tài sản mạng xã hội và hình minh họa hướng dẫn.
+In hoặc hiển thị các khung ở kích thước mà người đọc sẽ thực sự thấy. Đánh dấu mỗi điểm neo là có mặt, đã thay đổi hoặc bị che. Chỉ đếm các điểm neo nhìn thấy được khi so sánh hai công cụ chỉnh sửa. Giữ lại bảng gốc làm tài liệu tham chiếu cho các bản chỉnh sửa, để một sai sót sớm không trở thành một phần của nhân vật.
 
-## 2. Quy trình prompt và mẹo thực tế
-
-- Prompt có cấu trúc: chủ thể + cảnh + phong cách + ánh sáng + máy ảnh + chất lượng.
-- Bắt đầu bằng bản nháp chi phí thấp, sau đó khóa bố cục và bảng màu cho đầu ra hàng loạt.
-- Giữ cố định từ khóa phong cách và giảm bớt từ bổ trợ gây nhiễu.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kịch cảnh kinh doanh và lựa chọn mô hình
-
-| Tiêu chí | Hiệu năng Uni-1 | Gợi ý thực tế |
-|---|---|---|
-| Chất lượng chi tiết | Phân cấp chất liệu rõ và cạnh ổn định | Xác định vật liệu trước, sau đó ánh sáng và máy ảnh |
-| Nhất quán phong cách | Nhất quán cao hơn giữa các lô | Khóa từ khóa phong cách và chỉ chỉnh vài biến |
-| Phù hợp thương mại | Mạnh cho hình ảnh chuyển đổi | Đặt trước tỷ lệ và bố cục theo kịch bản |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Kết luận: cách có kết quả Uni-1 ổn định
-
-Trong thử nghiệm thực tế, Uni-1 mang lại chất lượng sinh có thể kiểm soát, ổn định và mở rộng. Để chuyển nhanh giữa các mô hình trong một không gian làm việc và tối ưu liên tục, hãy dùng trực tiếp LimaxAI.
-
-**[👉 Bắt đầu tạo ngay](https://www.limaxai.com/)**
+Dùng [bài tập ánh sáng chân dung](/vi/uni1-aesthetic-rising-star-prompt-test/) để cô lập hiện tượng lệch màu.

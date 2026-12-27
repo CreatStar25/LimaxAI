@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — Uni-1 の機能、プロンプト手順、実運用シナリオを解説する実践ガイド。"
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 で2枚の参照画像に異なる役割を与える"
+description: "いすの写真と生地サンプルを組み合わせ、形状と質感を分ける指示を書く。シルエットと素材のスケールの変化を診断する。"
+tags: ["参照画像", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "ja"
+updatedDate: "2026-12-27"
 ---
-この書き直し版 Uni-1 ガイドは、アーキテクチャ、実践的なプロンプト、強み、制作シーンを SEO を意識した明快な構成で解説します。
 
-キーワード: Uni-1 モデル、Uni-1 チュートリアル。
+無垢材の木製いすを参照 A として、織り生地のクローズアップを参照 B として使う。狙いは、いすの外観を保ちながら座面を張り替えることだ。
 
-公開日: 2026-03-24
+[Luma の技術概要](https://lumalabs.ai/uni-1/tech-specs)は、画像とテキスト情報を一緒に処理するトランスフォーマーについて説明している。実務的なブリーフにするには、各入力の目的を明示する。作業を始める前に、選んだインターフェースが複数の参照を受け付けるか確認しておこう。
 
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+## 各参照が何を制御するかをエディターに伝える
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> 画像 A はいすの形状、カメラアングル、脚部、木目の仕上げを制御する。画像 B は座面クッションだけに使う織りの柄と色を提供する。背もたれは無垢材のままにする。生地のパターンは座面に約6回分繰り返すように収める。
 
-## 1. Uni-1 の中核性能と技術的強み
+## 結果を診断する
 
-- Uni-1 は高負荷のビジュアルでも細部制御と被写体の一貫性に優れます。
-- Transformer による意味モデリングが複雑な構図の構造的まとまりを高めます。
-- カバー、e コマースヒーロー、SNS アセット、チュートリアル向けに適しています。
+- **生地が脚部まで広がってしまう。** B を、家具の縁がない平らなスウォッチにトリミングし直し、座面限定の制約を繰り返す。
+- **背もたれの形状が変わってしまう。** 先に A だけで、無地のクッションを付けてみる。形状がすでにずれているなら、B を追加する前に元画像のフレーミングを直す。
+- **パターンが大きすぎる。** 複数回の繰り返しを示せるスウォッチを使い、クッション上に必要な繰り返し回数を明記する。
 
-## 2. プロンプトの流れと実践ヒント
-
-- 構造化プロンプト: 被写体 + シーン + スタイル + 光 + カメラ + 品質。
-- まず低コストの下書きを出し、続けて構図と配色を固定してバッチ出力。
-- スタイル語を固定し、ノイズになる修飾語を減らします。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. ビジネスシーンとモデル選定
-
-| 観点 | Uni-1 の性能 | 実践アドバイス |
-|---|---|---|
-| ディテール | 質感の階層が明瞭でエッジも安定 | 先に素材を決め、光とカメラを足す |
-| スタイル一貫性 | バッチ間の一貫性が高い | スタイル語をロックし変数は少数に |
-| 商用適性 | コンバージョン向けに強い | シーンごとに比率と構図をプリセット |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. まとめ: 安定した Uni-1 結果を得るには
-
-実テストでは Uni-1 は制御しやすく安定したスケーラブルな画質を提供します。単一ワークスペースで素早くモデルを切り替えて最適化したい場合は LimaxAI を直接どうぞ。
-
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+参照の順序はブリーフと一緒に保存しておこう。ラベルを変えずにファイルだけ差し替えると、次の実行結果の解釈が難しくなる。よりシンプルな出費から始めたいなら、[1枚の参照と1つの表面変更](/ja/luma-uni1-paradigm-revolution/)を試してみてほしい。

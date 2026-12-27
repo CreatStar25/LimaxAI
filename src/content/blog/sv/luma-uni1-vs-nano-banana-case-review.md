@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — praktisk guide till Uni-1-funktioner, promptflöde och produktionsscenarier."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana för produktbilder: en jämförelsetest sida vid sida"
+description: "Jämför två bildredigerare med ett enda flaskfoto. Kontrollera etikettåtergivning, siluett och kontaktskuggor innan du väljer en bild till e-handeln."
+tags: ["Produktfotografi", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "sv"
+updatedDate: "2026-12-27"
 ---
-Den här artikeln fokuserar på Uni-1-modellen och Uni-1-tutorialarbetsflödet, med modellfunktioner, praktiska prompttekniker och produktionsscenarier i en SEO-vänlig struktur.
 
-Nyckelord: Uni-1-modell, Uni-1-tutorial.
+En produktbild har två uppgifter. Den måste se attraktiv ut i miniatyrstorlek och visa rätt artikel när en kund zoomar in. Använd detta testschema för att jämföra Uni-1 och Nano Banana på samma uppgift. Det innehåller ingen uppmätt vinnare.
 
-Publicerad: 2026-03-24
+## Gör upp jämförelsen
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Fotografera en flask med en synlig kapsmikt och en kort, läsbar etikett. Använd samma källfil, bildformat och prompt i båda redigerarna. Anteckn exakt vilka modellvarianter, datum och exportstorlekar du använder. Stäng av automatisk promptförbättring där det går, och dokumentera om du inte kan göra det.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Placera denna flask på ljust kalksten under mjukt fönsterljus från vänster. Håll locket, flaskformen, etiketten och all text opåverkad. Visa hela basen och en kort skugga som kastas åt höger.
 
-## 1. Kärnfunktioner i Uni-1
+## Poängsätt varje export
 
-- Stark detaljåtergivning och stabil subjektkonsistens.
-- Stöd för fleromgångsförfining av prompt från utkast till slutbild.
-- Lämplig för e-handelshero, sociala kreativa och tutorialvisuals.
+| Kontroll | Godkännandekriterium |
+|---|---|
+| Etikett | Varje tecken och radbrytning matchar originalet i full storlek |
+| Siluett | Lockets bredd och axelns kurvor matchar när de läggs över källbilden |
+| Markering | Skuggan möter basen och faller bort från fönstret |
+| Miniatyr | Flaskans kanter förblir tydliga i den storlek som används i butiken |
 
-## 2. Praktiska prompttekniker
+Förkasta varje felaktig etikett även om de övriga kontrollerna består. Om ingen av redigerarna bevarar typografin, behåll den ursprungliga klippningen och använd den genererade scenen som bakgrund. Vägg in also tid som går åt till maskning och korrigering av skuggor i ditt slutliga beslut.
 
-- Promptformel: motiv + scen + stil + ljus + kamera + kvalitet.
-- Kör först billiga utkast, lås sedan komposition och färgstrategi.
-- Håll stilnyckelord stabila för batchgenerering.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Användningsfall och urvalsråd
-
-| Dimension | Uni-1-prestanda | Praktiskt råd |
-|---|---|---|
-| Detaljkvalitet | Tydlig texturhierarki och rena kanter | Definiera material först, lägg sedan till ljus och kameraspråk |
-| Stilkonsistens | Konsekvent ton över batchar | Lås stiltermer och iterera bara variabla element |
-| Kommersiell passform | Bra för omslag och konverteringsvisuals | Förinställ proportion och komposition per scenario |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Slutsats
-
-I praktiska tester visar Uni-1 stark styrbarhet och stabil kvalitet för kommersiella bilder. Om du vill ha en arbetsyta för snabbt modellbyte och produktion är LimaxAI ett direkt alternativ.
-
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+I den andra halvan av testet, öppna [Nano Banana 2-guide](/sv/nanobanana2-ecommerce-viral-selling-points/).

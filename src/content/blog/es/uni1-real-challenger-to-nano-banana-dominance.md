@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance: guía práctica sobre funciones de Uni-1, flujo de prompts y escenarios de producción."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: prueba de consistencia en una serie de personajes"
+description: "Crea una hoja de personaje de tres escenas y detecta qué rasgos se desvían cuando cambian la pose, el encuadre y la iluminación entre ilustraciones."
+tags: ["Coherencia de personajes", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "es"
+updatedDate: "2026-12-27"
 ---
-Esta guía revisada del modelo Uni-1 explica la arquitectura, el prompting práctico, los puntos fuertes y los escenarios de producción con un formato claro y orientado al SEO.
 
-Palabras clave: modelo Uni-1, tutorial Uni-1.
+Un personaje puede resultar convincente en cada página y, aun así, parecer tres personas distintas al verlas juntas. Crea una hoja de continuidad antes de elegir un editor para una serie.
 
-Publicado: 2026-03-24
+## Define tres anclas
 
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Boceta a un adulto mensajero original con un broche plateado en forma de media luna, una alforja verde en la cadera izquierda y una franja blanca en la manga derecha. Marca izquierda y derecha desde la perspectiva del mensajero. Suministra el mismo dibujo en cada ejecución cuando haya una imagen de referencia disponible.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## Cambia una condición por panel
 
-## 1. Capacidades centrales y fortalezas técnicas de Uni-1
+1. **Vista frontal a plena luz del día.** Establece la línea base. Revisa la forma del broche y el lado de la alforja.
+2. **Vista de tres cuartos a plena luz del día.** Gira al mensajero hacia un umbral de puerta. Vigila que la franja no aparezca reflejada. Una manga oculta debe marcarse como no observable.
+3. **Misma vista al anochecer.** Mantén la pose e introduce una iluminación cálida de calle. El bolso puede verse más oscuro sin dejar de ser reconociblemente verde.
 
-- Uni-1 ofrece un control de detalle sólido y una consistencia de sujeto fiable en visuales exigentes.
-- El modelado semántico con Transformer mejora la coherencia estructural en composiciones complejas.
-- Encaja en diseño de portadas, imágenes hero de e-commerce, activos sociales y visuales tutoriales.
+Imprime o muestra los paneles al tamaño que verán los lectores. Marca cada ancla como presente, modificada u oculta. Cuenta solo las anclas visibles al comparar los dos editores. Conserva la hoja original como referencia para las revisiones, de modo que un error inicial no acabe formando parte del personaje.
 
-## 2. Flujo de prompts y consejos prácticos
-
-- Prompt estructurado: sujeto + escena + estilo + luz + cámara + calidad.
-- Primero borradores de bajo coste; luego fija composición y paleta para salida por lotes.
-- Mantén fijas las palabras clave de estilo y reduce modificadores ruidosos.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Escenarios de negocio y elección del modelo
-
-| Dimensión | Rendimiento Uni-1 | Consejo práctico |
-|---|---|---|
-| Calidad de detalle | Jerarquía de textura clara y bordes estables | Define materiales primero, luego iluminación y cámara |
-| Consistencia de estilo | Mayor coherencia entre lotes | Bloquea palabras de estilo y ajusta pocas variables |
-| Ajuste comercial | Muy adecuado para visuales de conversión | Preajusta proporción y composición por escenario |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Conclusión: cómo obtener resultados estables con Uni-1
-
-En pruebas prácticas, Uni-1 ofrece calidad de generación controlable, estable y escalable. Si quieres cambiar de modelo rápidamente en un solo espacio de trabajo y optimizar de forma continua, usa LimaxAI directamente.
-
-**[👉 Comienza a crear ahora](https://www.limaxai.com/)**
+Usa [el ejercicio de iluminación de retrato](/es/uni1-aesthetic-rising-star-prompt-test/) para aislar la deriva de color.

@@ -1,49 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 verlichtingsprompts: test hetzelfde portret op drie manieren"
+description: "Gebruik een vast portretbriefje om zacht daglicht, hard zijlicht en weerkaatste kleur te vergelijken. Leer waar je op moet letten in de ogen, schaduwen en huidtinten."
+tags: ["Portretbelichting", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Dit artikel richt zich op het Uni-1-model en de Uni-1-tutorialworkflow, met modelmogelijkheden, praktische prompttechnieken en productiescenario’s in een SEO-vriendelijke structuur.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Verlichting bepaalt hoe een portret overkomt, zelfs als de uitdrukking gelijk blijft. Om te achterhalen welke richting bij een omslag past, houd je de opname en het onderwerp constant en verander je één verlichtingsinstructie.
 
-Gepubliceerd: 2026-03-24
+## Begin met een neutraal briefje
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+> Portret van hoofd en schouders van een volwassene die keramiek maakt, in een grijze schort, recht in de camera kijkend in een keramiekwerkplaats. Op ooghoogte, natuurlijke huidtextuur, onopvallende achtergrond. Laat ruimte boven het hoofd.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+Gebruik gedurende het hele proces dezelfde geautoriseerde portretreferentie als je dezelfde persoon wilt vergelijken. Zonder referentie kunnen veranderingen in gelaatstrekken de vergelijking vertekenen.
 
-## 1. Kernfuncties van Uni-1
+## Voeg precies één verlichtingsregel toe
 
-- Sterke detailweergave en stabiele onderwerpconsistentie.
-- Ondersteunt meertrondse promptverfijning van schets tot eindbeeld.
-- Geschikt voor e-commerce hero-beelden, social creatives en tutorialvisuals.
+- **Raamlicht.** "Groot noordgericht raam, gaasgordijn, zachte schaduw onder de kin." Let op een geleidelijke overgang over de wangen en op detail in beide ogen.
+- **Hard zijlicht.** "Lage zon van links van de camera, scherpe schaduw op de muur." Controleer of de neusschaduw het verste oog bereikt en de uitdrukking verbergt.
+- **Weerkaatste kleur.** "Neutrale plafondverlichting, zwakke blauwe weerkaatsing van een geglazuurde vaas buiten beeld." Onderzoek het wit van de ogen. Een overheersende blauwe waas is een reden om de weerkaatsing te verminderen.
 
-## 2. Praktische prompttechnieken
+## Kies de omslag
 
-- Promptformule: onderwerp + scène + stijl + belichting + camera + kwaliteit.
-- Eerst goedkope concepten, daarna compositie en kleurstrategie vastzetten.
-- Houd stijlzoekwoorden stabiel voor batchgeneratie.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use cases en keuzeadvies
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en schone randen | Definieer eerst materiaal, voeg daarna licht en camerataal toe |
-| Stijlconsistentie | Consistente toon over batches | Vergrendel stijltermen en varieer alleen elementen |
-| Commerciële fit | Sterk voor covers en conversievisuals | Preset verhouding en compositie per scenario |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Eindoordeel
-
-In praktijktests toont Uni-1 sterke bestuurbaarheid en stabiele kwaliteit voor commerciële visuals. Als je één workspace wilt voor snel modelwisselen en productie, is LimaxAI een directe optie.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Zet de drie crops op hun definitieve formaat en leg dezelfde kop er overheen. Kies het beeld waarin het gezicht en de titel samen goed leesbaar zijn. Houd notities bij van de exacte verlichtingsregel, zodat je die kunt hergebruiken voor [een gecoördineerde serie](/nl/uni1-real-challenger-to-nano-banana-dominance/).

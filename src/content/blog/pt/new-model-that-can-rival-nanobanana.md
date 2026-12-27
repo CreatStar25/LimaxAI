@@ -1,49 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana: guia prático sobre recursos do Uni-1, fluxo de prompts e cenários de produção."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Compare Uni-1 e Nano Banana em três tamanhos de anúncio"
+description: "Teste um tile quadrado, um banner largo e um story vertical a partir de um único briefing. Acompanhe o recorte, o espaço para o título e a quantidade de layouts prontos para entrega."
+tags: ["Formatos de anúncio", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "pt"
+updatedDate: "2026-12-27"
 ---
-Este guia Uni-1 reescrito explica arquitetura, prompting prático, pontos fortes e cenários de produção num formato claro e orientado a SEO.
 
-Palavras-chave: modelo Uni-1, tutorial Uni-1.
+Um designer de campanhas pode precisar de três layouts úteis a partir de um único conceito. Uma imagem quadrada forte pode sair cara se os outros dois formatos precisarem ser refeitos do zero.
 
-Publicado em: 2026-03-24
+## Prepare uma cena master
 
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+Use uma foto aprovada de uma bicicleta vermelha contra uma parede clara. Marque os elementos que precisam sobreviver a cada recorte: as duas rodas, as manoplas do guidão e a cor do quadro. Forneça o original a cada editor para cada tamanho.
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Capacidades centrais e pontos fortes técnicos do Uni-1
-
-- O Uni-1 oferece forte controlo de detalhe e consistência fiável do sujeito em visuais exigentes.
-- A modelagem semântica com Transformer melhora a coerência estrutural em composições complexas.
-- Adequado para capas, imagens hero de e-commerce, ativos sociais e visuais de tutorial.
-
-## 2. Fluxo de prompts e dicas práticas
-
-- Prompt estruturado: sujeito + cena + estilo + luz + câmara + qualidade.
-- Primeiro rascunhos de baixo custo; depois fixe composição e paleta para saída em lote.
-- Mantenha palavras-chave de estilo e reduza modificadores ruidosos.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Cenários de negócio e escolha do modelo
-
-| Dimensão | Desempenho Uni-1 | Conselho prático |
+| Posicionamento | Direção a acrescentar ao briefing | Motivo comum de reprovação |
 |---|---|---|
-| Qualidade de detalhe | Hierarquia de textura clara e bordas estáveis | Defina materiais primeiro, depois luz e câmara |
-| Consistência de estilo | Maior consistência entre lotes | Bloqueie termos de estilo e ajuste poucas variáveis |
-| Adequação comercial | Forte para visuais de conversão | Pré-defina proporção e composição por cenário |
+| Tile quadrado | Centralize a bicicleta e inclua os dois pneus | Uma roda encosta na borda |
+| Banner largo | Posicione a bicicleta à direita e estenda a parede para a esquerda | Novos objetos ocupam a área do título |
+| Story vertical | Mantenha a bicicleta abaixo do centro e estenda a parede acima | O quadro é esticado para preencher a altura |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Avalie os arquivos entregues
 
-## 4. Conclusão: como obter resultados estáveis com Uni-1
+Exporte cada resultado e insira-o no template real do anúncio. Adicione o título mais longo e verifique os controles da plataforma sobre o story. Se a proporção solicitada não estiver disponível, registre o recorte manual como uma etapa extra.
 
-Em testes práticos, o Uni-1 entrega qualidade de geração controlável, estável e escalável. Para mudar rapidamente de modelo num único espaço de trabalho e otimizar continuamente, use o LimaxAI diretamente.
+Conte os tamanhos que passam sem reparo. Em caso de empate, compare os minutos gastos para corrigir os layouts restantes. Um único banner bem acabado ainda pode ser uma escolha ruim para uma equipe que publica os três tamanhos todos os dias.
 
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+Para uma referência de composição reutilizável, comece com [um esboço de três formatos](/pt/uni1-ai-image-generation-creative-freedom/).

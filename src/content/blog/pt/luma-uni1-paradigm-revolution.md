@@ -1,50 +1,27 @@
 ---
-title: "Selecao Uni-1 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Selecao Uni-1 Luma AI Launches Uni-1: A Paradigm Shift in Image Generation: guia prático sobre recursos do Uni-1, fluxo de prompts e cenários de produção."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "O que é o Luma Uni-1? Um primeiro briefing para uma edição de imagem"
+description: "Aprenda a separar a imagem de origem, a mudança desejada e os detalhes que precisam sobreviver a uma edição no Uni-1 com um briefing reutilizável de fotografia de produto."
+tags: ["Edição de imagens", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "pt"
+updatedDate: "2026-12-27"
 ---
 
-Este guia de Uni-1 modelo e Uni-1 tutorial cobre recursos, tecnicas de prompt e cenarios de uso com foco SEO.
+Imagine um cliente que gosta de uma foto de produto, mas quer trocar a bancada da cozinha por uma mesa de café. A parte difícil é manter o produto original intacto. Uma xícara lindamente iluminada com uma alça diferente é uma edição malfeita.
 
-Palavras-chave: Uni-1 model, Uni-1 tutorial.
+[A Luma descreve o Uni-1](https://lumalabs.ai/uni-1) como um modelo multimodal capaz de interpretar informações visuais e gerar imagens. Uma maneira simples de explorar essa combinação é fornecer uma referência e uma mudança que você possa verificar.
 
-Publicado em: 2026-03-24
+## Escreva o briefing em três partes
 
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+Use uma foto que você tem permissão para editar. Escolha uma caneca com um detalhe assimétrico, como uma pequena lasca perto da borda. Uma marca distinta torna as mudanças mais fáceis de detectar.
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+> Fonte: a caneca na minha foto. Mantenha a borda lascada, a alça à direita, o ângulo da câmera e o recorte original. Substitua a bancada por nogueira-escura. Adapte a sombra sob a base à nova superfície.
 
-## 1. Recursos principais do Uni-1
+A primeira frase identifica o sujeito. A segunda nomeia as restrições. As duas últimas descrevem o que pode mudar. Pule instruções elaboradas de iluminação até que a troca de superfície funcione.
 
-- Boa qualidade de detalhe e consistencia do sujeito.
-- Iteracao eficiente de prompt do rascunho ao resultado final.
-- Adequado para e-commerce, blog e social.
+## Inspecione antes de adicionar outro pedido
 
-## 2. Tecnicas praticas de prompt
+Compare a silhueta, a borda e a sombra de contato no mesmo nível de zoom. Se a caneca mudar, repita a partir do original com uma instrução mais precisa. Se a caneca estiver correta, mas parecer flutuante, concentre o próximo pedido no contato e na sombra. Salve tanto o original quanto a edição aceita.
 
-- Formula: sujeito + cena + estilo + luz + camera + qualidade.
-- Teste rapido primeiro e depois fixe composicao e paleta.
-- Mantenha palavras de estilo estaveis em lote.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Cenarios de aplicacao
-
-| Dimensao | Desempenho Uni-1 | Sugestao |
-|---|---|---|
-| Detalhe | Textura limpa e bordas estaveis | Defina material e depois luz/camera |
-| Consistencia | Padrao uniforme em lote | Trave termos de estilo e altere variaveis |
-| Uso comercial | Bom para capa e conversao | Preset de proporcao por cenario |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Conclusao do teste
-
-Nos testes, Uni-1 mostrou controle forte e estabilidade para criacao comercial.
-
-**[👉 Comece a criar agora](https://www.limaxai.com/)**
+Para mais de uma referência, use [instruções separadas para cada imagem](/pt/uni1-transformer-reshapes-image-generation/).

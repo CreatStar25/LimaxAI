@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — praktisk guide till Uni-1-funktioner, promptflöde och produktionsscenarier."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Så tilldelar du två referensbilder olika roller i Uni-1"
+description: "Koppla en bild på en stol med ett tygprov och skriv instruktioner som separerar form från textur. Diagnostisera förändringar i siluett och materialskala."
+tags: ["Referensbilder", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "sv"
+updatedDate: "2026-12-27"
 ---
-Denna omskrivna Uni-1-guide förklarar arkitektur, praktisk prompting, styrkor och produktionsscenarier i ett tydligt SEO-anpassat upplägg.
 
-Nyckelord: Uni-1-modell, Uni-1-tutorial.
+Använd en enkel stol i trä som referens A och en närbild av vävt tyg som referens B. Målet är att klä om sätet samtidigt som stolen förblir igenkännlig.
 
-Publicerad: 2026-03-24
+[Lumas tekniska översikt](https://lumalabs.ai/uni-1/tech-specs) beskriver en transformer som bearbetar bild- och textinformation tillsammans. För en praktisk brief gör syftet med varje indata explicit. Kontrollera att ditt valda gränssnitt accepterar flera referenser innan du börjar.
 
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+## Berätta för redigeraren vad varje referens styr
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> Bild A styr stolens form, kameravinkel, ben och träfinish. Bild B levererar väven och färgen enbart till sitsdynan. Håll ryggstödet i naket trä. Fittca circa sex upprepningar av tygmönstret över sätet.
 
-## 1. Kärnförmågor och tekniska styrkor hos Uni-1
+## Diagnostisera resultatet
 
-- Uni-1 ger stark detaljkontroll och pålitlig subjektkonsistens i krävande bilder.
-- Semantisk modellering med Transformer förbättrar strukturell sammanhang i komplexa kompositioner.
-- Passar för omslag, e-handelshero, sociala tillgångar och tutorialvisuals.
+- **Tyget sprider sig till benen.** Beskär B till en platt svajare utan möbelkanter och upprepa begränsningen om att bara sätet ska ändras.
+- **Ryggstödet ändrar form.** Kör A ensam med en enkel dyn först. Om formen redan driver iväg, åtgärda bildbeskärningen i källmaterialet innan du lägger till B.
+- **Mönstret ser enormt ut.** Använd en svajare som visar flera upprepningar och ange det önskade antalet över dynan.
 
-## 2. Promptflöde och praktiska tips
-
-- Strukturerad prompt: motiv + scen + stil + ljus + kamera + kvalitet.
-- Börja med billiga utkast, lås sedan komposition och palett för batch-utdata.
-- Håll stilnyckelord och minska störande modifierare.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Affärsscenarier och modellval
-
-| Dimension | Uni-1-prestanda | Praktiskt råd |
-|---|---|---|
-| Detaljkvalitet | Tydlig texturhierarki och stabila kanter | Definiera material först, sedan ljus och kamera |
-| Stilkonsistens | Högre konsistens mellan batchar | Lås stilord och justera få variabler |
-| Kommersiell lämplighet | Stark för konverteringsvisuals | Förinställ proportion och komposition per scenario |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Slutsats: så får du stabila Uni-1-resultat
-
-I praktiska tester levererar Uni-1 kontrollerbar, stabil och skalbar genereringskvalitet. Vill du byta modell snabbt i en arbetsyta och optimera kontinuerligt – använd LimaxAI direkt.
-
-**[👉 Börja skapa nu](https://www.limaxai.com/)**
+Spara referensordningen tillsammans med din brief. Att byta filer utan att ändra deras etiketter gör nästa körning svår att tolka. Som en enklare utgångspunkt, prova [en referens och en ytaförändring](/sv/luma-uni1-paradigm-revolution/).

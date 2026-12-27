@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Ürün fotoğrafları için Uni-1 ve Nano Banana: yan yana karşılaştırma test planı"
+description: "İki görsel düzenleyiciyi tek bir şişe fotoğrafıyla karşılaştırın. E-ticaret görseli seçmeden önce etiket sadakati, siluet ve temas gölgelerini kontrol edin."
+tags: ["Ürün fotoğrafçılığı", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu makale Uni-1 modeli ve Uni-1 eğitim akışına odaklanır; model özellikleri, pratik istem teknikleri ve SEO dostu yapıda üretim senaryolarını kapsar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Bir ürün fotoğrafının iki görevi vardır. Küçük önizleme boyutunda çekici görünmeli ve alışveriş yapan kişi yakınlaştırdığında doğru ürünü göstermelidir. Aynı iş üzerinden Uni-1 ile Nano Banana'yı karşılaştırmak için bu test formunu kullanın. Ölçülmüş bir kazanan içermez.
 
-Yayın tarihi: 2026-03-24
+## Karşılaştırmayı hazırlayın
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Kapağında dikiş çizgisi görünen ve kısa, okunabilir bir etiketi olan bir şişeyi çekim yapın. Her iki düzenleyicide de aynı kaynak dosyayı, en-boy oranını ve istemi kullanın. Tam model sürümlerini, tarihi ve dışa aktarma boyutlarını not edin. Mümkünse otomatik istem iyileştirmeyi kapalı bırakın ve kapatamadığınız yerleri kayda geçirin.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Bu şişeyi sol taraftan gelen yumuşak pencere ışığında açık renk kireçtaşı üzerine yerleştirin. Kapağı, şişe formunu, etiketi ve tüm yazıları değiştirmeden koruyun. Tam tabanı ve sağa düşen kısa bir gölgeyi gösterin.
 
-## 1. Uni-1’in temel özellikleri
+## Her dışa aktarımı puanlayın
 
-- Güçlü detay işleme ve kararlı özne tutarlılığı.
-- Taslaktan nihai görüntüye çok turlu istem iyileştirmesi.
-- E-ticaret kahraman görselleri, sosyal içerikler ve eğitim görselleri için uygundur.
+| Kontrol | Geçme koşulu |
+|---|---|
+| Etiket | Tam boyutta her karakter ve satır sonu orijinaliyle birebir aynı |
+| Siluet | Kapağın genişliği ve omuz eğrileri kaynakla hizalandığında örtüşüyor |
+| Zeminle bağlama | Gölge tabana değiyor ve pencereden uzaklaşan yöne düşüyor |
+| Önizleme | Mağazada kullanılan boyutta şişenin kenarları net kalıyor |
 
-## 2. Pratik istem teknikleri
+Diğer kontroller geçse bile hatalı bir etiketi reddedin. Hiçbir düzenleyici yazıyı doğru korumuyorsa orijinal kesimi tutun ve üretilen sahneyi arka plan olarak kullanın. Nihai kararınızda maskelemeye ve gölgeleri düzeltmeye harcanan süreyi de karşılaştırın.
 
-- İstem formülü: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, sonra kompozisyon ve renk stratejisini kilitleyin.
-- Toplu üretimde stil anahtar kelimelerini sabit tutun.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kullanım senaryoları ve seçim önerileri
-
-| Boyut | Uni-1 performansı | Pratik öneri |
-|---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve temiz kenarlar | Önce malzemeyi tanımlayın, sonra ışık ve kamera dilini ekleyin |
-| Stil tutarlılığı | Partiler arası tutarlı ton | Stil terimlerini kilitleyin, yalnızca değişken öğeleri yineleyin |
-| Ticari uygunluk | Kapak ve dönüşüm görselleri için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Sonuç
-
-Pratik testlerde Uni-1, ticari görseller için güçlü kontrol ve kararlı kalite sunar. Tek bir çalışma alanında hızlı model değişimi ve üretim istiyorsanız LimaxAI doğrudan bir seçenektir.
-
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Testin ikinci yarısı için [Nano Banana 2 rehberini](/tr/nanobanana2-ecommerce-viral-selling-points/) açın.

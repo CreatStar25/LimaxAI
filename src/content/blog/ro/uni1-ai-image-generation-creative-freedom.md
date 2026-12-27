@@ -1,49 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Transformă o schiță grosieră într-o machetă de poster cu Uni-1"
+description: "Conturează un poster înainte de a alege stilul ilustrației. Folosește trei forme simple pentru a rezerva spațiul titlului și a menține subiectul departe de tăiere."
+tags: ["Design de afișe", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest articol se concentrează pe modelul Uni-1 și fluxul tutorialului Uni-1, acoperind caracteristicile modelului, tehnici practice de prompt și scenarii de producție într-o structură prietenoasă SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+Desenează un dreptunghi pentru titlu, un oval pentru subiect și o linie pentru orizont. O schiță atât de simplă îți oferă un mod de a evalua compoziția înainte de a petrece timp cu detaliile de suprafață.
 
-Publicat: 2026-03-24
+## Creează o referință de machetă
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Pentru un poster vertical de market, umple ușor cu umbră sfertul de sus pentru a marca zona titlului. Plasează ovalul în partea de jos, în dreapta, și trage orizontul în spatele lui. Salvează o copie curată, fără săgeți sau notițe scrise, deoarece acele marcaje pot apărea în imagine.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+> Folosește schița doar pentru plasare. Transformă ovalul într-un coș de pere pe un tarabă de lemn. Păstrează sfertul de sus ca un perete crem, liniștit. Folosește forme din hârb tăiat și două culori de cerneală. Lasă tot textul în afara imaginii.
 
-## 1. Caracteristici principale Uni-1
+## Reparează macheta în ordine
 
-- Randare puternică a detaliilor și consistență stabilă a subiectului.
-- Suportă rafinarea promptului în mai multe runde, de la schiță la imaginea finală.
-- Potrivit pentru imagini hero e-commerce, creativuri sociale și vizuale tutorial.
+1. Suprapune schița cu opacitatea redusă. Dacă coșul traversează zona titlului, coboară-i marginea superioară sub limită înainte de a schimba culorile.
+2. Dacă orizontul trece prin fructe, cere ca marginea tarabei să dispară în spatele coșului.
+3. Când macheta funcționează, adaugă titlul ca text editabil în instrumentul tău de design. Verifică-l cu cel mai lung nume de localitate pe care te aștepți să îl tipărești.
 
-## 2. Tehnici practice de prompt
-
-- Formulă prompt: subiect + scenă + stil + lumină + cameră + calitate.
-- Rulează mai întâi schițe cu cost redus, apoi fixează compoziția și strategia de culoare.
-- Păstrează cuvintele cheie de stil stabile pentru generare în lot.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de utilizare și recomandări
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
-|---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini curate | Definește mai întâi materialul, apoi adaugă lumina și limbajul camerei |
-| Consistență stil | Ton consistent între loturi | Blochează termenii de stil și iterează doar elementele variabile |
-| Potrivire comercială | Potrivit pentru copertă și vizuale de conversie | Preset raport și compoziție pe scenariu |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Verdict final
-
-În teste practice, Uni-1 arată o controlabilitate puternică și o calitate stabilă pentru vizuale comerciale. Dacă vrei un singur spațiu de lucru pentru comutarea rapidă a modelelor și producție, LimaxAI este o opțiune directă.
-
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Păstrează schița aprobată pentru alte formate de tăiere. Un poster pătrat are nevoie de propriul lui bloc de titlu. Vezi [cum să testezi mai multe dimensiuni de ieșire](/ro/new-model-that-can-rival-nanobanana/).

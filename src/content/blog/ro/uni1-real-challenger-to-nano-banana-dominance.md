@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana: test de consistență pentru o serie de personaje"
+description: "Creează un character sheet cu trei scene și urmărește care trăsături se schimbă pe măsură ce poza, cadrarea și lumina se modifică între ilustrații."
+tags: ["Consecvența personajelor", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest ghid Uni-1 rescris explică arhitectura, prompting-ul practic, punctele forte și scenariile de producție într-un format clar, orientat SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+Un personaj poate părea convingător pe fiecare pagină în parte și totuși să pară trei persoane diferite când paginile sunt așezate una lângă alta. Construiește un character sheet de continuitate înainte de a alege un editor pentru o serie.
 
-Publicat: 2026-03-24
+## Definește trei ancore
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Schizează un curier adult original, cu un agrafă argintie în formă de semilună, o geantă verde la șoldul stâng și o singură dârză albă pe mâneca dreaptă. Marchează stânga și dreapta din perspectiva curierului. Furnizează aceeași desenație pentru fiecare rulare când este disponibil un input de referință.
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+## Schimbă o condiție per panou
 
-## 1. Capacități esențiale și puncte forte tehnice Uni-1
+1. **Vedere frontală în lumină de zi.** Stabilește punctul de referință. Verifică forma agrafei și latura geantăi.
+2. **Vedere de trei sferturi în lumină de zi.** Întoarce curierul spre un ușor de intrare. Urmărește o dârză oglindită. O mânecă ascunsă ar trebui marcată neobservabilă.
+3. **Aceeași vedere la lăsa-zii.** Păstrează poza și introduce o iluminare stradală caldă. Geanta poate părea mai închisă la culoare, rămânând totuși recognoscibil verde.
 
-- Uni-1 oferă control puternic al detaliilor și consistență fiabilă a subiectului pentru vizuale exigente.
-- Modelarea semantică bazată pe Transformer îmbunătățește coerența structurală în compoziții complexe.
-- Potrivit pentru coperte, imagini hero e-commerce, conținut social și vizuale tutorial.
+Tipărește sau afișează panourile la mărimea pe care cititorii le vor vedea. Marchează fiecare ancoră ca prezentă, modificată sau ascunsă. Numără doar ancorele vizibile când compari cei doi editori. Păstrează sheet-ul original ca referință pentru revizuiri, astfel încât o greșeală timpurie să nu devină parte din personaj.
 
-## 2. Flux de prompturi și sfaturi practice
-
-- Prompt structurat: subiect + scenă + stil + lumină + cameră + calitate.
-- Începe cu schițe cu cost redus, apoi blochează compoziția și paleta pentru ieșire în lot.
-- Păstrează cuvintele cheie de stil și reduce modificatorii inutili.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de business și alegerea modelului
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
-|---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini stabile | Definește materialele întâi, apoi lumina și camera |
-| Consistență stil | Consistență mai mare între loturi | Blochează termenii de stil și ajustează doar câteva variabile |
-| Potrivire comercială | Puternic pentru vizuale de conversie | Preset raport și compoziție pe scenariu |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Concluzie: cum obții rezultate stabile cu Uni-1
-
-În teste practice, Uni-1 oferă calitate de generare controlabilă, stabilă și scalabilă. Pentru schimbare rapidă între modele într-un singur spațiu de lucru și optimizare continuă, folosește direct LimaxAI.
-
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Folosește [exercițiul de iluminare pentru portrete](/ro/uni1-aesthetic-rising-star-prompt-test/) pentru a izola derivarea culorilor.

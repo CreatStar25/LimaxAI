@@ -1,50 +1,25 @@
 ---
-title: "Uni-1検証 Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1検証 Uni-1 Is Here: AI Image Generation for Creative Freedom — Uni-1 の機能、プロンプト手順、実運用シナリオを解説する実践ガイド。"
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 でラフスケッチをポスターレイアウトに変える"
+description: "イラストのスタイルを決める前に、まずポスターの骨組みを描きましょう。3つの簡単な図形で見出しスペースを確保し、被写体をトリミング範囲外に保ちます。"
+tags: ["ポスターデザイン", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "ja"
+updatedDate: "2026-12-27"
 ---
 
-本記事はUni-1モデルとUni-1チュートリアルを軸に、機能特性・プロンプト運用・実務シーンをSEO構成で解説します。
+見出しは長方形、被写体は楕円、地平線は1本の線として描きます。このようにシンプルなスケッチにしておけば、表面のディテールに時間をかける前に構図を判断できます。
 
-キーワード: Uni-1 model, Uni-1 tutorial.
+## レイアウトの参考画像をつくる
 
-公開日：2026-03-24
+縦型のマーケットポスターなら、上部4分の1を薄い色で塗り、タイトル領域であることを示します。楕円は右下に配置し、地平線はその背後を通します。矢印や手書きのメモがないクリーンなコピーを保存しておきましょう。こうしたマークは画像内に描かれてしまうことがあります。
 
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+> スケッチは配置の参考としてのみ使います。楕円を、木の屋台に置かれたナシのバスケットに変えてください。上部4分の1は静かなクリーム色の壁のままにします。切り紙風の図形と2色のインクを使い、文字はすべて入れないでください。
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+## レイアウトを順番に修正する
 
-## 1. Uni-1の主要機能
+1. スケッチを半透明で重ねます。バスケットが見出し領域をまたいでいる場合は、色を変える前に上端を境界線より下へ下げます。
+2. 地平線が果物を横切っている場合は、屋台の縁がバスケットの後ろに隠れるよう指示します。
+3. レイアウトがまとまったら、デザインツールで見出しを編集可能なテキストとして追加します。実際に印刷する予定の最長の地名で確認しましょう。
 
-- 高いディテール再現と被写体の安定性。
-- 下書きから完成まで段階的にプロンプト改善が可能。
-- EC、ブログ、SNS用ビジュアルに適合。
-
-## 2. 実践プロンプト運用
-
-- 構成：被写体 + シーン + スタイル + 光 + カメラ + 品質。
-- 先に低コスト試作し、構図と色を固定。
-- 量産時はスタイル語を固定して一貫性を確保。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 活用シーンと選定
-
-| 評価軸 | Uni-1の傾向 | 実務アドバイス |
-|---|---|---|
-| ディテール | 質感が明確で輪郭が安定 | 素材指定の後に光とレンズを追加 |
-| 一貫性 | 同条件で結果が揃いやすい | スタイル語を固定し変数を絞る |
-| 商用適合 | カバー/販促画像に向く | 用途ごとに比率と構図を事前設定 |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. 検証まとめ
-
-実測ではUni-1は商用ビジュアルで安定した品質と操作性を示しました。
-
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+承認したスケッチは、他のトリミングにも使えます。正方形のポスターには専用のタイトルブロックが必要です。[複数の出力サイズをテストする方法](/ja/new-model-that-can-rival-nanobanana/)をご覧ください。

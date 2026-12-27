@@ -1,49 +1,27 @@
 ---
-title: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation"
-description: "Luma AI Launches Uni-1: A Paradigm Shift in Image Generation — praktyczny przewodnik po funkcjach Uni-1, workflow promptów i scenariuszach produkcyjnych."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Czym jest Luma Uni-1? Krótki brief do edycji obrazu"
+description: "Naucz się oddzielić obraz źródłowy, zmianę, której chcesz dokonać, oraz detale, które muszą przetrwać edycję w Uni-1, dzięki wielokrotnego użytku briefowi do fotografii produktowej."
+tags: ["Edycja zdjęć", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png"
 lang: "pl"
+updatedDate: "2026-12-27"
 ---
-Ten artykuł koncentruje się na modelu Uni-1 i przepływie pracy tutorialu Uni-1, obejmując funkcje modelu, praktyczne techniki promptów i scenariusze produkcyjne w strukturze przyjaznej SEO.
 
-Słowa kluczowe: model Uni-1, tutorial Uni-1.
+Wyobraź sobie klienta, który lubi zdjęcie produktowe, ale chce zastąpić kuchenny blat stołem w kawiarni. Trudne jest zachowanie oryginalnego produktu w nienaruszonym stanie. Pięknie oświetlona filiżanka z innym uchwytem to nieudana edycja.
 
-Opublikowano: 2026-03-24
+[Luma opisuje Uni-1](https://lumalabs.ai/uni-1) jako model multimodalny, który potrafi interpretować informacje wizualne i generować obrazy. Łatwym sposobem, żeby zbadać to połączenie, jest podanie mu jednego odniesienia i jednej zmiany, którą można zweryfikować.
 
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+## Napisz brief w trzech częściach
 
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
+Użyj zdjęcia, które masz prawo edytować. Wybierz kubek z asymetrycznym detalem, na przykład małym odpryskiem przy krawędzi. Charakterystyczny znak ułatwia wykrywanie zmian.
 
-## 1. Kluczowe funkcje Uni-1
+> Źródło: kubek z mojego zdjęcia. Zachowaj odpryskowaną krawędź, uchwyt po prawej stronie, kąt kamery i oryginalny kadr. Zastąp blat ciemnym orzechem. Dopasuj cień pod podstawą do nowej powierzchni.
 
-- Silne odwzorowanie detali i stabilna spójność obiektu.
-- Wieloetapowe dopracowywanie promptu od szkicu do obrazu końcowego.
-- Nadaje się do zdjęć hero e-commerce, kreacji social i materiałów tutorialowych.
+Pierwsze zdanie identyfikuje temat. Drugie wymienia ograniczenia. Ostatnie dwa opisują to, co może się zmienić. Pomiń rozbudowane instrukcje oświetleniowe, dopóki podmiana powierzchni nie zadziała.
 
-## 2. Praktyczne techniki promptów
+## Sprawdź, zanim dodasz kolejne życzenie
 
-- Wzór: obiekt + scena + styl + oświetlenie + kamera + jakość.
-- Najpierw tańsze szkice, potem blokada kompozycji i strategii koloru.
-- Utrzymuj stabilne słowa kluczowe stylu przy generacji wsadowej.
+Porównaj sylwetkę, krawędź i cień kontaktowy przy tym samym powiększeniu. Jeśli kubek się zmieni, powtórz próbę od oryginału ze śczniejszą instrukcją. Jeśli kubek jest poprawny, ale wydaje się unosić, skup kolejne życzenie na kontakcie i cieniu. Zapisz zarówno oryginał, jak i zaakceptowaną edycję.
 
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Zastosowania i wskazówki wyboru
-
-| Kryterium | Wynik Uni-1 | Wskazówka praktyczna |
-|---|---|---|
-| Jakość detali | Czytelna hierarchia faktur i czyste krawędzie | Najpierw określ materiał, potem światło i język kamery |
-| Spójność stylu | Stabilny ton w seriach | Zablokuj terminy stylu i modyfikuj tylko zmienne elementy |
-| Dopasowanie komercyjne | Dobre na okładki i materiały konwersyjne | Ustal proporcje i kompozycję wg scenariusza |
-
-![Luma AI Launches Uni-1: A Paradigm Shift in Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-1.png)
-
-## 4. Podsumowanie
-
-W testach praktycznych Uni-1 oferuje silną kontrolowalność i stabilną jakość dla wizualizacji komercyjnych. Jeśli potrzebujesz jednego miejsca pracy do szybkiej zmiany modeli i produkcji, LimaxAI jest bezpośrednią opcją.
-
-**[👉 Zacznij tworzyć teraz](https://www.limaxai.com/)**
+W przypadku więcej niż jednego odniesienia użyj [osobnych instrukcji dla każdego obrazu](/pl/uni1-transformer-reshapes-image-generation/).

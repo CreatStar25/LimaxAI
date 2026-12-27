@@ -1,50 +1,30 @@
 ---
-title: "Uni-1 Auswahl Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Uni-1 Auswahl Luma Uni-1 vs Nano Banana: Real Case Review and Results – Praxisleitfaden zu Uni-1-Funktionen, Prompt-Workflow und Produktionsszenarien."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs. Nano Banana für Produktfotos: der Flaschentest"
+description: "Zwei Bildeditoren anhand eines einzelnen Flaschenfotos vergleichen. Prüfe vor der Auswahl für deinen Shop das Etikett, die Silhouette und den Kontaktschatten."
+tags: ["Produktfotografie", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "de"
+updatedDate: "2026-12-27"
 ---
 
-Dieser Beitrag zu Uni-1 Modell und Uni-1 Tutorial erklaert Funktionen, Prompt-Techniken und Einsatzszenarien in SEO-geeigneter Struktur.
+Ein Produktbild hat zwei Aufgaben. Es muss in der Thumbnail-Größe gefallen und das richtige Produkt zeigen, wenn der Kunde hineinzoomt. Mit diesem Testblatt vergleichst du Uni-1 und Nano Banana anhand desselben Auftrags. Es enthält keinen gemessenen Gewinner.
 
-Schlüsselwörter: Uni-1 model, Uni-1 tutorial.
+## Das Vergleichssetup vorbereiten
 
-Veroffentlicht: 2026-03-24
+Fotografiere eine Flasche mit sichtbarer Verschlussnaht und einem kurzen, gut lesbaren Label. Verwende in beiden Editoren dieselbe Quelldatei, dasselbe Seitenverhältnis und denselben Prompt. Notiere die exakten Modellvarianten, das Datum und die Exportgrößen. Deaktiviere die automatische Prompt-Verbesserung, wo immer möglich, und dokumentiere sie dort, wo du sie nicht abschalten kannst.
 
-**[👉 Jetzt mit der Erstellung starten](https://www.limaxai.com/)**
+> Platziere diese Flasche auf hellem Kalkstein unter weichem Fensterlicht von links. Lass Verschluss, Flaschenform, Label und alle Schriftzüge unverändert. Zeige den vollständigen Boden und einen kurzen Schatten, der nach rechts fällt.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+## Jeden Export bewerten
 
-## 1. Kernfunktionen von Uni-1
+| Prüfpunkt | Bestehensbedingung |
+|---|---|
+| Label | Jedes Zeichen und jeder Zeilenumbruch stimmt in voller Größe mit dem Original überein |
+| Silhouette | Cap-Breite und Schulterkurven stimmen überein, wenn sie über der Quelle ausgerichtet werden |
+| Bodenhaftung | Der Schatten berührt den Boden der Flasche und fällt vom Fenster weg |
+| Thumbnail | Die Flaschenkanten bleiben in der im Shop verwendeten Größe klar erkennbar |
 
-- Hohe Detailtreue und stabile Subjektkonsistenz.
-- Mehrstufige Prompt-Iteration vom Entwurf bis zum finalen Bild.
-- Geeignet fur E-Commerce, Blog und Social Visuals.
+Ein fehlerhaftes Label bedeutet eine Ablehnung, selbst wenn die anderen Prüfpunkte bestehen. Wenn kein Editor die Typografie erhalten kann, behalte den originalen Freisteller und nutze die generierte Szene als Hintergrund. Beziehe in deine endgültige Entscheidung auch mit ein, wie viel Zeit das Freistellen und das Korrigieren der Schatten gebraucht hat.
 
-## 2. Praktische Prompt-Techniken
-
-- Formel: Subjekt + Szene + Stil + Licht + Kamera + Qualitat.
-- Zuerst schnelle Entwurfe, dann Komposition/Farbe fixieren.
-- Stil-Keywords fur Batch-Produktion konstant halten.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Einsatzszenarien
-
-| Dimension | Uni-1 Leistung | Empfehlung |
-|---|---|---|
-| Detail | Klare Textur und saubere Kanten | Material zuerst, dann Licht/Kamera |
-| Konsistenz | Stabile Ergebnisse im Batch | Stilterme sperren und Variablen reduzieren |
-| Business-Fit | Gut fur Cover und Conversion | Ratio/Komposition je Szenario vorgeben |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Fazit
-
-In den Tests zeigt Uni-1 starke Steuerbarkeit und stabile Qualitat fur kommerzielle Visuals.
-
-**[👉 Jetzt mit der Erstellung starten](https://www.limaxai.com/)**
+Für die zweite Hälfte des Tests öffne die [Nano Banana 2 Anleitung](/de/nanobanana2-ecommerce-viral-selling-points/).

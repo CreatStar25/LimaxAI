@@ -1,49 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — Uni-1 özellikleri, istem akışı ve üretim senaryoları için pratik rehber."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 ile Nano Banana: Çince yazı kontrol listesi"
+description: "Kısa ve iki dilli bir tabela brifiyle dükkân cephesi maketinde Çince karakterleri, noktalama işaretlerini ve satır sonlarını denetleyin; ardından manuel bir yazım kontrolü yapın."
+tags: ["Çince karakterler", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "tr"
+updatedDate: "2026-12-27"
 ---
-Bu makale Uni-1 modeli ve Uni-1 eğitim akışına odaklanır; model özellikleri, pratik istem teknikleri ve SEO dostu yapıda üretim senaryolarını kapsar.
 
-Anahtar kelimeler: Uni-1 modeli, Uni-1 eğitimi.
+Cazip bir dükkân cephesi, eksik bir çizgiyi gizleyebilir. Çince yazılarda, düzenleyicileri karşılaştırmadan önce tam metin örneğini hazırlayın. İşte iki satıra sığan kurgusal bir çay dükkânı tabelası.
 
-Yayın tarihi: 2026-03-24
+> Mat, düz bir dükkân tabelasını cepheden çizin. İlk satırı “春山茶室”, ikinci satırı “营业时间 09:30–18:00” olarak ayarlayın. Her iki satırı da ortalanmış şekilde yerleştirin. Başka hiçbir metin veya logo eklemeyin.
 
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+## Tabelayı tam boyutta kontrol edin
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+Dört karakterlik isimle başlayın. Karakterleri sayın ve verilen dizeyle tek tek karşılaştırın. Ardından saati, dakikaları da dahil ederek sesli okuyun. Makul görünen bir kapanış saati yine de yanlış olabilir.
 
-## 1. Uni-1’in temel özellikleri
+| Ayrıntı | Nelere bakılmalı |
+|---|---|
+| Yazı | 营业 tüm metinde basitleştirilmiş Çince olarak kalır |
+| Rakamlar | Baştaki sıfır ve iki nokta üst üste işaretleri korunur |
+| Boşluklar | İsim ile çalışma saatleri ayrı satırlarda kalır |
+| Perspektif | Dikey çizgiler cepheden bakışta paralel kalır |
 
-- Güçlü detay işleme ve kararlı özne tutarlılığı.
-- Taslaktan nihai görüntüye çok turlu istem iyileştirmesi.
-- E-ticaret kahraman görselleri, sosyal içerikler ve eğitim görselleri için uygundur.
+Perspektif veya yansımalar eklemeden önce aynı brifi her iki düzenleyicide de çalıştırın. Nihai çıktının akıcı bir okuyucu tarafından incelenmesini sağlayın. Baskıda yazı tipinin birebir olması gerekiyorsa boş bir tabela üretin ve kontrol edilmiş metni ayrı bir katmana yerleştirin.
 
-## 2. Pratik istem teknikleri
-
-- İstem formülü: özne + sahne + stil + ışık + kamera + kalite.
-- Önce düşük maliyetli taslaklar, sonra kompozisyon ve renk stratejisini kilitleyin.
-- Toplu üretimde stil anahtar kelimelerini sabit tutun.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Kullanım senaryoları ve seçim önerileri
-
-| Boyut | Uni-1 performansı | Pratik öneri |
-|---|---|---|
-| Detay kalitesi | Net doku hiyerarşisi ve temiz kenarlar | Önce malzemeyi tanımlayın, sonra ışık ve kamera dilini ekleyin |
-| Stil tutarlılığı | Partiler arası tutarlı ton | Stil terimlerini kilitleyin, yalnızca değişken öğeleri yineleyin |
-| Ticari uygunluk | Kapak ve dönüşüm görselleri için güçlü | Senaryoya göre oran ve kompozisyonu önceden ayarlayın |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Sonuç
-
-Pratik testlerde Uni-1, ticari görseller için güçlü kontrol ve kararlı kalite sunar. Tek bir çalışma alanında hızlı model değişimi ve üretim istiyorsanız LimaxAI doğrudan bir seçenektir.
-
-**[👉 Hemen oluşturmaya başla](https://www.limaxai.com/)**
+Mevcut metinle ikinci bir karşılaştırma için [şişe etiketi testi](/tr/luma-uni1-vs-nano-banana-case-review/) sayfasına göz atın.

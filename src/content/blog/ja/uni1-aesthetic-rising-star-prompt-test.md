@@ -1,50 +1,27 @@
 ---
-title: "Uni-1検証 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Uni-1検証 Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — Uni-1 の機能、プロンプト手順、実運用シナリオを解説する実践ガイド。"
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 のライティングプロンプト：同じポートレートを3通りでテストする"
+description: "固定されたポートレート用ブリーフを使い、柔らかい日光・強い側光・反射カラーを比較します。目・影・肌色で何をチェックすべきかを学びます。"
+tags: ["人物ライティング", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "ja"
+updatedDate: "2026-12-27"
 ---
 
-本記事はUni-1モデルとUni-1チュートリアルを軸に、機能特性・プロンプト運用・実務シーンをSEO構成で解説します。
+表情そのものが同じでも、ライティングによってポートレートの印象は変わります。表紙に合う方向性を見極めるには、フレーミングと被写体を固定したまま、ライティングの指示だけを変えてみます。
 
-キーワード: Uni-1 model, Uni-1 tutorial.
+## 中立的なブリーフから始める
 
-公開日：2026-03-24
+> 陶芸工房で、グレーのエプロンを着た成人の陶芸家がカメラを見つめる、頭部と肩のポートレート。目線の高さからの視点、自然な肌の質感、雑然としない背景。頭上に余白を残すこと。
 
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+同一人物を比較する必要がある場合は、すべての試行で同じ承認済みポートレート参照画像を使ってください。参照画像がないと、顔立ちの変化が比較を歪める原因になります。
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+## ライティングの行を1つだけ追加する
 
-## 1. Uni-1の主要機能
+- **窓からの光。**「北向きの大きな窓、薄手のカーテン、顎の下の柔らかな影。」頬の陰影が滑らかにつながっているか、両目のディテールが残っているかを確認します。
+- **強い側光。**「カメラ左からの低い太陽光、壁にはっきりとした影。」鼻の影が反対側の目まで及び、表情を隠してしまわないかチェックします。
+- **反射色。**「中立的な上方からの照明、フレーム下端の釉薬を施した花瓶から弱い青い反射。」白目の色を確認します。青が支配的になっている場合は、反射を弱めるべき理由になります。
 
-- 高いディテール再現と被写体の安定性。
-- 下書きから完成まで段階的にプロンプト改善が可能。
-- EC、ブログ、SNS用ビジュアルに適合。
+## 表紙を選ぶ
 
-## 2. 実践プロンプト運用
-
-- 構成：被写体 + シーン + スタイル + 光 + カメラ + 品質。
-- 先に低コスト試作し、構図と色を固定。
-- 量産時はスタイル語を固定して一貫性を確保。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 活用シーンと選定
-
-| 評価軸 | Uni-1の傾向 | 実務アドバイス |
-|---|---|---|
-| ディテール | 質感が明確で輪郭が安定 | 素材指定の後に光とレンズを追加 |
-| 一貫性 | 同条件で結果が揃いやすい | スタイル語を固定し変数を絞る |
-| 商用適合 | カバー/販促画像に向く | 用途ごとに比率と構図を事前設定 |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. 検証まとめ
-
-実測ではUni-1は商用ビジュアルで安定した品質と操作性を示しました。
-
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+3つのクロップを最終サイズで配置し、同じ見出しを重ねます。顔とタイトルが一緒に読みやすいフレームを選びます。使用したライティングの行をメモしておけば、[統一されたシリーズ](/ja/uni1-real-challenger-to-nano-banana-dominance/) でも再利用できます。

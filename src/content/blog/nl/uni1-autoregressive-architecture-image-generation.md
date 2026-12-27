@@ -1,49 +1,25 @@
 ---
-title: "Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation"
-description: "Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation — praktische gids voor Uni-1-functies, promptworkflow en productiescenario’s."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Wat autoregressieve generatie betekent in Luma Uni-1"
+description: "Een begrijpelijke uitleg over sequentie, context en beeldbewerkingen in Uni-1, met een voorbeeld op tafel die modelontwerp scheidt van zichtbare resultaten."
+tags: ["Autoregressieve modellen", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-9.png"
 lang: "nl"
+updatedDate: "2026-12-27"
 ---
-Deze herschreven Uni-1-gids legt architectuur, praktische prompting, sterke punten en productiescenario’s uit in een duidelijke SEO-vriendelijke opbouw.
 
-Trefwoorden: Uni-1-model, Uni-1-tutorial.
+Wanneer je vraagt om een rood boek onder een blauwe kop, doet het woord "onder" net zo veel werk als de kleurnamen. Het specificiert een relatie die het resultaat moet weergeven.
 
-Gepubliceerd: 2026-03-24
+## Wat de technische term betekent
 
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+[Luma's technische beschrijving](https://lumalabs.ai/uni-1/tech-specs) identificeert een autoregressief ontwerp. In vereenvoudigde termen wordt elk volgend element voorspeld met behulp van context die eerder in de sequentie beschikbaar is. Die context kan zowel representaties van taal als van afbeeldingen omvatten.
 
-![Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-9.png)
+Een analogie met tekst helpt. Na "de kop staat op de" zijn er verschillende verdere woorden mogelijk. Door het systeem een foto van een bepaald rood boek te geven, krijg je extra informatie over het object dat je bedoelt. Deze analogie specificiert niet de volgorde waarin individuele pixels verschijnen.
 
-## 1. Kernmogelijkheden en technische sterktes van Uni-1
+## Probeer een relatietest
 
-- Uni-1 biedt sterke detailsturing en betrouwbare onderwerpconsistentie bij veeleisende visuals.
-- Transformer-gestuurde semantische modellering verbetert structurele samenhang in complexe composities.
-- Geschikt voor covers, e-commerce hero’s, social assets en tutorialvisuals.
+> Plaats een blauwe keramische kop op een dicht rood boek. De voorrand van het boek moet een klein deel verbergen van een gele potlood dat erachter ligt.
 
-## 2. Promptworkflow en praktische tips
+Teken eerst de zijaanzicht op papier. Welk object draagt de kop? Welke rand moet verdwijnen? Verander nu alleen "achter" in "voor" en bekijk het potlood.
 
-- Gestructureerde prompt: onderwerp + scène + stijl + licht + camera + kwaliteit.
-- Eerst goedkope concepten, vergrendel daarna compositie en palet voor batch-output.
-- Houd stijlzoekwoorden vast en verminder ruisende modifiers.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Businessscenario’s en modelkeuze
-
-| Dimensie | Uni-1-prestatie | Praktisch advies |
-|---|---|---|
-| Detailkwaliteit | Duidelijke textuurhiërarchie en stabiele randen | Definieer eerst materialen, dan licht en camera |
-| Stijlconsistentie | Hogere consistentie tussen batches | Vergrendel stijlkeywords en pas enkele variabelen aan |
-| Commerciële fit | Sterk voor conversiegerichte visuals | Stel verhouding en compositie per scenario vooraf in |
-
-![Luma AI Uni-1: Autoregressive Architecture Reshapes Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-9.png)
-
-## 4. Conclusie: stabiele Uni-1-resultaten behalen
-
-In praktijktests levert Uni-1 beheersbare, stabiele en schaalbare generatiekwaliteit. Wilt u snel van model wisselen in één workspace en blijven optimaliseren, gebruik dan rechtstreeks LimaxAI.
-
-**[👉 Begin nu met maken](https://www.limaxai.com/)**
+Als het potlood nooit beweegt, heb je iets geleerd over die aanvraag. Een paar afbeeldingen alleen kunnen de interne representatie niet onthullen of bewijzen waarom het niet gelukt is. Voor een andere test, [wijs rollen toe aan twee referenties](/nl/uni1-transformer-reshapes-image-generation/).

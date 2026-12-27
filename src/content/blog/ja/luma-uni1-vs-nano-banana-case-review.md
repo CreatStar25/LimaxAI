@@ -1,50 +1,30 @@
 ---
-title: "Uni-1検証 Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Uni-1検証 Luma Uni-1 vs Nano Banana: Real Case Review and Results — Uni-1 の機能、プロンプト手順、実運用シナリオを解説する実践ガイド。"
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 と Nano Banana を商品写真で比較する：並列テスト計画"
+description: "1 本のボトル写真を使い、2 つの画像編集ツールを比較します。EC 向け画像を選ぶ前に、ラベルの再現度、シルエット、接地シャドウを確認しましょう。"
+tags: ["商品撮影", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "ja"
+updatedDate: "2026-12-27"
 ---
 
-本記事はUni-1モデルとUni-1チュートリアルを軸に、機能特性・プロンプト運用・実務シーンをSEO構成で解説します。
+商品画像には 2 つの役割があります。サムネイルサイズで魅力的に見えること、そして購入者が拡大したときに正しい商品が映っていることです。このテストシートを使って、同じ課題で Uni-1 と Nano Banana を比較します。ここには測定による勝者は記載されていません。
 
-キーワード: Uni-1 model, Uni-1 tutorial.
+## 比較の準備
 
-公開日：2026-03-24
+キャップの継ぎ目が見え、短く読み取れるラベルのボトルを撮影します。両方のエディターで同じソースファイル、アスペクト比、プロンプトを使用します。正確なモデルのバリアント、日付、書き出しサイズを記録しておきます。可能であれば自動プロンプト拡張はオフにし、オフにできない場合はその旨を記録してください。
 
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+> このボトルを淡い色の石灰岩の上に置き、左の窓から柔らかな光を当ててください。キャップ、ボトルの形、ラベル、すべての文字は元のままにします。底部全体と右に伸びる短い影を画面に収めてください。
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+## 各書き出しを採点する
 
-## 1. Uni-1の主要機能
+| 確認項目 | 合格条件 |
+|---|---|
+| ラベル | 全表示サイズで、すべての文字と改行がオリジナルと一致している |
+| シルエット | ソース画像と重ねて对齐したとき、キャップの幅と肩の曲線が一致している |
+| 接地感 | シャドウが底面につながり、窓から遠ざかる方向へ伸びている |
+| サムネイル | ストアで使用されるサイズでもボトルの輪郭がはっきり区別できる |
 
-- 高いディテール再現と被写体の安定性。
-- 下書きから完成まで段階的にプロンプト改善が可能。
-- EC、ブログ、SNS用ビジュアルに適合。
+他の項目をすべて合格しても、ラベルが誤っていれば不合格としてください。どちらのエディターも文字を再現できない場合は、元の切り抜き画像を残し、生成したシーンを背景として使用します。マスキングとシャドウ修正に費やした時間も、最終判断に含めて比較してください。
 
-## 2. 実践プロンプト運用
-
-- 構成：被写体 + シーン + スタイル + 光 + カメラ + 品質。
-- 先に低コスト試作し、構図と色を固定。
-- 量産時はスタイル語を固定して一貫性を確保。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 活用シーンと選定
-
-| 評価軸 | Uni-1の傾向 | 実務アドバイス |
-|---|---|---|
-| ディテール | 質感が明確で輪郭が安定 | 素材指定の後に光とレンズを追加 |
-| 一貫性 | 同条件で結果が揃いやすい | スタイル語を固定し変数を絞る |
-| 商用適合 | カバー/販促画像に向く | 用途ごとに比率と構図を事前設定 |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. 検証まとめ
-
-実測ではUni-1は商用ビジュアルで安定した品質と操作性を示しました。
-
-**[👉 今すぐ制作を始める](https://www.limaxai.com/)**
+テストの後半については、[Nano Banana 2 ガイド](/ja/nanobanana2-ecommerce-viral-selling-points/) をご覧ください。

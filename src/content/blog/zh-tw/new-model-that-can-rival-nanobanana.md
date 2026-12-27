@@ -1,50 +1,29 @@
 ---
-title: "終於出现能和Nanobanana抗衡的生圖模型了！"
-description: "透過提示詞與生成案例測試這款可與 Nano Banana 抗衡的新模型，檢視人物、構圖、文字理解和風格控制能力。"
-tags: ["Uni-1模型", "Uni-1教程", "Luma AI", "AI 生图"]
+title: "Uni-1 與 Nano Banana 廣告素材比較：方形、橫幅與直式限時動態"
+description: "以紅色自行車為主角，從同一張照片製作三種版型。核對輪胎邊緣、車架比例與標題留白，記錄能直接交稿的張數。"
+tags: ["廣告尺寸", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "zh-tw"
+updatedDate: "2026-12-27"
 ---
 
-本文圍繞 Uni-1模型 與 Uni-1教程，從模型架構、功能特性、實戰技巧與業務場景四個維度進行改寫解讀，去除無關引流資訊，保留教學型結構，便於SEO收錄。
+活動設計師可能需要從一個概念產出三個實用的版面。若其他兩種格式都得重做，一張出色的方形圖像反而會拉高整體成本。
 
-关键词：Uni-1模型、Uni-1教程。
+## 準備一個主場景
 
-發佈日期：2026-03-24
+使用一張已核准的照片：一輛紅色自行車靠在淺色牆面前。標註在每次裁切中都必須保留的元素：兩個車輪、車把握套與車架顏色。測試每種尺寸時，兩款編輯器都要從同一份原始檔開始。
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
-
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 一、Uni-1 的核心能力與技術特性
-
-- Uni-1 在細節解析與主體穩定性表現突出，適合高要求視覺任務。
-- Transformer 語義建模讓畫面結構更完整，複雜構圖更易控制。
-- 對封面、電商主圖、社媒視覺與教程配圖都有較強適配性。
-
-## 二、上手方法與提示詞技巧
-
-- 提示詞建議使用「主體 + 場景 + 風格 + 光線 + 鏡頭 + 品質參數」結構。
-- 先做低成本草圖測試，再鎖定構圖與色調批量生成。
-- 固定核心風格詞，減少無關修飾，提升一致性。
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 三、業務場景與模型選型
-
-| 維度 | Uni-1表現 | 實作建議 |
+| 版位 | 補充提示詞 | 常見退件原因 |
 |---|---|---|
-| 細節品質 | 紋理清晰，邊緣控制穩定 | 先寫材質，再補光線與鏡頭 |
-| 風格一致性 | 同批次輸出一致度較高 | 鎖定風格詞，少量變量調整 |
-| 商業適配 | 適合轉化導向視覺素材 | 按場景預設比例與構圖 |
+| 方形貼文 | 將自行車置中，並納入兩個輪胎 | 車輪碰到畫面邊框 |
+| 寬版橫幅 | 將自行車放在右側，並向左延伸牆面 | 新物件填滿了標題區域 |
+| 直式限時動態 | 讓自行車保持在畫面中線以下，並向上延伸牆面 | 車架被拉伸以填滿高度 |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## 檢視交付的檔案
 
-## 四、結論：如何把 Uni-1 用出穩定結果
+匯出每個結果，然後放進實際的廣告模板中。加上最長的標題，並檢查限時動態的平台控制項。如果要求的比例無法取得，就把手動裁切記錄為一個額外步驟。
 
-綜合測試顯示，Uni-1 具備可控、穩定、可量產能力。若你希望在同一平台快速切換模型並持續優化工作流，可直接在 LimaxAI 實戰。
+計算不需修改就能通過的尺寸數量。若結果平手，則比較修補其餘版面所花的分鐘數。即使是一張精致的橫幅，對於每天要發布三種尺寸的團隊來說，仍可能不是好選擇。
 
-**[👉 立刻開始創作](https://www.limaxai.com/)**
+若想建立可重複使用的構圖參考，請先從[海報草圖練習](/zh-tw/uni1-ai-image-generation-creative-freedom/)開始。

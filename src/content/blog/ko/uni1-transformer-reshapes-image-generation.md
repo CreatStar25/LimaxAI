@@ -1,49 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — Uni-1 기능, 프롬프트 워크플로, 실전 제작 시나리오를 다루는 가이드."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1에서 두 개의 참조 이미지에 서로 다른 역할을 부여하는 방법"
+description: "의자 사진과 원단 샘플을 짝지어 형태와 질감을 분리하는 지침을 작성하고, 실루엣과 원단 패턴 크기의 변화를 진단합니다."
+tags: ["참조 이미지", "Uni-1", "Luma AI"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "ko"
+updatedDate: "2026-12-27"
 ---
-이 재작성 Uni-1 가이드는 아키텍처, 실전 프롬프팅, 강점, 제작 시나리오를 SEO에 맞는 명확한 구조로 설명합니다.
 
-키워드: Uni-1 모델, Uni-1 튜토리얼.
+참조 A로 단순한 목재 의자를, 참조 B로 직조 원단의 클로즈업을 사용하세요. 목표는 의자를 알아볼 수 있는 상태로 유지하면서 좌판을 새로 덮는 것입니다.
 
-게시일: 2026-03-24
+[Luma의 기술 개요](https://lumalabs.ai/uni-1/tech-specs)는 이미지와 텍스트 정보를 함께 처리하는 트랜스포머를 설명합니다. 실무 지침을 작성할 때는 각 입력의 목적을 명확히 하세요. 시작하기 전에 사용하는 인터페이스가 여러 참조 이미지를 지원하는지 확인하세요.
 
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+## 각 참조가 무엇을 제어하는지 편집기에 알려주기
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+> 이미지 A는 의자의 형태, 카메라 각도, 다리, 목재 마감을 제어합니다. 이미지 B는 좌판 쿠션에만 직조 무늬와 색상을 제공합니다. 등받이는 나무가 그대로 보이도록 두세요. 원단 패턴이 좌판 너비에 약 6번 반복되도록 맞춥니다.
 
-## 1. Uni-1의 핵심 역량과 기술적 강점
+## 결과 진단하기
 
-- Uni-1은 까다로운 비주얼에서도 디테일 제어와 피사체 일관성이 뛰어납니다.
-- Transformer 기반 의미 모델링이 복잡한 구도에서 구조적 일관성을 높입니다.
-- 커버, 이커머스 히어로, SNS 자산, 튜토리얼 비주얼에 적합합니다.
+- **원단이 다리로 번진다.** B를 가구 모서리가 없는 평면 스와치로 자른 뒤 좌판 전용 제약을 다시 적용하세요.
+- **등받이 형태가 변한다.** 먼저 A만 사용하고 평범한 쿠션을 지정하세요. 형태가 이미 흔들린다면 B를 추가하기 전에 원본 프레이밍을 먼저 수정하세요.
+- **무늬가 너무 크게 보인다.** 여러 번 반복된 스와치를 사용하고 쿠션 너비에 원하는 반복 횟수를 명시하세요.
 
-## 2. 프롬프트 워크플로와 실전 팁
-
-- 구조화 프롬프트: 피사체 + 장면 + 스타일 + 조명 + 카메라 + 품질.
-- 먼저 저비용 시안을 돌린 뒤 구도와 팔레트를 고정해 배치 출력합니다.
-- 스타일 키워드를 고정하고 불필요한 수식어를 줄입니다.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. 비즈니스 시나리오와 모델 선택
-
-| 기준 | Uni-1 성능 | 실전 조언 |
-|---|---|---|
-| 디테일 품질 | 질감 계층이 선명하고 가장자리가 안정적 | 먼저 재질을 정한 뒤 조명·카메라 추가 |
-| 스타일 일관성 | 배치 간 일관성이 높음 | 스타일 키워드를 잠그고 소수 변수만 조정 |
-| 상업 적합성 | 전환 중심 비주얼에 강함 | 시나리오별 비율·구도를 미리 설정 |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. 결론: 안정적인 Uni-1 결과를 얻으려면
-
-실전 테스트에서 Uni-1은 제어 가능하고 안정적이며 확장 가능한 생성 품질을 제공합니다. 한 작업 공간에서 빠르게 모델을 바꾸고 지속 최적화하려면 LimaxAI를 바로 사용하세요.
-
-**[👉 지금 바로 제작 시작](https://www.limaxai.com/)**
+참조 순서를 브리프와 함께 저장하세요. 라벨을 바꾸지 않고 파일만 교체하면 다음 실행 결과를 해석하기 어렵습니다. 더 간단한 시작점이 필요다면 [참조 이미지 하나와 표면 변경 하나](/ko/luma-uni1-paradigm-revolution/)로 시도해 보세요.

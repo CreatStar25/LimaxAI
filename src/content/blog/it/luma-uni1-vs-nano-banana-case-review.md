@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — guida pratica a funzionalità Uni-1, workflow dei prompt e scenari di produzione."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana per le foto prodotto: un piano di test comparativo"
+description: "Confronta due editor di immagini usando una singola foto di bottiglia. Verifica fedeltà dell'etichetta, silhouette e ombre di contatto prima di scegliere un'immagine e-commerce."
+tags: ["Fotografia di prodotto", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "it"
+updatedDate: "2026-12-27"
 ---
-Questo articolo si concentra sul modello Uni-1 e sul flusso del tutorial Uni-1, con funzionalità del modello, tecniche pratiche di prompt e scenari di produzione in una struttura SEO-friendly.
 
-Parole chiave: modello Uni-1, tutorial Uni-1.
+Un'immagine di prodotto ha due compiti. Deve risultare accattivante in formato miniatura e mostrare correttamente l'articolo quando il cliente esegue lo zoom. Usa questa scheda di test per confrontare Uni-1 e Nano Banana sullo stesso lavoro. Non contiene un vincitore misurato.
 
-Pubblicato: 2026-03-24
+## Prepara il confronto
 
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Fotografa una bottiglia con una cucitura del tappo visibile e un'etichetta breve e leggibile. Usa lo stesso file sorgente, la stessa proporzione e lo stesso prompt in entrambi gli editor. Annota le varianti esatte del modello, la data e le dimensioni di esportazione. Disattiva il miglioramento automatico del prompt dove possibile e registra quando non riesci a farlo.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Posiziona questa bottiglia su una lastra di calcare chiaro con luce morbida dalla finestra a sinistra. Mantieni invariati il tappo, la forma della bottiglia, l'etichetta e tutte le scritte. Mostra tutta la base e una breve ombra proiettata verso destra.
 
-## 1. Caratteristiche principali di Uni-1
+## Assegna un punteggio a ogni esportazione
 
-- Ottimo dettaglio e coerenza stabile del soggetto.
-- Supporta affinamento multi-round del prompt dalla bozza all’immagine finale.
-- Adatto a hero e-commerce, creatività social e visual tutorial.
+| Verifica | Condizione di superamento |
+|---|---|
+| Etichetta | Ogni carattere e ogni a capo corrispondono all'originale a dimensione piena |
+| Silhouette | La larghezza del tappo e le curve della spalla corrispondono quando si allineano all'originale |
+| Ancoraggio | L'ombra tocca la base e si allontana dalla finestra |
+| Miniatura | I bordi della bottiglia restano distinti alla dimensione usata nel negozio |
 
-## 2. Tecniche pratiche di prompt
+Scarta qualsiasi etichetta errata anche se le altre verifiche vengono superate. Se nessuno dei due editor preserva la tipografia, mantieni il ritaglio originale e usa la scena generata come sfondo. Nel tuo giudizio finale considera anche il tempo speso per il ritaglio e la correzione delle ombre.
 
-- Formula: soggetto + scena + stile + illuminazione + camera + qualità.
-- Prima bozze a basso costo, poi blocca composizione e strategia colore.
-- Mantieni stabili le parole chiave di stile per la generazione in batch.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Casi d’uso e consigli di scelta
-
-| Dimensione | Prestazioni Uni-1 | Consiglio pratico |
-|---|---|---|
-| Qualità del dettaglio | Gerarchia delle texture chiara e bordi puliti | Definisci prima i materiali, poi aggiungi luce e linguaggio di ripresa |
-| Coerenza di stile | Tono uniforme tra i batch | Blocca i termini di stile e itera solo gli elementi variabili |
-| Idoneità commerciale | Ottima per copertine e visual di conversione | Imposta in anticipo proporzioni e composizione per scenario |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Verdetto finale
-
-Nei test pratici, Uni-1 offre forte controllabilità e qualità stabile per visual commerciali. Se vuoi un unico workspace per cambiare modello rapidamente e produrre, LimaxAI è un’opzione diretta.
-
-**[👉 Inizia a creare ora](https://www.limaxai.com/)**
+Per la seconda parte del test, apri la [guida a Nano Banana 2](/it/nanobanana2-ecommerce-viral-selling-points/).

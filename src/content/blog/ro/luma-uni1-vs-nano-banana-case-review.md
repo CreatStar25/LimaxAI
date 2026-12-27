@@ -1,49 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — ghid practic pentru funcțiile Uni-1, fluxul de prompturi și scenariile de producție."
-tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
+title: "Uni-1 vs Nano Banana pentru fotografii de produs: un plan de test comparativ"
+description: "Compară două editoare de imagini folosind o singură fotografie cu o sticlă. Verifică fidelitatea etichetei, silueta și umbrele de contact înainte de a alege o imagine pentru e-commerce."
+tags: ["Fotografie de produs", "Uni-1", "Luma AI", "Nano Banana"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "ro"
+updatedDate: "2026-12-27"
 ---
-Acest articol se concentrează pe modelul Uni-1 și fluxul tutorialului Uni-1, acoperind caracteristicile modelului, tehnici practice de prompt și scenarii de producție într-o structură prietenoasă SEO.
 
-Cuvinte cheie: model Uni-1, tutorial Uni-1.
+O imagine de produs are două roluri. Trebuie să arate atrăgător la dimensiunea unei miniaturi și să prezinte produsul corect când cumpărătorul dă zoom. Folosește acest fișă de test pentru a compara Uni-1 și Nano Banana pe aceeași sarcină. Nu conține un câștigător măsurat.
 
-Publicat: 2026-03-24
+## Pregătește comparația
 
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Fotografiază o sticlă cu o linie de îmbinare vizibilă pe capac și o etichetă scurtă, lizibilă. Folosește același fișier sursă, același raport de aspect și același prompt în ambele editoare. Notează exact variantele de model, data și dimensiunile de export. Dezactivează îmbunătățirea automată a promptului unde este posibil și consemnează acolo unde nu reușești.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+> Plasează această sticlă pe calcar pal sub o lumină moale de fereastră venită din stânga. Păstrează neschimbate capacul, forma sticlei, eticheta și toate literele. Arată întregul bază și o umbră scurtă proiectată spre dreapta.
 
-## 1. Caracteristici principale Uni-1
+## Evaluează fiecare export
 
-- Randare puternică a detaliilor și consistență stabilă a subiectului.
-- Suportă rafinarea promptului în mai multe runde, de la schiță la imaginea finală.
-- Potrivit pentru imagini hero e-commerce, creativuri sociale și vizuale tutorial.
+| Verificare | Condiție de reușită |
+|---|---|
+| Etichetă | Fiecare caracter și fiecare rând de pe etichetă corespunde originalului la dimensiune reală |
+| Siluetă | Lățimea capacului și curburile umerilor se aliniază cu sursa suprapusă |
+| Fixare în scenă | Umbra atinge baza și se îndepărtează de fereastră |
+| Miniatură | Contururile sticlei rămân distincte la dimensiunea folosită în magazin |
 
-## 2. Tehnici practice de prompt
+Respinge orice etichetă greșită, chiar dacă celelalte verificări sunt trecute. Dacă niciun editor nu păstrează tipografia, păstrează decupajul original și folosește scena generată ca fundal. Include timpul petrecut cu mascarea și corectarea umbrelor în decizia finală.
 
-- Formulă prompt: subiect + scenă + stil + lumină + cameră + calitate.
-- Rulează mai întâi schițe cu cost redus, apoi fixează compoziția și strategia de culoare.
-- Păstrează cuvintele cheie de stil stabile pentru generare în lot.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Scenarii de utilizare și recomandări
-
-| Dimensiune | Performanță Uni-1 | Recomandare practică |
-|---|---|---|
-| Calitate detaliu | Ierarhie clară a texturilor și margini curate | Definește mai întâi materialul, apoi adaugă lumina și limbajul camerei |
-| Consistență stil | Ton consistent între loturi | Blochează termenii de stil și iterează doar elementele variabile |
-| Potrivire comercială | Potrivit pentru copertă și vizuale de conversie | Preset raport și compoziție pe scenariu |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Verdict final
-
-În teste practice, Uni-1 arată o controlabilitate puternică și o calitate stabilă pentru vizuale comerciale. Dacă vrei un singur spațiu de lucru pentru comutarea rapidă a modelelor și producție, LimaxAI este o opțiune directă.
-
-**[👉 Începe să creezi acum](https://www.limaxai.com/)**
+Pentru a doua parte a testului, deschide [Ghidul Nano Banana 2](/ro/nanobanana2-ecommerce-viral-selling-points/).
