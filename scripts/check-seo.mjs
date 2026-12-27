@@ -44,6 +44,7 @@ const lastmodByUrl = new Map([...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].ma
   ];
 }).filter(([url, lastmod]) => url && lastmod));
 assert.equal(urls.length, new Set(urls).size, 'Duplicate sitemap URLs');
+const englishBodies = new Map();
 let articleCount = 0;
 const titlesByLocale = new Map();
 const descriptionsByLocale = new Map();
@@ -105,6 +106,16 @@ for (const urlString of urls) {
   }
   if (structuredObjects.some(object => object['@type'] === 'BlogPosting')) {
     articleCount += 1;
+    if (segments[0] === 'en') {
+      // Ignore titles, metadata, thumbnails and link destinations when comparing article copy.
+      const prose = html.match(/<div\b[^>]*class="prose [^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1];
+      assert.ok(prose, `Missing article copy: ${url.pathname}`);
+      const body = prose.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (body.length > 500) {
+        assert.ok(!englishBodies.has(body), `Repeated article: ${englishBodies.get(body)} and ${url.pathname}`);
+        englishBodies.set(body, url.pathname);
+      }
+    }
     const articleSchema = structuredObjects.find(object => object['@type'] === 'BlogPosting');
     const ogType = tags(html, 'meta').find(tag => attr(tag, 'property') === 'og:type');
     assert.equal(attr(ogType || '', 'content'), 'article', `${url.pathname}: wrong Open Graph type`);

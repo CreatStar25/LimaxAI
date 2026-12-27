@@ -1,50 +1,25 @@
 ---
-title: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation"
-description: "How Luma AI Uni-1 Uses Transformer to Reshape Image Generation — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "How to give two reference images different roles in Uni-1"
+description: "Pair a chair photo with a fabric sample and write instructions that separate shape from texture. Diagnose changes in silhouette and material scale."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This rewritten Uni-1 model and Uni-1 tutorial guide explains architecture, practical prompting, feature strengths, and production scenarios in a clean SEO-oriented format.
+Use a plain wooden chair as reference A and a close-up of woven fabric as reference B. The aim is to reupholster the seat while keeping the chair recognizable.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+[Luma’s technical overview](https://lumalabs.ai/uni-1/tech-specs) describes a transformer that processes image and text information together. For a practical brief, make the purpose of each input explicit. Check that your chosen interface accepts multiple references before starting.
 
-Published: 2026-03-24
+## Tell the editor what each reference controls
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+> Image A controls the chair shape, camera angle, legs and wood finish. Image B supplies the weave and color for the seat cushion only. Keep the backrest bare wood. Fit about six repeats of the fabric pattern across the seat.
 
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
+## Diagnose the result
 
-## 1. Uni-1 Core Capabilities and Technical Strengths
+- **Fabric spreads to the legs.** Crop B to a flat swatch without furniture edges and repeat the seat-only constraint.
+- **The backrest changes shape.** Run A alone with a plain cushion first. If the shape already drifts, fix the source framing before adding B.
+- **The pattern looks enormous.** Use a swatch showing multiple repeats and state the desired count across the cushion.
 
-- Uni-1 shows strong detail control and reliable subject consistency for demanding visuals.
-- Its Transformer-driven semantic modeling improves structural coherence in complex compositions.
-- It fits cover design, e-commerce hero images, social media assets, and tutorial visuals.
-
-## 2. Prompt Workflow and Practical Tips
-
-- Use a structured prompt: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and palette for batch output.
-- Keep style keywords fixed and reduce noisy modifiers for higher consistency.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Business Scenarios and Model Selection
-
-| Dimension | Uni-1 Performance | Practical Advice |
-|---|---|---|
-| Detail quality | Clear texture hierarchy and stable edges | Define materials first, then add lighting and camera |
-| Style consistency | Higher consistency across batch outputs | Lock style keywords and adjust only a few variables |
-| Commercial fit | Strong fit for conversion-oriented visuals | Preset ratio and composition per scenario |
-
-![How Luma AI Uni-1 Uses Transformer to Reshape Image Generation](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-6.png)
-
-## 4. Conclusion: How to Get Stable Uni-1 Results
-
-Across practical tests, Uni-1 delivers controllable, stable, and scalable generation quality. If you want to switch models quickly in one workspace and optimize continuously, use LimaxAI directly.
-
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+Save the reference order with your brief. Switching the files without changing their labels makes the next run hard to interpret. For a simpler starting point, try [one reference and one surface change](/en/luma-uni1-paradigm-revolution/).

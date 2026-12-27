@@ -1,50 +1,25 @@
 ---
-title: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance"
-description: "Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "Uni-1 vs Nano Banana: test consistency across a character series"
+description: "Build a three-scene character sheet and track which features drift as the pose, framing and lighting change across illustrations."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This rewritten Uni-1 model and Uni-1 tutorial guide explains architecture, practical prompting, feature strengths, and production scenarios in a clean SEO-oriented format.
+A character can look convincing on each page and still feel like three different people when the pages sit together. Build a continuity sheet before choosing an editor for a series.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+## Define three anchors
 
-Published: 2026-03-24
+Sketch an original adult courier with a crescent-shaped silver pin, a green satchel on the left hip and one white stripe on the right sleeve. Mark left and right from the courier’s perspective. Supply the same drawing to each run when reference input is available.
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+## Change one condition per panel
 
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
+1. **Front view in daylight.** Establish the baseline. Check the pin shape and the side of the satchel.
+2. **Three-quarter view in daylight.** Turn the courier toward a doorway. Watch for a mirrored stripe. A hidden sleeve should be marked unobservable.
+3. **Same view at dusk.** Keep the pose and introduce warm street lighting. The bag can appear darker while remaining recognizably green.
 
-## 1. Uni-1 Core Capabilities and Technical Strengths
+Print or display the panels at the size readers will see. Mark each anchor as present, changed or hidden. Count only visible anchors when comparing the two editors. Keep the original sheet as the reference for revisions so an early mistake does not become part of the character.
 
-- Uni-1 shows strong detail control and reliable subject consistency for demanding visuals.
-- Its Transformer-driven semantic modeling improves structural coherence in complex compositions.
-- It fits cover design, e-commerce hero images, social media assets, and tutorial visuals.
-
-## 2. Prompt Workflow and Practical Tips
-
-- Use a structured prompt: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and palette for batch output.
-- Keep style keywords fixed and reduce noisy modifiers for higher consistency.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Business Scenarios and Model Selection
-
-| Dimension | Uni-1 Performance | Practical Advice |
-|---|---|---|
-| Detail quality | Clear texture hierarchy and stable edges | Define materials first, then add lighting and camera |
-| Style consistency | Higher consistency across batch outputs | Lock style keywords and adjust only a few variables |
-| Commercial fit | Strong fit for conversion-oriented visuals | Preset ratio and composition per scenario |
-
-![Luma AI Uni-1 May Be the First Real Challenger to Nano Banana Dominance](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-8.png)
-
-## 4. Conclusion: How to Get Stable Uni-1 Results
-
-Across practical tests, Uni-1 delivers controllable, stable, and scalable generation quality. If you want to switch models quickly in one workspace and optimize continuously, use LimaxAI directly.
-
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+Use [the portrait lighting exercise](/en/uni1-aesthetic-rising-star-prompt-test/) to isolate color drift.

@@ -1,50 +1,29 @@
 ---
-title: "A New Image Model Finally Able to Rival Nanobanana"
-description: "A New Image Model Finally Able to Rival Nanobanana — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "Compare Uni-1 and Nano Banana across three ad sizes"
+description: "Test a square tile, wide banner and vertical story from one brief. Track cropping, headline space and the number of layouts ready for delivery."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This rewritten Uni-1 model and Uni-1 tutorial guide explains architecture, practical prompting, feature strengths, and production scenarios in a clean SEO-oriented format.
+A campaign designer may need three useful layouts from one concept. A strong square image can become expensive if the other two formats need rebuilding.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+## Prepare one master scene
 
-Published: 2026-03-24
+Use an approved photo of a red bicycle against a pale wall. Mark the features that must survive each crop: both wheels, the handlebar grips and the frame color. Supply the original to each editor for each size.
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
-
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
-
-## 1. Uni-1 Core Capabilities and Technical Strengths
-
-- Uni-1 shows strong detail control and reliable subject consistency for demanding visuals.
-- Its Transformer-driven semantic modeling improves structural coherence in complex compositions.
-- It fits cover design, e-commerce hero images, social media assets, and tutorial visuals.
-
-## 2. Prompt Workflow and Practical Tips
-
-- Use a structured prompt: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and palette for batch output.
-- Keep style keywords fixed and reduce noisy modifiers for higher consistency.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Business Scenarios and Model Selection
-
-| Dimension | Uni-1 Performance | Practical Advice |
+| Placement | Direction to append to the brief | Common reason to reject |
 |---|---|---|
-| Detail quality | Clear texture hierarchy and stable edges | Define materials first, then add lighting and camera |
-| Style consistency | Higher consistency across batch outputs | Lock style keywords and adjust only a few variables |
-| Commercial fit | Strong fit for conversion-oriented visuals | Preset ratio and composition per scenario |
+| Square tile | Center the bicycle and include both tires | A wheel touches the frame |
+| Wide banner | Place the bicycle on the right and extend the wall to the left | New objects fill the headline area |
+| Vertical story | Keep the bicycle below center and extend the wall above | The frame stretches to fill the height |
 
-![A New Image Model Finally Able to Rival Nanobanana](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-10.png)
+## Judge the delivered files
 
-## 4. Conclusion: How to Get Stable Uni-1 Results
+Export each result, then place it in the actual ad template. Add the longest headline and check the platform controls over the story. If a requested ratio is unavailable, record the manual crop as an extra step.
 
-Across practical tests, Uni-1 delivers controllable, stable, and scalable generation quality. If you want to switch models quickly in one workspace and optimize continuously, use LimaxAI directly.
+Count the sizes that pass without repair. For a tie, compare the minutes spent repairing the remaining layouts. A single polished banner may still be a poor choice for a team publishing all three sizes every day.
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+For a reusable composition reference, start with [a three-shape sketch](/en/uni1-ai-image-generation-creative-freedom/).

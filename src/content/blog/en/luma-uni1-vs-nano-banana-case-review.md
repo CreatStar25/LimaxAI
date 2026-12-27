@@ -1,50 +1,30 @@
 ---
-title: "Luma Uni-1 vs Nano Banana: Real Case Review and Results"
-description: "Luma Uni-1 vs Nano Banana: Real Case Review and Results — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "Uni-1 vs Nano Banana for product photos: a side-by-side test plan"
+description: "Compare two image editors using a single bottle photo. Check label fidelity, silhouette and contact shadows before choosing an ecommerce image."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This article focuses on the Uni-1 model and Uni-1 tutorial workflow, covering model features, practical prompt techniques, and production scenarios with SEO-friendly structure.
+A product image has two jobs. It needs to look appealing at thumbnail size and show the right item when a shopper zooms in. Use this test sheet to compare Uni-1 and Nano Banana on the same job. It contains no measured winner.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+## Set up the comparison
 
-Published: 2026-03-24
+Photograph a bottle with a visible cap seam and a short, legible label. Use the same source file, aspect ratio and prompt in both editors. Write down the exact model variants, date and export sizes. Leave automatic prompt enhancement off where possible, and record it where you cannot.
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+> Place this bottle on pale limestone under soft window light from the left. Keep the cap, bottle shape, label and all lettering unchanged. Show the full base and a short shadow cast to the right.
 
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
+## Score each export
 
-## 1. Core Features of Uni-1
+| Check | Pass condition |
+|---|---|
+| Label | Every character and line break matches the original at full size |
+| Silhouette | The cap width and shoulder curves match when aligned over the source |
+| Grounding | The shadow meets the base and falls away from the window |
+| Thumbnail | Bottle edges remain distinct at the size used in the store |
 
-- Strong detail rendering and stable subject consistency.
-- Supports multi-round prompt refinement from draft to final image.
-- Suitable for e-commerce hero images, social creatives, and tutorial visuals.
+Reject any incorrect label even if the other checks pass. If neither editor preserves the type, keep the original cutout and use the generated scene as a background. Compare time spent masking and correcting shadows in your final decision.
 
-## 2. Practical Prompt Techniques
-
-- Prompt formula: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and color strategy.
-- Keep style keywords stable for batch generation.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use Cases and Selection Advice
-
-| Dimension | Uni-1 performance | Actionable advice |
-|---|---|---|
-| Detail quality | Clear texture hierarchy and clean edges | Define material first, then add lighting and camera language |
-| Style consistency | Consistent tone across batches | Lock style terms and iterate only variable elements |
-| Commercial fit | Strong fit for cover and conversion visuals | Preset ratio and composition by scenario |
-
-![Luma Uni-1 vs Nano Banana: Real Case Review and Results](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-2.png)
-
-## 4. Final Verdict
-
-In practical tests, Uni-1 shows strong controllability and stable quality for commercial visuals. If you want one workspace for fast model switching and production, LimaxAI is a direct option.
-
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+For the second half of the test, open the [Nano Banana 2 guide](/en/nanobanana2-ecommerce-viral-selling-points/).

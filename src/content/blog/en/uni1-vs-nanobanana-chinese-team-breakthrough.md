@@ -1,50 +1,28 @@
 ---
-title: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition"
-description: "UNI-1 vs Nano Banana: A New Wave of Visual Model Competition — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "Uni-1 vs Nano Banana: a Chinese lettering checklist"
+description: "Check Chinese characters, punctuation and line breaks in a storefront mockup with a short bilingual sign brief and a manual proofreading pass."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This article focuses on the Uni-1 model and Uni-1 tutorial workflow, covering model features, practical prompt techniques, and production scenarios with SEO-friendly structure.
+An attractive storefront can hide a missing stroke. For Chinese lettering, prepare an exact text sample before comparing editors. Here is a fictional tea shop sign that fits on two lines.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+> Create a straight-on view of a matte shop sign. Set the first line to “春山茶室” and the second to “营业时间 09:30–18:00”. Center both lines. Include no other text or logos.
 
-Published: 2026-03-24
+## Proofread the sign at full size
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+Start with the four-character name. Count the characters and compare them individually with the supplied string. Then read the time aloud, including the minutes. A plausible closing time can still be the wrong one.
 
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
+| Detail | What to look for |
+|---|---|
+| Script | 营业 stays in simplified Chinese throughout |
+| Numerals | The leading zero and both colons survive |
+| Spacing | The name and hours stay on separate lines |
+| Perspective | Vertical strokes remain parallel in the front view |
 
-## 1. Core Features of Uni-1
+Run the same brief in both editors before adding perspective or reflections. Have a fluent reader review the final export. If exact type matters for print, generate a blank sign and place proofread text on a separate layer.
 
-- Strong detail rendering and stable subject consistency.
-- Supports multi-round prompt refinement from draft to final image.
-- Suitable for e-commerce hero images, social creatives, and tutorial visuals.
-
-## 2. Practical Prompt Techniques
-
-- Prompt formula: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and color strategy.
-- Keep style keywords stable for batch generation.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use Cases and Selection Advice
-
-| Dimension | Uni-1 performance | Actionable advice |
-|---|---|---|
-| Detail quality | Clear texture hierarchy and clean edges | Define material first, then add lighting and camera language |
-| Style consistency | Consistent tone across batches | Lock style terms and iterate only variable elements |
-| Commercial fit | Strong fit for cover and conversion visuals | Preset ratio and composition by scenario |
-
-![UNI-1 vs Nano Banana: A New Wave of Visual Model Competition](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-4.png)
-
-## 4. Final Verdict
-
-In practical tests, Uni-1 shows strong controllability and stable quality for commercial visuals. If you want one workspace for fast model switching and production, LimaxAI is a direct option.
-
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+For a second comparison with existing text, try the [bottle label test](/en/luma-uni1-vs-nano-banana-case-review/).

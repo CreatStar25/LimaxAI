@@ -1,50 +1,25 @@
 ---
-title: "Uni-1 Is Here: AI Image Generation for Creative Freedom"
-description: "Uni-1 Is Here: AI Image Generation for Creative Freedom — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "Turn a rough sketch into a poster layout with Uni-1"
+description: "Block out a poster before choosing its illustration style. Use three simple shapes to reserve headline space and keep the subject clear of the crop."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This article focuses on the Uni-1 model and Uni-1 tutorial workflow, covering model features, practical prompt techniques, and production scenarios with SEO-friendly structure.
+Draw a rectangle for the headline, an oval for the subject and a line for the horizon. A sketch this simple gives you a way to judge composition before spending time on surface details.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+## Make a layout reference
 
-Published: 2026-03-24
+For a vertical market poster, shade the top quarter lightly to mark the title area. Place the oval in the lower right and run the horizon behind it. Save a clean copy without arrows or written notes, since those marks can appear in the image.
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+> Use the sketch only for placement. Turn the oval into a basket of pears on a wooden stall. Keep the upper quarter as a quiet cream wall. Use cut-paper shapes and two ink colors. Leave all text out.
 
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
+## Repair the layout in order
 
-## 1. Core Features of Uni-1
+1. Overlay the sketch at reduced opacity. If the basket crosses the title area, bring its top edge below the boundary before changing the colors.
+2. If the horizon passes through the fruit, ask for the stall edge to disappear behind the basket.
+3. When the layout works, add the headline as editable type in your design tool. Check it with the longest location name you expect to print.
 
-- Strong detail rendering and stable subject consistency.
-- Supports multi-round prompt refinement from draft to final image.
-- Suitable for e-commerce hero images, social creatives, and tutorial visuals.
-
-## 2. Practical Prompt Techniques
-
-- Prompt formula: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and color strategy.
-- Keep style keywords stable for batch generation.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use Cases and Selection Advice
-
-| Dimension | Uni-1 performance | Actionable advice |
-|---|---|---|
-| Detail quality | Clear texture hierarchy and clean edges | Define material first, then add lighting and camera language |
-| Style consistency | Consistent tone across batches | Lock style terms and iterate only variable elements |
-| Commercial fit | Strong fit for cover and conversion visuals | Preset ratio and composition by scenario |
-
-![Uni-1 Is Here: AI Image Generation for Creative Freedom](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-3.png)
-
-## 4. Final Verdict
-
-In practical tests, Uni-1 shows strong controllability and stable quality for commercial visuals. If you want one workspace for fast model switching and production, LimaxAI is a direct option.
-
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+Keep the approved sketch for other crops. A square poster needs its own title block. See [how to test several output sizes](/en/new-model-that-can-rival-nanobanana/).

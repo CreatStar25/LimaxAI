@@ -1,50 +1,27 @@
 ---
-title: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review"
-description: "Is Uni-1 the New Image King? Prompt Test and Aesthetic Review — practical guide to Uni-1 features, prompt workflow, and production scenarios."
+title: "Uni-1 lighting prompts: test the same portrait three ways"
+description: "Use a fixed portrait brief to compare soft daylight, hard side light and reflected color. Learn what to inspect in the eyes, shadows and skin tones."
 tags: ["Uni-1 model", "Uni-1 tutorial", "Luma AI", "AI image generation"]
 pubDate: "2026-03-24"
 heroImage: "https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png"
 lang: "en"
+updatedDate: "2026-12-27"
 ---
 
-This article focuses on the Uni-1 model and Uni-1 tutorial workflow, covering model features, practical prompt techniques, and production scenarios with SEO-friendly structure.
+Lighting changes how a portrait reads even when the expression stays the same. To find out which direction suits a cover, hold the framing and subject constant and change one lighting instruction.
 
-Keywords: Uni-1 model, Uni-1 tutorial.
+## Start with a neutral brief
 
-Published: 2026-03-24
+> Head-and-shoulders portrait of an adult ceramicist in a grey apron, facing the camera in a pottery workshop. Eye-level view, natural skin texture, uncluttered background. Leave space above the head.
 
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+Use the same authorized portrait reference throughout if you need to compare the same person. Without a reference, changes in facial features can distort the comparison.
 
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
+## Append just one lighting line
 
-## 1. Core Features of Uni-1
+- **Window light.** “Large north-facing window, gauze curtain, soft shadow under the chin.” Look for a gradual transition across the cheeks and detail in both eyes.
+- **Hard side light.** “Low sun from camera left, crisp shadow on the wall.” Check whether the nose shadow reaches the far eye and hides the expression.
+- **Reflected color.** “Neutral overhead light, faint blue bounce from a glazed vase below frame.” Inspect the whites of the eyes. A dominant blue cast is a reason to reduce the bounce.
 
-- Strong detail rendering and stable subject consistency.
-- Supports multi-round prompt refinement from draft to final image.
-- Suitable for e-commerce hero images, social creatives, and tutorial visuals.
+## Pick the cover
 
-## 2. Practical Prompt Techniques
-
-- Prompt formula: subject + scene + style + lighting + camera + quality.
-- Run low-cost drafts first, then lock composition and color strategy.
-- Keep style keywords stable for batch generation.
-
-```text
-Cinematic commercial visual, premium texture, controlled lighting, strong subject focus, ultra detailed, editorial style, high consistency
-```
-
-## 3. Use Cases and Selection Advice
-
-| Dimension | Uni-1 performance | Actionable advice |
-|---|---|---|
-| Detail quality | Clear texture hierarchy and clean edges | Define material first, then add lighting and camera language |
-| Style consistency | Consistent tone across batches | Lock style terms and iterate only variable elements |
-| Commercial fit | Strong fit for cover and conversion visuals | Preset ratio and composition by scenario |
-
-![Is Uni-1 the New Image King? Prompt Test and Aesthetic Review](https://img.limaxai.com/aiweb/limaxai-blog-Uni1-5.png)
-
-## 4. Final Verdict
-
-In practical tests, Uni-1 shows strong controllability and stable quality for commercial visuals. If you want one workspace for fast model switching and production, LimaxAI is a direct option.
-
-**[👉 Start Creating Now](https://www.limaxai.com/)**
+Place the three crops at their final size and overlay the same headline. Choose the frame where the face and title are easy to read together. Keep notes on the exact lighting line so you can reuse it for [a coordinated series](/en/uni1-real-challenger-to-nano-banana-dominance/).
