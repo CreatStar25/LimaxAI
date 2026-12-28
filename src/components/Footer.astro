@@ -1,6 +1,6 @@
 ---
 // src/components/Footer.astro
-// 左侧：品牌区；右侧：5 列导航（AI Image, AI Video, AI Music, AI Tools, Company）
+// 左侧：品牌区；右侧：工具与站点导航
 import { getUi } from '../i18n/ui';
 
 const { currentLang = 'en' } = Astro.props;
@@ -15,45 +15,11 @@ type FooterLink = {
 
 const columns: { titleKey: keyof typeof t.columns; links: FooterLink[] }[] = [
   {
-    titleKey: 'aiImage',
-    links: [
-      { labelKey: 'gptImage', href: 'https://gpt-image2.cn', external: true },
-      { labelKey: 'gptImage2', href: 'https://gptimage2.hk', external: true },
-      { labelKey: 'midjourney', href: 'https://midjourney.cfd', external: true },
-      { labelKey: 'nanoBananaPro', href: 'https://nanobanana-pro.vip', external: true },
-      { labelKey: 'nanoBanana2', href: 'https://nanobananapro.hk', external: true },
-      { labelKey: 'nanoBanana3', href: 'https://nanobanana3.top', external: true },
-    ],
-  },
-  {
-    titleKey: 'aiVideo',
-    links: [
-      { labelKey: 'seedance20', href: 'https://seedance22.com', external: true },
-      { labelKey: 'seedance15', href: 'https://seedance2.hk', external: true },
-      { labelKey: 'veo3', href: 'https://veo3.hk', external: true },
-      { labelKey: 'veo4', href: 'https://veo4.hk', external: true },
-      { labelKey: 'happyHorse1', href: 'https://happyhorse.fans/', external: true },
-      { labelKey: 'happyHorse2', href: 'https://happy-horse.hk/', external: true },
-    ],
-  },
-  {
-    titleKey: 'aiMusic',
-    links: [
-      { labelKey: 'suno', href: 'https://sunoai.me/', external: true },
-      { labelKey: 'sunoHK', href: 'https://suno.hk/', external: true },
-      { labelKey: 'udio', href: 'https://udio.hk/', external: true },
-    ],
-  },
-  {
     titleKey: 'aiTools',
     links: [
-      { labelKey: 'limaxai', href: `https://www.limaxai.com/${currentLang}/`, external: true },
-      { labelKey: 'deepseek4', href: 'https://deepseek4.hk', external: true },
-      { labelKey: 'notebooklm', href: 'https://notebooklm.vip', external: true },
-      { labelKey: 'openclaw', href: 'https://openclawd.hk', external: true },
-      { labelKey: 'gemini30', href: 'https://gemini3.hk', external: true },
-      { labelKey: 'watermarkErase', href: 'https://geminiwatermarkerase.com/', external: true },
-      { labelKey: 'prompts', href: 'https://prompts.skin/zh-cn', external: true },
+      { labelKey: 'limaxai', href: `https://www.limaxai.com/${currentLang}/` },
+      { labelKey: 'midjourney', href: `https://www.limaxai.com/${currentLang}/models/midjourney/` },
+      { labelKey: 'gptImage', href: `https://www.limaxai.com/${currentLang}/models/gpt-image/` },
     ],
   },
   {
@@ -100,14 +66,15 @@ const supportEmail = 'support@limaxai.com';
       </div>
 
       {/* 右侧：五列导航 */}
-      <div class="flex-1 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-10">
+      <div class="flex-1 grid grid-cols-2  gap-8 lg:gap-10">
         {columns.map((col) => (
           <div>
             <h3 class="text-lg font-bold text-gray-900 mb-4">
               {columnTitles[col.titleKey]}
             </h3>
             <ul class="space-y-3">
-              {col.links.map((link) => (
+               {col.titleKey === 'company' && <li><a class="text-sm text-gray-600 hover:text-blue-600" href={`/${currentLang}/tutorials/`}>{getUi(currentLang).navbar.tutorial}</a></li>}
+                {col.links.map((link) => (
                 <li>
                   <a
                     href={link.href}
